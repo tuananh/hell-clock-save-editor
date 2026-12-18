@@ -31,6 +31,24 @@ That opens the GTK 4 window (or use `nsh run --target web` for the browser build
 editor auto-loads `PlayerSave0.json` from the Hell Clock Proton save folder when the app starts. The web
 build cannot read that folder, so use **LOAD** to pick a save file there.
 
+## Web deployment
+
+The web build is deployed to GitHub Pages at
+[tuananh.github.io/hell-clock-save-editor](https://tuananh.github.io/hell-clock-save-editor/).
+Pushes to `main` run `nsh check` and `nsh test`, package the site with
+`nsh package App.tsx --target web --out dist`, and deploy it with
+[.github/workflows/pages.yml](.github/workflows/pages.yml).
+
+To build the same static site locally:
+
+```sh
+nsh package App.tsx --target web --out dist
+```
+
+The site is in `dist/Hell Clock Save Editor/`; upload that directory to any static host. It works
+under the GitHub Pages subpath because the page keeps its asset and module URLs relative. The web
+host in `host.js` is part of the deployment and provides the browser download.
+
 ## What it edits
 
 The save is loaded as JSON and written back preserving every field the editor does not touch.

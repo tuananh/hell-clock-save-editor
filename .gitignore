@@ -1,4 +1,5 @@
 .nsh/
+dist/
 target/
 test-save.json*
 tmp-*
