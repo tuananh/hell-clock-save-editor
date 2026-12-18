@@ -12,6 +12,7 @@ import {
 import { GEAR_GROUPS, GEAR_INFO, GEAR_SLOT_NAMES } from "../gearData";
 import { GEAR_ICONS } from "../gearIcons";
 import { IMPLICIT_CATEGORY_NAMES } from "../implicitData";
+import { CORRUPTED_CATEGORY, CORRUPTED_TEXT } from "../corruptedText";
 import { gearTooltip } from "./GearTooltip";
 import { GENERIC_RELIC_ICONS, RELIC_BG, RELIC_ICONS, TOOL_ICONS, UI } from "../icons";
 import { GRID_H, LOADOUT_H, displayPosition } from "../save";
@@ -127,7 +128,11 @@ function affixRow(affix: AffixInstance, index: number) {
 function implicitRow(implicit: ImplicitAffix, index: number) {
   const affix = implicit._relicAffixData;
   const def = AFFIXES[affix._relicAffixDefinitionId];
-  const name = def?.name ?? `Implicit ${affix._relicAffixDefinitionId}`;
+  const corrupted =
+    implicit._eImplicitAffixCategory === CORRUPTED_CATEGORY
+      ? CORRUPTED_TEXT[affix._relicAffixDefinitionId]
+      : null;
+  const name = corrupted?.name ?? def?.name ?? `Implicit ${affix._relicAffixDefinitionId}`;
   const color = RARITY_COLORS[def?.rarity ?? 0] ?? C.gold;
   return (
     <View

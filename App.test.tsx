@@ -383,7 +383,17 @@ test("adds an implicit affix in the relic editor", async () => {
   expect(app.shows("id:affix-row-286")).toBe(false);
   await app.press("id:implicit-category-3");
   await app.waitFor("id:affix-row-286");
+  await app.waitUntil(() => app.texts().includes("+10% Gold Gain"));
   expect(app.shows("id:affix-row-197")).toBe(false);
+  await app.type("id:affix-search", "Bombardment");
+  await app.waitFor("id:affix-row-246");
+  await app.waitUntil(() => app.texts().includes("+1 Skill Level: Bombardment"));
+  await app.waitUntil(() =>
+    app.texts().includes("Increases the Skill Level of Bombardment by 1."),
+  );
+  expect(app.shows("id:affix-row-243")).toBe(false);
+  await app.clear("id:affix-search");
+  await app.waitFor("id:affix-row-286");
   await app.press("id:affix-row-286");
   await app.waitFor("text:CORRUPTED · IMPLICIT #286");
   expect(app.shows("id:relic-editor")).toBe(true);

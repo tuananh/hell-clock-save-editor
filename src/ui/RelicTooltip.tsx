@@ -2,6 +2,7 @@ import { Image, Text, View } from "nsh";
 import { Tooltip } from "nsh/base";
 import { AFFIX_META } from "../affixMeta";
 import { AFFIXES, RARITY_COLORS, RELIC_MAP, SIZE_NAMES } from "../data";
+import { CORRUPTED_TEXT } from "../corruptedText";
 import { UI } from "../icons";
 import type { AffixInstance, ImplicitAffix, RelicItem } from "../save";
 import { C, formatNumber } from "./atoms";
@@ -86,6 +87,8 @@ function affixEffect(affix: AffixInstance, rank: number): string {
   if (!def) return `Affix ${affix._relicAffixDefinitionId}`;
   const meta = getMeta(affix._relicAffixDefinitionId);
   if (!meta) {
+    const corrupted = CORRUPTED_TEXT[affix._relicAffixDefinitionId];
+    if (corrupted) return corrupted.description;
     const desc = cleanText((def.desc ?? "").replace(/\{\d\}/g, "?"));
     if (desc) return desc;
     return cleanName(def.name, `Affix ${affix._relicAffixDefinitionId}`);

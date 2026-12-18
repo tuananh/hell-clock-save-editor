@@ -3,6 +3,7 @@ import { Input } from "nsh/base";
 import { AFFIX_LIST, RARITY_COLORS, RELIC_MAP } from "../data";
 import type { AffixDef } from "../data";
 import { IMPLICIT_CATEGORY_COLORS, IMPLICIT_CATEGORY_NAMES, IMPLICIT_POOLS } from "../implicitData";
+import { CORRUPTED_CATEGORY, CORRUPTED_TEXT } from "../corruptedText";
 import { UI } from "../icons";
 import {
   affixPickerMode,
@@ -15,6 +16,13 @@ import {
 } from "../state";
 import { C, button, cleanAffixDesc, pill } from "./atoms";
 
+function corruptedText(affix: AffixDef) {
+  if (affixPickerMode() !== "implicit" || implicitCategory() !== CORRUPTED_CATEGORY) {
+    return null;
+  }
+  return CORRUPTED_TEXT[affix.id] ?? null;
+}
+
 function results(): AffixDef[] {
   const query = affixQuery().trim().toLowerCase();
   let list = AFFIX_LIST;
@@ -25,19 +33,23 @@ function results(): AffixDef[] {
     list = list.filter((affix) => allowed.has(affix.id));
   }
   if (!query) return list;
-  return list.filter(
-    (affix) =>
-      affix.name.toLowerCase().includes(query) ||
+  return list.filter((affix) => {
+    const text = corruptedText(affix);
+    return (
+      (text?.name ?? affix.name).toLowerCase().includes(query) ||
+      (text?.description ?? affix.desc).toLowerCase().includes(query) ||
       affix.asset.toLowerCase().includes(query) ||
       String(affix.id) === query ||
-      String(affix.id) === query.replace(/^#/, "") ||
-      affix.desc.toLowerCase().includes(query),
-  );
+      String(affix.id) === query.replace(/^#/, "")
+    );
+  });
 }
 
 function affixRow(affix: AffixDef) {
   const color = RARITY_COLORS[affix.rarity] ?? C.gold;
-  const desc = cleanAffixDesc(affix.desc);
+  const corrupted = corruptedText(affix);
+  const name = corrupted?.name ?? affix.name;
+  const desc = corrupted?.description ?? cleanAffixDesc(affix.desc);
   return (
     <View
       testID={`affix-row-${affix.id}`}
@@ -65,7 +77,7 @@ function affixRow(affix: AffixDef) {
       <Image src={UI.affixBullet} style={{ width: 14, height: 14, marginTop: 4, tintColor: color }} />
       <View style={{ flex: 1, gap: 2 }}>
         <View class="flex-row items-center" style={{ gap: 7, flexWrap: "wrap" }}>
-          <Text style={{ fontSize: 16, color: C.text }}>{affix.name}</Text>
+          <Text style={{ fontSize: 16, color: C.text }}>{name}</Text>
           <Text style={{ fontSize: 11, color: C.faint }}>{`#${affix.id}`}</Text>
           <Text style={{ fontSize: 9, letterSpacing: 0.8, color }}>
             {affixPickerMode() === "implicit"

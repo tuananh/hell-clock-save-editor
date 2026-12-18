@@ -16,6 +16,7 @@ The header shows the Hell Clock logo and a GitHub icon linking to the source rep
 ![Relic tooltip](preview/16-relic-hover.png)
 ![Behavior affix tooltip](preview/18-behavior-tooltip.png)
 ![Implicit affix picker](preview/17-implicit-picker.png)
+![Corrupted implicit affixes](preview/20-corrupted-picker.png)
 ![Relic catalog search](preview/05-catalog.png)
 ![Rarity backgrounds](preview/08-rarities.png)
 
@@ -62,7 +63,8 @@ CLOSE button.
   - Explicit affixes: change roll ±0.05, set to max roll (1.20), lock/unlock, remove, add any affix from the
     full 407-affix catalog.
   - Implicit affixes: add from the game's per-size, per-category pools (Fury, Faith, Discipline, Corrupted),
-    inspect, and remove.
+    inspect, and remove. Corrupted choices are labelled with their real effects, with the wiki's +1/+2
+    Skill Level outcomes expanded into the game's per-skill implicit affixes.
   - Max out, max rolls, duplicate, delete.
 - **Tool tooltips** — hovering any Clockmaker's Tool below the equipped loadout shows its in-game tooltip:
   the tool name, current amount / 999, and the description from the game's localization.
@@ -126,7 +128,10 @@ The catalog and icons were extracted from the installed game (`Hell Clock_Data/S
 - 105 stat-modifier and 2 status-intensity affix formatting records (stat/status names, percentage formats
   and rank-upgrade modifiers) used by the relic tooltips; generated in `src/affixMeta.ts`.
 - The four relic-size implicit affix pools, keyed by Fury / Faith / Discipline / Corrupted category, used by
-  the implicit-affix picker; generated in `src/implicitData.ts`.
+  the implicit-affix picker; generated in `src/implicitData.ts`. Corrupted labels and effect text are in
+  `src/corruptedText.ts`, including the game's per-skill +1/+2 Skill Level variants (the wiki lists these
+  collectively as +1/+2 Skill Level). The current game data's Exalted/Grand corrupted pool also includes a
+  Max Summons affix that the wiki table does not list.
 - 198 relic icons, plus the 16 generic relic icons the game uses for non-unique relics by size and item tier,
   and the original relic background/frame textures, reused from the game files and
   tinted with the four rarity colours from `RelicInventoryConfig` (Common `#3a3535`, Magic `#3856a5`,
@@ -147,7 +152,7 @@ nsh test
 
 `App.test.tsx` covers rendering, the built-in sample save, the game-style Relics view, selecting a relic,
 the catalog and its description/lore search, editing/maxing/duplicating, RESET ALL, moving a relic, adding an explicit or implicit affix,
-the corrupted-relic overlay, the gear and rarity views, equipped-relic editing, the relic editor popup, the tool count popup,
+the corrupted-relic overlay, corrupted implicit-affix labels/search, the gear and rarity views, equipped-relic editing, the relic editor popup, the tool count popup,
 the gear editor popup and its embedded detail card, gear hover tooltips, tool hover tooltips for all nine tools, relic tooltips in both grids, the soul
 stone editor, the file-dialog load path, the header GitHub link and its URL tooltip, the Character tab
 summary, and Escape and outside-click dismissal of every popup.
@@ -166,6 +171,7 @@ src/gearIcons.ts        generated gear icon map (by definition and variant)
 src/gearStats.ts        generated gear variant stat modifiers, stat metadata and Blessed rarity range
 src/affixMeta.ts        generated affix stat/status names, formats and rank-upgrade modifiers
 src/implicitData.ts     generated relic-size implicit affix pools by Fury/Faith/Discipline/Corrupted category
+src/corruptedText.ts    display names and effect text for corrupted implicit affixes, including per-skill levels
 src/icons.ts            generated imports of relic icons and UI textures
 src/ui/                 HeaderBar, InventoryPanel, DetailPanel, CatalogModal,
                         AffixModal, GearEditorModal, ToolEditorModal, SoulEditorModal,
