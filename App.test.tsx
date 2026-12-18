@@ -325,6 +325,19 @@ test("adds a relic from the catalog", async () => {
   expect(app.shows("Added Blunderbuss")).toBe(true);
 });
 
+test("catalog search covers affix descriptions and lore", async () => {
+  const app = await open("./App.tsx", VIEW);
+  await loadDemoSave(app);
+  await app.press("id:add-relic");
+  await app.waitFor("text:RELIC CATALOG");
+  await app.type("id:catalog-search", "melee");
+  await app.waitFor("id:catalog-relic-86");
+  expect(app.shows("id:catalog-relic-0")).toBe(false);
+  await app.clear("id:catalog-search");
+  await app.type("id:catalog-search", "barricaded");
+  await app.waitFor("id:catalog-relic-11");
+});
+
 test("edits the selected relic", async () => {
   const app = await open("./App.tsx", VIEW);
   await loadDemoSave(app);

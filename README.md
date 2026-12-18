@@ -16,6 +16,7 @@ The header shows the Hell Clock logo and a GitHub icon linking to the source rep
 ![Relic tooltip](preview/16-relic-hover.png)
 ![Behavior affix tooltip](preview/18-behavior-tooltip.png)
 ![Implicit affix picker](preview/17-implicit-picker.png)
+![Relic catalog search](preview/05-catalog.png)
 ![Rarity backgrounds](preview/08-rarities.png)
 
 ## Run
@@ -72,8 +73,10 @@ CLOSE button.
   with ±1K / ±10K / ±100K and MIN steps. Changes apply immediately and participate in Undo, RESET ALL, and
   SAVE.
 - **Adding relics** — searchable catalog of all 198 relic bases with filters (size, unique only), preview,
-  and tier/rank/rarity/god-rolls controls. Affixes are filled the way the game does it: intrinsic affix,
-  then picks from the base's primary/secondary pools, plus the rarity's extra affix by size.
+  and tier/rank/rarity/god-rolls controls. Search covers the relic name, asset, lore, size, generic/unique
+  type, intrinsic affix names and descriptions, and all affix-pool names and descriptions (plus exact base
+  id); multiple words must all match. Affixes are filled the way the game does it: intrinsic affix, then
+  picks from the base's primary/secondary pools, plus the rarity's extra affix by size.
 - **Moving** — select a relic, press **MOVE** in the editor popup, then press an empty grid cell to move it
   there (the target area must fit).
 - **Grid orientation** — the save stores `_position.y` from the bottom; the editor converts it for display
@@ -141,7 +144,7 @@ nsh test
 ```
 
 `App.test.tsx` covers rendering, the built-in sample save, the game-style Relics view, selecting a relic,
-the catalog, editing/maxing/duplicating, RESET ALL, moving a relic, adding an explicit or implicit affix,
+the catalog and its description/lore search, editing/maxing/duplicating, RESET ALL, moving a relic, adding an explicit or implicit affix,
 the corrupted-relic overlay, the gear and rarity views, equipped-relic editing, the relic editor popup, the tool count popup,
 the gear editor popup and its embedded detail card, gear hover tooltips, tool hover tooltips for all nine tools, relic tooltips in both grids, the soul
 stone editor, the file-dialog load path, the header GitHub link and its URL tooltip, the Character tab

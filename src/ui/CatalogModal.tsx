@@ -25,20 +25,49 @@ import {
 } from "../state";
 import { C, button, pill } from "./atoms";
 
+function searchText(relic: RelicDef): string {
+  const affixIds = new Set([
+    ...relic.intrinsic,
+    ...relic.primaryPool,
+    ...relic.secondaryPool,
+  ]);
+  const affixes = [...affixIds]
+    .map((id) => {
+      const affix = AFFIXES[id];
+      return affix ? `${affix.name} ${affix.desc ?? ""} ${affix.asset}` : "";
+    })
+    .join(" ");
+  return [
+    relic.name,
+    relic.asset,
+    relic.lore,
+    SIZE_NAMES[relic.size],
+    relic.isGeneric ? "generic" : "unique",
+    affixes,
+  ]
+    .join(" ")
+    .toLowerCase();
+}
+
+const RELIC_SEARCH_TEXT = new Map<number, string>(
+  RELICS.map((relic) => [relic.id, searchText(relic)]),
+);
+
 function results(): RelicDef[] {
-  const query = catalogQuery().trim().toLowerCase();
+  const raw = catalogQuery().trim();
+  const query = raw.toLowerCase();
   const size = catalogSize();
   const uniqueOnly = catalogUniqueOnly();
+  const tokens = query.split(/\s+/).filter(Boolean);
   return RELICS.filter((relic) => {
     if (size >= 0 && relic.size !== size) return false;
     if (uniqueOnly && relic.isGeneric) return false;
     if (!query) return true;
-    return (
-      relic.name.toLowerCase().includes(query) ||
-      relic.asset.toLowerCase().includes(query) ||
-      String(relic.id) === query ||
-      String(relic.id) === query.replace(/^#/, "")
-    );
+    if (String(relic.id) === query || String(relic.id) === query.replace(/^#/, "")) {
+      return true;
+    }
+    const haystack = RELIC_SEARCH_TEXT.get(relic.id) ?? "";
+    return tokens.every((token) => haystack.includes(token));
   });
 }
 
@@ -255,7 +284,7 @@ export function CatalogModal() {
             testID="catalog-search"
             value={catalogQuery()}
             onChange={({ value }) => catalogQuery.set(value)}
-            placeholder="Search relics by name, asset or base id…"
+            placeholder="Search relics by name, description, affix or base id…"
             style={{
               flex: 1,
               minWidth: 260,
