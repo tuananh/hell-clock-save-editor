@@ -1,4 +1,4 @@
-import { Picker, signal } from "nsh";
+import { Picker, host, platform, signal } from "nsh";
 import { pickSavePath } from "nsh/desktop";
 import fs from "fs/promises";
 import os from "os";
@@ -171,6 +171,9 @@ export async function loadFromPath(path: string): Promise<void> {
     loadDemo();
     return;
   }
+  // Browsers cannot read a local save path. Their files come through LOAD's
+  // picker, so do not try the desktop default path at startup.
+  if (platform.os === "web") return;
   const generation = loadGeneration();
   busy.set(true);
   try {
@@ -259,6 +262,10 @@ export async function saveTo(path: string): Promise<boolean> {
 }
 
 export async function saveCurrent(): Promise<void> {
+  if (platform.os === "web") {
+    await downloadSave();
+    return;
+  }
   const path = filePath();
   if (!path) {
     await saveAs();
@@ -267,7 +274,46 @@ export async function saveCurrent(): Promise<void> {
   await saveTo(path);
 }
 
+function downloadFileName(): string {
+  const base = filePath().trim().split(/[\\/]/).pop() ?? "";
+  return base.toLowerCase().endsWith(".json") ? base : "PlayerSave0.json";
+}
+
+async function downloadSave(): Promise<boolean> {
+  const current = saveData();
+  if (!current) {
+    status.set("No save loaded");
+    return false;
+  }
+  if (!host.available()) {
+    status.set("Download failed: this build has no browser download host");
+    return false;
+  }
+  const filename = downloadFileName();
+  busy.set(true);
+  try {
+    await host.call("download", {
+      filename,
+      content: serializeSave(current),
+      mime: "application/json",
+    });
+    savedSerialized.set(JSON.stringify(current));
+    dirty.set(false);
+    status.set(`Downloaded ${filename}`);
+    return true;
+  } catch (error) {
+    status.set("Download failed: " + errMsg(error));
+    return false;
+  } finally {
+    busy.set(false);
+  }
+}
+
 export async function saveAs(): Promise<void> {
+  if (platform.os === "web") {
+    await downloadSave();
+    return;
+  }
   try {
     const path = await pickSavePath({
       title: "Save Hell Clock Save",

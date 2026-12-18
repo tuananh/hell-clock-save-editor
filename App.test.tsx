@@ -475,3 +475,30 @@ test("shows the equipped gear with icons", async () => {
   expect(app.shows("Subnosed Nickel Revolver")).toBe(true);
 });
 
+test("web SAVE and SAVE AS download the save through the page host", async () => {
+  const app = await open("./App.tsx", {
+    ...VIEW,
+    platform: "web",
+    host: {
+      handlers: {
+        download: (data: any) => ({ filename: data.filename }),
+      },
+    },
+  });
+  expect(app.texts().some((text: string) => text.includes("Load failed"))).toBe(false);
+  await loadDemoSave(app);
+  await app.press("id:save");
+  await app.waitUntil(() => app.host.calls().length === 1);
+  const first = app.host.calls()[0] as any;
+  expect(first.name).toBe("download");
+  expect(first.data.filename).toBe("PlayerSave0.json");
+  expect(first.data.mime).toBe("application/json");
+  const downloaded = JSON.parse(first.data.content);
+  expect(downloaded.externalInventorySaveData.ItemPages.length).toBeGreaterThan(0);
+  expect(app.texts()).toContain("Downloaded PlayerSave0.json");
+  expect(app.texts().some((text: string) => text.includes("Save As failed"))).toBe(false);
+
+  await app.press("id:save-as");
+  await app.waitUntil(() => app.host.calls().length === 2);
+  expect(app.host.calls()[1].name).toBe("download");
+});

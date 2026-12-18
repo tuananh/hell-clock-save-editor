@@ -27,8 +27,9 @@ cd ~/Code/hell-clock-editor
 nsh run
 ```
 
-That opens the GTK 4 window (or use `nsh run --target web` for the browser build). The editor auto-loads
-`PlayerSave0.json` from the Hell Clock Proton save folder when the app starts.
+That opens the GTK 4 window (or use `nsh run --target web` for the browser build). On the desktop the
+editor auto-loads `PlayerSave0.json` from the Hell Clock Proton save folder when the app starts. The web
+build cannot read that folder, so use **LOAD** to pick a save file there.
 
 ## What it edits
 
@@ -109,6 +110,10 @@ The default save is loaded automatically at startup from:
   dialog; after you choose a location, later SAVE presses write there.
 - **SAVE AS** opens the system save dialog; the chosen file becomes the active save for later SAVE presses
   (the chosen path must be under a granted folder).
+- **Web** — **SAVE** and **SAVE AS** download the current save as `PlayerSave0.json` through the browser
+  instead of writing to the game's folder. The web build uses `host.js` (configured as `web.host` in
+  `nsh.json`) for that download. Restart `nsh run --target web` after changing the host module. On desktop
+  the file and backup behavior above is unchanged.
 - **RESET ALL** restores the save to the state it was loaded with. If you had already saved, use SAVE after
   the reset to write the original state back.
 
@@ -163,6 +168,7 @@ coordinate conversion.
 
 ```
 App.tsx                 entry: window, header, panels, modals
+host.js                 browser host function that downloads a save file on the web
 src/state.ts            signals and all load/save/edit actions
 src/save.ts             save types, placement, auto-affix generation, parsing
 src/data.ts             generated relic/affix/currency/gear definitions

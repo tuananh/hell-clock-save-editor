@@ -47,7 +47,7 @@ function sourceTooltip() {
 function statusColor(message: string): string {
   const lower = message.toLowerCase();
   if (lower.includes("failed") || lower.includes("cannot") || lower.includes("does not")) return C.redHi;
-  if (lower.includes("saved")) return C.greenHi;
+  if (lower.includes("saved") || lower.includes("downloaded")) return C.greenHi;
   if (lower.includes("loaded")) return C.gold;
   return C.dim;
 }

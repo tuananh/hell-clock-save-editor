@@ -16,6 +16,9 @@
       ]
     },
     "picker": true,
+    "host": [
+      "download"
+    ],
     "homeDir": true,
     "windows": true,
     "openUrl": {
@@ -24,6 +27,9 @@
       ]
     },
     "application": true
+  },
+  "web": {
+    "host": "./host.js"
   },
   "window": {
     "defaultSize": {
