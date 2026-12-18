@@ -1,0 +1,39 @@
+{
+  "name": "Hell Clock Save Editor",
+  "id": "com.example.hellclockeditor",
+  "version": "1.0.0",
+  "build": 1,
+  "appearance": "dark",
+  "capabilities": {
+    "fs": {
+      "read": [
+        ".",
+        "${homeDir}/.local/share/Steam/steamapps/compatdata/1782460/pfx/drive_c/users/steamuser/AppData/LocalLow/Rogue Snail/Hell Clock"
+      ],
+      "write": [
+        ".",
+        "${homeDir}/.local/share/Steam/steamapps/compatdata/1782460/pfx/drive_c/users/steamuser/AppData/LocalLow/Rogue Snail/Hell Clock"
+      ]
+    },
+    "picker": true,
+    "homeDir": true,
+    "windows": true,
+    "openUrl": {
+      "schemes": [
+        "https"
+      ]
+    },
+    "application": true
+  },
+  "window": {
+    "defaultSize": {
+      "width": 1440,
+      "height": 920
+    },
+    "minSize": {
+      "width": 900,
+      "height": 900
+    },
+    "title": "Hell Clock Save Editor"
+  }
+}

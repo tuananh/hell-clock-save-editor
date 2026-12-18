@@ -1,0 +1,421 @@
+id,name,rarity,name_key,description,asset
+0,Recovery,Common,LifeRegenOnKillAffixName,{0} {1} on Kill,LifeRegenOnKillAffix
+1,Devotion,Common,ManaRegenOnKillAffixName,{0} {1} on Kill,ManaRegenOnKillAffix
+2,Dasher's,Magic,ShadowDashGenericMagicAffixName,Shadow Dash charges {0},Shadow Dash - Rare - AddCharges Affix
+3,Lacerator's,Magic,ShadowDashChanceToBleedAffixName,Shadow Dash has {0} chance to apply Bleed on hit,Shadow Dash - Rare - DashChanceToBleed Affix
+5,Dasher's,Magic,ShadowDashGenericMagicAffixName,Shadow Dash causes a delayed explosion on all enemies hit dealing {0} damage,ShadowDash - DelayedExplosion - Rare Affix
+6,Dasher's,Magic,ShadowDashGenericMagicAffixName,Shadow Dash heals {0} of Life on hit,ShadowDashLifeStealAffixDefinition
+10,Incinerator's,Magic,SplitshotChanceToIgniteAffixName,Split Shot has {0} chance to apply Ignite on Healthy Targets,Splitshot - Rare - ChanceToIgniteHealthyTarget Affix
+11,Sting,Rare,StingUniqueRelicName,{0} {1},SplitshotCloseDamageBonusAffixDefinition
+12,Sharpshooter's,Rare,RepeaterGenericMagicAffixName,"Enemies killed by Repeater explode, dealing {0} of Repeater's damage as Plague Damage in a small area.",Repeater - Last Prayer - Explode on Kill Affix
+13,Gunslinger's,Rare,SplitshotGenericMagicAffixName,,SplitshotMaimOnHitAffixDefinition
+14,Relentless,Magic,SplitShotDamageManaCostAffixName,Split Shot deals {0} damage but costs 50% more Mana,Splitshot - Rare - Increased Damage and ManaCost Affix
+15,Gunslinger's,Rare,SplitshotGenericMagicAffixName,,SplitshotManaRegenOnHitAffixDefinition
+16,Gunslinger's,Magic,SplitshotGenericMagicAffixName,Split Shot Damage is increased by {0} of the Player’s Maximum Mana,Splitshot - Rare - ManaToDamageConversion Affix
+17,Gunslinger's,Rare,SplitshotGenericMagicAffixName,Split Shot pierces 2 additional enemies. Gain {0} damage for each enemy pierced.,Split Shot - Spearhead - Pierce Affix
+23,Flames,Common,AdditionalFireDamageAffixName,{1} {0},AdditionalFireDamageAffix
+24,Thunder,Common,AdditionalLightningDamageAffixName,{1} {0},AdditionalLightningDamageAffix
+25,Swiftness,Common,AttackSpeedAffixName,{1} {0},AttackSpeedAffix
+26,Aptitude,Common,CooldownSpeedAffixName,{1} {0},CooldownSpeedAffix
+27,Keen Eyes,Common,CriticalChanceAffixName,{1} {0},CriticalChanceAffix
+28,Lethality,Common,CriticalDamageAffixName,{1} {0},CriticalDamageAffix
+29,Damage,Common,DamageAffixName,{1} {0},BaseDamageAffix
+30,Learning,Common,ExperienceGainAffixName,{1} {0},ExperienceGainAffix
+31,Fire Protection,Common,FireResistanceAffixName,{1} {0},FireResistanceAffix
+32,Luck,Common,ItemFindAffixName,{1} {0},ItemFindAffix_old
+33,Life,Common,LifeAffixName,{1} {0},BaseLifeAffix
+34,Lightning Protection,Common,LightningResistanceAffixName,{1} {0},LightningResistanceAffix
+35,Holiness,Common,MagicResistanceAffixName,{1} {0},MagicResistanceAffix_OLD
+36,Mana,Common,ManaAffixName,{1} {0},BaseManaAffix
+37,Mobility,Common,MovementSpeedAffixName,{1} {0},MovementSpeedAffix
+38,Physical Resistance,Common,PhysicalResistanceAffixName,{1} {0},PhysicalResistanceAffix
+39,Plague Protection,Common,PlagueResistanceAffixName,{1} {0},PlagueResistanceAffix
+46,Penitent,Magic,TheOldBellGenericMagicAffixName,The Old Bell has {0} chance to Stun Enemies for {1}s,The Old Bell - Rare - ChanceToStun Affix
+47,Dasher's,Rare,ShadowDashGenericMagicAffixName,,ShadowDash ChanceToWeaken - Rare Affix
+49,Sharpener's,Rare,ReflexesGenericMagicAffixName,Spectral Knives is converted to Lighting and deals {0} damage.,Reflexes - Blue Calcite - Lightning Damage Conversion Affix
+50,Sharpener's,Magic,ReflexesGenericMagicAffixName,Converts {0} of your Movement Speed into Reflexes damage,Reflexes - Rare - MoveSpeedDamageConversion Affix
+53,Sharpener's,Rare,ReflexesGenericMagicAffixName,,ReflexesDamageMultiplierPerTargetDebuffAffixDefinition
+54,Dasher's,Rare,ShadowDashGenericMagicAffixName,Shadow Dash hits on Bleeding enemies deal {0} of all pending Bleed damage as a small Physical explosion. Consumes all Bleed stacks on the enemy.,Shadow Dash - Skull of the Vulture - Explode Bleeding Affix
+55,Sharpener's,Rare,ReflexesGenericMagicAffixName,Each Spectral Knives hit regenerates {0} Mana.,Reflexes - Delicate Rosary - Mana Regen on Hit Affix
+56,Butcher's,Magic,ReflexesChanceToBleedAffixName,Reflexes has {0} chance to apply Bleed,Reflexes - Rare - ChanceToBleed Affix
+58,Sharpener's,Magic,ReflexesGenericMagicAffixName,Increases Reflexes damage by {0} while moving,Reflexes - Rare - MovingDamage Affix
+59,Sharpener's,Rare,ReflexesGenericMagicAffixName,Repeater deals {0} damage to Slowed enemies.,Repeater - Arapuca - Damage on Slowed Affix
+60,Sharpener's,Magic,ReflexesGenericMagicAffixName,Reflexes has {0} chance to apply Exposed for 2 Seconds,Reflexes - Rare  - ChanceToExposed Affix
+61,Deadeye's,Magic,MarksmanSkillsChanceToPierceAffixName,Marksman Skills has {0} chance to pierce dealing {1} Damage,Marksman - Rare - ChanceToPierce Affix
+63,Sharpener's,Magic,ReflexesGenericMagicAffixName,"Reflexes doesn’t cost Mana but leeches {0} Life, which is also applied as additional Reflexes damage",Reflexes - Rare - LifeCost Affix
+64,Sharpener's,Magic,ReflexesGenericMagicAffixName,Reflexes Leech {0} of Life on Hit,ReflexesLifeStealAffixDefinition
+65,Sharpener's,Rare,ReflexesGenericMagicAffixName,Reflexes hits generates a barrier for {0} seconds,ReflexesBarrierOnHitAffixDefinition
+66,Dasher's,Rare,ShadowDashGenericMagicAffixName,"Shadow Dash has no cooldown and no Mana cost, but drains {0} Life when activated",ShadowDash - Wheel of Death - Life Cost Affix
+67,Dasher's,Rare,ShadowDashGenericMagicAffixName,"Hitting enemies with Shadow Dash increases all damage by an additional 20% for {0} seconds, stacking up to 5 times.",Shadow Dash - Skull of the Beast - Hit Damage Bonus Affix
+68,Dasher's,Magic,ShadowDashGenericMagicAffixName,Shadow Dash has {0} chance to apply Exposed for {1}s,Shadow Dash - Rare - ChanceToExposed Affix
+69,Dasher's,Magic,ShadowDashGenericMagicAffixName,Shadow Dash has {0} chance to apply Oiled to enemies hit for {1}s.,Shadow Dash - Rare - Chance to Oiled Affix
+71,Dasher's,Rare,ShadowDashGenericMagicAffixName,Shadow Dash execute targets with Life bellow {0},ShadowDash - ExecuteLowLife - Unique Affix
+72,Dasher's,Rare,ShadowDashGenericMagicAffixName,,ShadowDashCleanseAffixDefinition
+75,Sharpener's,Magic,ReflexesGenericMagicAffixName,Each kill by Reflexes increases damage by 20% for {0} seconds,Reflexes - Rare - DamageBonusOnKill Affix
+76,Blood Bath's,Magic,ReflexesLifeLinkUniqueRelicName,"All enemies hit by Reflexes get Lifelinked. When a Lifelinkedenemy dies, all Lifelinkedenemies receive {0} of its Maximum Life as damage",Reflexes - LifeLinkOnHit - Unique Affix
+77,Sharpener's,Rare,ReflexesGenericMagicAffixName,Spectral Knives knives bounce to nearby targets on hit. Max bounces: {0}.,Reflexes - Battered Sheath - Bounce Affix
+78,Sharpener's,Magic,ReflexesGenericMagicAffixName,Reflexes kills generate another Knife,Reflexes - Rare - KnifeRegenOnKillTarget Affix
+79,Gunslinger's,Rare,SplitshotGenericMagicAffixName,"Converts Split Shot into a single bullet that deals Physical damage equal to {0} of the original damage, multiplied by its current Projectile Amount. Pierces 2 additional enemies.",Split Shot - Blunderbuss - Charged Shot Affix
+80,Molten Relic,Rare,MoltenRelicUniqueRelicName,"Converts all Repeater damage to Fire and adds a {0} chance on hit to launch a grenade, dealing {1} of Repeater's damage as a Fire explosion.",Repeater - Molten Relic - Grenade On Hit Affix
+81,Banner of Faith,Rare,BannerOfFaithUniqueRelicName,Double Knives hits have {0} Life Leech,Double Knives - Banner of Faith - Life Steal Affix
+83,Hastener's,Magic,ShadowDashRecoverCooldowAffixName,Reduces the Cooldown of all skills by {0}s for each enemy hit by Shadow Dash,Shadow Dash - Rare - RecoverCooldown Affix
+84,Speedster's,Magic,ShadowDashMoveSpeedDamageAffixName,Converts {0} of your Movement Speed into Shadow Dash damage,Shadow Dash - Rare - MoveSpeedDamage Affix
+85,Blight,Common,AdditionalPlagueDamageAffixName,{1} {0},AdditionalPlagueDamageAffix
+86,Slasher,Rare,DoubleKnivesGenericMagicAffixName,Double Knives adds {0} base chance to apply Bleed on Physical Critical Hits.,Double Knives - Bloody Thorn - Critical Bleeds Affix
+87,Slow Time - Poem Never Recited - Applies Oiled Affix,Rare,SlowTimeGenericMagicAffixName,"Enemies affected by Slow Time or Judgement become Oiled (Fire damage instantly Ignites Oiled Enemies, dealing Ignite damage 2 times faster).",Slow Time - Poem Never Recited - Applies Oiled Affix
+88,Penitent,Rare,TheOldBellGenericMagicAffixName,"The Old Bell's Mana cost is replaced by {1} of Maximum Life, and also applies {2} of Maximum Life as additional damage (max bonus is {0})",The Old Bell - The Sacrificed - Life Cost to Damage Affix
+89,Gunslinger's,Rare,SplitshotGenericMagicAffixName,"Marksman Skills that deal Physical damage to Ignited enemies trigger a Fire explosion, dealing {0} of the triggering damage and consuming the Ignited status.",All Bullet Skills - Powder Bag - Physical Explode Ignited Affix
+90,Penitent,Rare,TheOldBellGenericMagicAffixName,The Old Bell's damage is increased by 3% of Current Mana (maximum bonus is {0}),The Old Bell - Unshakable Faith - Mana to Damage Affix
+91,Death Notary,Rare,DeathNotaryUniqueRelicName,Enemies affected by Slow Time become Exposed (take +30%[x] damage from all sources). Slow Time duration is reduced by {0}.,Slow Time - Death Notary - Expose Enemies Affix
+92,Sharpener's,Rare,ReflexesGenericMagicAffixName,"Spectral Knives hits increase Movement Speed and Melee Attack Speed by 3% for {0} seconds, stacking up to 5 times.",Reflexes - Caatinga Hunter - Move Speed on Hit Affix
+93,Dasher's,Rare,ShadowDashGenericMagicAffixName,"Hitting enemies with Shadow Dash increases Maximum Mana by 6%[+] for {0} seconds, stacking up to 5 times.",Shadow Dash - Skull of Wisdom - Hit Mana Bonus Affix
+94,Martyr,Rare,ClosedBodyMartyrName,Closed Body grants {0} of your Missing Life as additional Conviction on Activation.,Closed Body - Martyr - Missing Life Bonus Conviction
+95,Holy Water,Rare,PotionConvictionRegenName,Potions provide {0} of their value as Conviction instead of Life and increase Conviction Decay Resistance by 100% for {1} seconds.,Potion - Conviction Regen
+96,Cooldown Recharge Potion,Magic,PotionCooldownRechargeAffixName,Potions recharges the Cooldown of all Skills in {0},Potion - Cooldown Recharge - Magic Affix
+97,Mother of Perpetual Help,Rare,SlowTimePlayerBarrierBuffAffixName,"While inside Slow Time's area of effect, gain {0} of your Maximum Conviction per second",Slow Time - Mother of Perpetual Help - Barrier Buff Affix
+98,Sharpener's,Rare,ReflexesGenericMagicAffixName,"Grants {1} of Max Conviction on kill. Additionally, all Marksman Skills drain {2} of current Conviction on use and deal the same amount as additional Lightning damage (maximum {0}).",All Bullet Skills - Silver Bullets - Conviction Damage Bonus Affix
+99,Tempest,Rare,TempestUniqueRelicName,"Double Knives' damage is increased by {0} of your Movement Speed and Converted to Lightning. Additionally, Critical Hits with Double Knives trigger an Electric Wave that deals {1} of Double Knives' damage to nearby enemies.",Double Knives - Tempest - Lightning and  Move Speed Damage Affix
+100,Conviction,Common,ConvictionAffixName,{1} {0},ConvictionAffix
+101,Memories,Common,TrinketDropChanceAffixName,{1} {0},TrinketDropChanceAffix
+102,Legacy,Common,RelicDropChanceAffixName,{1} {0},RelicDropChanceAffix
+103,Power,Common,AdditionalPhysicalDamageAffixName,{1} {0},AdditionalPhysicalDamageAffix
+104,Souls,Common,SoulStoneGainAffixName,{1} {0},SoulstoneGainAffix
+105,Wealth,Common,GoldGainAffixName,{1} {0},GoldGainAffix
+106,Laceration,Common,ChanceToApplyBleedingAffixName,{1} {0},ChanceToApplyBleedingAffix
+107,Ignition,Common,ChanceToApplyIgnitedAffixName,{1} {0},ChanceToApplyIgnitedAffix
+108,Precision,Common,CriticalChanceMultiplierAffixName,{1} Critical Chance Multiplier,CriticalChanceMultiplierAffix
+109,Lethality,Common,CriticalDamageAffixName,{1} {0},CriticalDamageMultiplierAffix
+110,Fire,Common,FireDamageAffixName,{1} {0},FireDamageBonusAffix
+111,Lightning,Common,LightningDamageAffixName,{1} {0},LightningDamageBonusAffix
+112,Strength,Common,PhysicalDamageAffixName,{1} {0},PhysicalDamageBonusAffix
+113,Plague,Common,PlagueDamageAffixName,{1} {0},PlagueDamageBonusAffix
+114,Conviction,Common,ConvictionGainAffixName,{1} {0},ConvictionGainAffix
+115,Faith,Common,ManaRegenAffixName,{1} {0},ManaRegenAffix
+116,Health,Common,LifeMultiplierAffixName,{1} {0},Life Multiplier Affix
+117,Spirit,Common,ManaMultiplierAffixName,{1} {0},Mana Multiplier Affix
+118,Hellfire,Magic,RepeaterDamageManaCostAffixName,Repeater deals {0} damage but costs 50% more Mana,Repeater - Rare - Increased Damage and ManaCost Affix
+119,Savage,Magic,DoubleKnivesDamageManaCostAffixName,Double Knives deals {0} damage but costs 50% more Mana,Double Knives - Rare - Increased Damage and ManaCost Affix
+120,Colossal,Magic,TheOldBellDamageManaCostAffixName,Old Bell deals {0} damage but costs 50% more Mana,The Old Bell - Rare - Increased Damage and ManaCost Affix
+121,Frugal,Magic,RepeaterReduceManaCostAffixName,Repeater's Mana cost reduced by {0},Repeater - Rare - Reduced ManaCost Affix
+122,Prudency,Common,ManaCostMultiplierAffixName,{1} {0},Mana Cost MultiplierAffix
+123,Spiritual,Magic,PotionManaRegenAffixName,Recovering Life with Potions will also recover {0} of the value as Mana,Potion - Mana Regen
+124,Siegebreaker,Magic,MarsksmanSkillsCloseDamageAffixName,Marksman Skills deal +{0} damage to Close Enemies,All Bullet Skills - Rare - Close Damage Bonus Affix
+125,Bloodthirsty,Magic,MeleeSkillsCriticalDamageLifestealAffixName,Critical Hits with Melee Skills will Leech {0} Life,All Melee Skills - Rare - Critical Damage Lifesteal Affix
+126,Arcanist's,Magic,ClosedBodyRegainManaAffixName,Closed Body recovers {0} Mana on use,Closed Body - Rare - Regain Mana On Use Affix
+127,Voidstrider,Magic,ShadowDashInstantCooldownChanceAffixName,Shadow Dash has {0} chance to instantly recover Cooldown on use,Shadow Dash - Rare - Instant Cooldown Chance Affix
+128,Emberborne,Magic,IgnitedIntensityAffixName,,Ignited Damage Affix
+129,Plagueborn,Magic,BlightedIntensityAffixName,{1} {0} Status Intensity,Blighted Intensity Affix
+130,Bloodborne,Magic,BleedIntensityAffixName,,Bleed Damage Affix
+131,Stormborn,Magic,ShockedIntensityAffixName,{1} {0} Status Intensity,Stat - Rare - Shocked Intensity Affix
+132,Slasher,Rare,DoubleKnivesGenericMagicAffixName,Double Knives doesn't slow you down,Double Knives - Scouts Medal - No Move Speed Penalty Affix
+133,Crown of Thorns,Rare,CrownOfThornsUniqueRelicName,"Convert Holy Rosary's damage to Physical, {0} Chance to Bleed.",Holy Rosary - Crown of Thorns - Physical Damage Affix
+134,Colonel's Insignia,Rare,ColonelsInsigniaUniqueRelicName,"Bombardment now follows the player, gains {0} increased damage rate.",Bombardment - Colonels Insignia - Follow Caster Affix
+135,Toll of the Dead,Rare,TollOfTheDeadUniqueRelicName,The Old Bell spawns {1} Spirits of the Canudos Catholic Guard for {0}s (max 4).,The Old Bell - Toll of the Dead - Summon Companion Affix
+136,Call of the Guard,Rare,CallOfTheGuardUniqueRelicName,"Summon the Guard activation buff replaced by ""Double the amount of guards for {0}s.""",Summon The Guard - Call of the Guard - Double Companions on Activation
+137,Northerner Belt,Rare,NorthernerBeltUniqueRelicName,Cast Lasso on Critical Damage ({0}s Cooldown.),Lasso - Northerner Belt - Cast on Crit Affix
+138,Mark of the Vulture,Rare,MarkOfTheVultureUniqueRelicName,"Veil of Quills hits inflict a stack of Vulture's Mark. When enemies reach {1} stacks of Vulture's Mark they explode, dealing {0} Plague damage in an area.",Veil of Quills - Mark of the Vulture - Stack and Explode Affix
+139,Bloodied Doll,Rare,BloodiedDollUniqueRelicName,Spells gain {0} damage per active summon.,All Spell Skills - Bloodied Doll - Additional Damage Per Summon Affix
+140,Book of Sin,Rare,BookOfSinUniqueRelicName,Cast Judgement automatically on the position of enemies when they die ({0}s Cooldown).,Judgement - Book of Sin - Cast on Kill Debuffed Target Affix
+141,Written Promise,Rare,WrittenPromiseUniqueRelicName,Spells gain 6% of your conviction as damage (max bonus is {0}),All Spell Skills - Written Promise - Additional Damage Per Conviction Affix
+142,Mandacaru,Rare,MandacaruUniqueRelicName,Spectral Knives deal {0} damage against Bleeding enemies.,Reflexes - Mandacaru - Damage Against Bleeding Affix
+143,Bead Necklace,Rare,BeadNecklaceUniqueRelicName,Holy Rosary fires automatically for every {0} meters you move.,Holy Rosary - Bead Necklace - Cast on Move Distance Affix
+144,Golden Chaplet,Rare,GoldenChapletUniqueRelicName,Holy Rosary orbits the player at constant distance dealing {0} damage.,Holy Rosary - Golden Chaplet - Orbit Around Target Affix
+145,Worker's Tools,Rare,WorkersToolsUniqueRelicName,"Holy Rosary is cast from active Summons instead. New Base Damage is {0}, Holy Rosary projectiles max Pierce is now 1.",Holy Rosary - Workers Tools - Use Summon as Target Affix
+146,Feathered Dagger,Rare,FeatheredDaggerUniqueRelicName,Veil of Quills pierces 3 additional enemies. Deals {0} reduced damage per enemy pierced.,Veil of Quills - Feathered Dagger - Pierce Affix
+147,Barbed Wire,Rare,BarbedWireUniqueRelicName,Lasso always applies Bleed. Global Bleed Duration increased by {0}.,Lasso - Barbed Wire - Guaranteed Bleed Affix
+148,Looking Glass,Rare,LookingGlassUniqueRelicName,Kills with Spells grants {0} Mana regen for {1}s.,All Spell Skills - Looking Glass - Mana Regen on Kill Affix
+149,Stolen Weapons,Rare,StolenWeaponsUniqueRelicName,"Summon the Guard attacks are replaced by Split Shot. Their damage is reduced to {0}, multiplied by Split Shot damage. Delay between attacks is doubled.",Summon The Guard - Stolen Weapons - Alternative Attack using Splitshot
+150,Memorial Candle,Rare,MemorialCandleUniqueRelicName,Judgement becomes a persistent area that lasts for {0}s.,Judgement - Memorial Candle - Persistent AoE Affix
+151,Bundle of Rope,Rare,BundleOfRopeUniqueRelicName,Lasso applies {0} Lifelink on enemies for {1}s.,Lasso - Bundle of Rope - Lifelink on Hit Affix
+152,Ashes of Mourning,Rare,AshesOfMourningUniqueRelicName,"Bombardment deals Plague damage, Hits recover {0} of cooldowns for all other Skills.",Bombardment - Ashes of Mourning - Plague Damage and Cooldown on Hit Affix
+153,Spiked Chains,Rare,SpikedChainsUniqueRelicName,Bleeding enemies deal {0} reduced damage on you.,All Skills - Spiked Chains - Bleeding Enemies Less Damage Affix
+154,Death Worship,Rare,DeathWorshipUniqueRelicName,Shadow Dash gains the Melee Skill Tag and deals {0} Damage.,ShadowDash - Death Worship - Add Melee Tag Affix
+155,Small Coffee,Rare,CafezinhoUniqueRelicName,"Matadeira gains {1} extra charges, deal {0} damage.",Matadeira - Cafezinho - Extra Charges Affix Definition
+156,Round Shot,Rare,CannonballUniqueRelicName,Converts Matadeira to Physical damage with {0} increased damage and no damage over time effects.,Matadeira - Cannonball - Physical Single Instance Area Definition
+157,Ancestral Memory,Rare,AncestralMemoryUniqueRelicName,"Converts Feitor's Lash to Physical. When you cast it, a spirit briefly appears and cast it a second time dealing {0} of the original damage. Counts as a Summon and scales with Summon damage.",Feitors Lash - Ancestral Memory - Recast with Summon Affix Definition
+158,Settle the Score,Rare,SettleTheScoreUniqueRelicName,Every 3rd use of Feitor's Lash deals {0} Damage with {1} Increased Area.,Feitors Lash - Settle the Score - Third Strike Bonus Affix Definition
+159,Burning Shackles,Rare,BurningShacklesUniqueRelicName,Feitor's Lash consume Ignite on enemies and deals {0} of all pending Ignite damage as a Fire hit.,Feitors Lash - Burning Shackles - Explode Ignite Affix Definition
+160,Righteous Blade,Rare,RighteousBladeUniqueRelicName,"Activating Prayer of Health adds an aura that deals {0} Fire Damage per second, lasting for {1} seconds, but consuming {2} Life per second, and cannot deal Critical Hits. This life drain can kill you.",Prayer of Health - Righteous Blade - Fire Damage Aura Affix
+161,Savior's Shield,Rare,SavioursShieldUniqueRelicName,Ignited enemies deal {0} Damage against you while you are affected by Prayer of Health.,Prayer of Health - Saviours Shield - Reduced Damage From Ignited Affix
+162,Heads or Tails,Rare,HeadsOrTailsUniqueRelicName,"When under the effect of Prayer of Health, you have {0} chance to trigger Second Wind when you would die (this occurs independently from Second Wind's regular cooldown.)",Prayer of Health - Heads or Tails - Second Wind Chance Affix
+163,Energy Box,Rare,EnergyBoxUniqueRelicName,"Passage leaves a Plague damage area when it ends, and all Passage damage is increased by {0}.",Passage - Energy Box - Plague Area On Finish Affix
+164,Ticket,Rare,TicketUniqueRelicName,Passage takes your summons along with you.,Passage - Ticket - Teleport All Summons Affix
+165,Peace and Quiet,Rare,PeaceAndQuietUniqueRelicName,Casting Passage gives you {0} of your Max Conviction if there's an enemy Near you,Passage - Peace and Quiet - Conviction for Near Enemies Affix
+166,Future Weapon,Rare,FutureWeaponUniqueRelicName,Phantom Marksmen shots bounce {0} times.,Summon Marksmen - Future Weapon - Bounce Shot Affix
+167,Garrison Supplies,Rare,GarrisonSuppliesUniqueRelicName,"During Prayer of Vengeance active effect, Marksman skills gain {1} Projectile Amount but deal {0} Damage.",Prayer of Vengeance - Garrison Supplies - Marksman Projectile Amount Affix
+168,Summoning of Earth,Rare,SummoningOfEarthUniqueRelicName,Phantom Marksmen hits reduce enemies Physical Resistance by {0} for {1}s.,Summon Marksmen - Summoning of Earth - Phys Res Shred Affix
+169,Summoning of Air,Rare,SummoningOfAirUniqueRelicName,Phantom Marksmen hits reduce enemies Lightning Resistance by {0} for {1}s.,Summon Marksmen - Summoning of Air - Light Res Shred Affix
+170,Final Reckoning,Rare,FinalReckoningUniqueRelicName,"When under the effect of Prayer of Vengeance, triggering Second Wind will deal {0} Plague damage to all enemies around you, multiplied by your Max Life.",Prayer of Vengeance - Final Reckoning - Explosion on Second Wind Affix
+171,Blood Money,Rare,BloodMoneyUniqueRelicName,Brute will instantly revive by consuming up to {0} of your Life when it dies. (Cooldown {1}s.),Summon Brute - Blood Money - Instant Respawn Life Cost Affix
+172,Breath Mask,Rare,BreathMaskUniqueRelicName,When Brute dies you gain {0} Conviction.,Summon Brute - Breath Mask - Conviction on Death Affix
+173,Disorientation,Rare,DisorientationUniqueRelicName,"Brute always dies at the end of Taunt effect.
+Whenever the Brute dies, it explodes dealing {0} of its Max. Life as Plague damage with high Wither Build Up.",Summon Brute - Disorientation - Explode on Death Affix
+174,Bundle of Syringes,Rare,BundleOfSyringesUniqueRelicName,"Whenever you Life Leech, gain a stack of Bloodshot. Each stack grants {0} Melee Skill damage for {1}s. stacking up to {2} times.",All Skills - Bundle of Syringes - Buff on Lifesteal Affix
+175,Voice of War,Rare,VoiceOfWarUniqueRelicName,Brute Taunt grants {0} Summon Damage while active.,Summon Brute - Voice of War - Summon Damage Buff Affix
+176,Cursed,Magic,DamageBonusAgainstBlightedWitheredAffixName,"Deal {0} damage against Blighted enemies.
+Double the bonus against Withered enemies.",All Skills - Rare - Increase Damage vs Blighted and Withered Affix
+177,Bashing,Magic,MeleeDamageAgainstStunnedAffixName,Melee Skills deal {0} damage vs Stunned enemies,All Melee Skills - Rare - Stunned Enemies Damage Affix
+178,Resilient,Magic,ConvictionResilienceOnSpellHitAffixName,"Spell hits grant a stack of Resilience.
+Each stack grants {0} Conviction Decay Resistance for {1}s.
+(Maximum {2} Stacks)",All Spell Skills - Rare - Conviction Decay Resistance On Hit Affix
+179,Stalwart,Magic,LessDamageFromCloseEnemiesAffixName,Take {0} damage from Close Enemies,All Skills - Rare - Less Damage Close Enemies Affix
+180,Elemental,Magic,PotionElementalResistanceAffixName,Potion gives {0} Elemental Resistance for {1}s,Potion - Rare - Elemental Resistance on Use Affix
+181,Hardened,Magic,PotionPhysicalResistanceAffixName,Potion gives {0} Physical Resistance for {1}s,Potion - Rare - Physical Resistance on Use Affix
+182,Rebounding,Magic,CastReflexesOnEvadeAffixName,Evading a hit throws a Spectral Knives projectile at your attacker.,Reflexes - Rare - Cast on Evade Affix
+183,Emberborne,Magic,IgnitedIntensityAffixName,,Stat - Rare - Ignite Damage Affix
+184,Enduring,Magic,EnduranceAffixName,,Stat - Rare - Endurance and Mana Cost Affix
+185,Withering,Magic,WitherBuildupAffixName,,Stat - Rare - Wither Buildup Affix
+186,Stunning,Magic,StunBuildupAffixName,,Stat - Rare - Stun Buildup Affix
+187,Bleeding,Magic,BleedChanceAffixName,,Stat - Rare - Bleed Damage Affix
+188,Retaliating,Magic,CounterStrikeAffixName,"When you Evade an attack, gain a stack of Counter Strike (max {1}) for {2} seconds. Gain {0} damage to Marksman Skills for each stack of Counter Strike",All Skills - Rare - Increase Marksman Damage on Evade Affix
+189,Elusive,Magic,EvasionOnMarksmanHitAffixName,{0} Evasion for {1}s on hit with Marksman skills,All Marksman Skills - Rare - Evasion on Hit Affix
+190,Nimble,Magic,MoveSpeedPrayerAffixName,{0} Move Speed when affected by a Prayer,All Prayer Skills - Rare - Move Speed Buff Affix
+191,Guided,Magic,PassageManaRecoverAffixName,Using Passage recovers {0} Mana,Passage - Rare - Recover Mana on Use Affix
+192,Punishing,Magic,FeitorLashBonusDamageAffixName,Feitor's Lash deals {0} Damage but costs {1} Mana,Feitors Lash - Rare - Increase Damage and Mana Cost Affix
+193,Brawler,Magic,MeleeDamageAffixName,,Stat - Rare - Melee Damage Affix
+194,Summoning,Magic,SummonDamageAffixName,,Stat - Rare - Summon Damage Affix
+195,Desperado,Magic,ProjectileAmountAffixName,,Stat - Rare - Projectile Amount Affix
+196,Protected,Magic,AllResistancesAffixName,{1} All Resistances,Stat - Rare - All Resistances Affix
+197,Life,Unique,LifeAffixName,,Stat - Implicit - Life %
+198,Enduring,Unique,EnduranceAffixName,,Stat - Implicit - Endurance
+199,Stat - Implicit - Life Regen,Unique,LifeRegenAffixName,,Stat - Implicit - Life Regen
+200,Brawler,Unique,MeleeDamageAffixName,,Stat - Implicit - Minor Melee Damage
+201,Fire,Unique,FireDamageAffixName,,Stat - Implicit - Minor Fire Damage
+202,Strength,Unique,PhysicalDamageAffixName,,Stat - Implicit - Minor Phys Damage
+203,Recovery,Unique,LifeRegenOnKillAffixName,{0} {1} on Kill,Life on Kill - Implicit
+204,Stat - Implicit - Life Gain,Unique,LifeGainAffixName,,Stat - Implicit - Life Gain
+205,Brawler,Unique,MeleeDamageAffixName,,Stat - Implicit - Major Melee Damage
+206,Fire,Unique,FireDamageAffixName,,Stat - Implicit - Added Fire Damage
+207,Strength,Unique,PhysicalDamageAffixName,,Stat - Implicit - Added Phys Damage
+208,Life,Unique,LifeAffixName,,Stat - Implicit - Hybrid Life Mana %
+209,Stat - Implicit - Evasion,Unique,EvasionAffixName,,Stat - Implicit - Evasion
+210,Mobility,Unique,MovementSpeedAffixName,,Stat - Implicit - Move Speed
+211,Devotion,Unique,ManaRegenOnKillAffixName,{0} {1} on Kill,Mana on Kill - Implicit
+212,Mana,Unique,ManaAffixName,,Stat - Implicit - Mana %
+213,Conviction,Unique,ConvictionAffixName,,Stat - Implicit - Max Conviction
+214,Prudency,Unique,ManaCostMultiplierAffixName,{1} {0},Stat - Implicit - Skills Mana Cost
+215,Desperado,Unique,ProjectileAmountAffixName,,Stat - Implicit - Projectile Amount
+216,Lightning,Common,LightningDamageAffixName,{1} {0},MajorLightningDamageBonusAffix
+217,Fire,Common,FireDamageAffixName,{1} {0},MajorFireDamageBonusAffix
+218,Plague,Common,PlagueDamageAffixName,{1} {0},MajorPlagueDamageBonusAffix
+219,Strength,Common,PhysicalDamageAffixName,{1} {0},MajorPhysicalDamageBonusAffix
+220,Anti-Magic,Unique,AntiMagicStat,,Stat - Implicit - Anti-Magic
+221,Mana Shield,Unique,ManaShieldStat,,Stat - Implicit - Mana Shield
+222,Marksman Skill Damage,Unique,SkillMarksmanDamageStat,,Stat - Implicit - Minor Marksman Damage
+223,Marksman Skill Damage,Unique,SkillMarksmanDamageStat,,Stat - Implicit - Major Marksman Damage
+224,Plague,Unique,PlagueDamageAffixName,,Stat - Implicit - Minor Plague Damage
+225,Spell Skill Damage,Unique,SkillSpellDamageStat,,Stat - Implicit - Minor Spell Damage
+226,Spell Skill Damage,Unique,SkillSpellDamageStat,,Stat - Implicit - Major Spell Damage
+227,Plague,Unique,PlagueDamageAffixName,,Stat - Implicit - Added Plague Damage
+228,Lightning,Unique,LightningDamageAffixName,,Stat - Implicit - Added Lightning Damage
+229,Lightning,Unique,LightningDamageAffixName,,Stat - Implicit - Minor Lightning Damage
+230,Swiftness,Unique,AttackSpeedAffixName,,Stat - Implicit - Attack Speed
+231,Life Leech,Unique,DamageLifeRegenStat,,Stat - Implicit - Life Leech
+232,Stun Buildup Rate,Unique,StunBuildupRateStat,,Stat - Implicit - Stun Buildup
+233,Swiftness,Unique,AttackSpeedAffixName,,Stat - Implicit - Major Attack Speed
+234,Vigor,Unique,VigorStatusName,{0} Max Vigor Stacks,Stat - Implicit - Max Vigor Stack
+235,Power Orb,Unique,PowerOrbStatusName,,Stat - Implicit - Max Power Orbs
+236,Agility Orb,Unique,AgilityOrbStatusName,,Stat - Implicit - Max Agility Orbs
+237,Stat - Implicit - Hybrid Movespeed Evasion,Unique,EvasionAffixName,,Stat - Implicit - Hybrid Movespeed Evasion
+238,Wither Buildup Rate,Unique,WitherBuildupRateStat,,Stat - Implicit - Wither Buildup
+239,Summon Damage,Unique,SummonDamagePercentageStat,,Stat - Implicit - Summon Damage
+240,Conv. Decay Resistance,Unique,BarrierDecayResilienceStat,,Stat - Implicit - Conviction Decay Resistance
+241,Labaredas,Rare,LabaredasUniqueRelicName,"Whenever you Ignite an enemy, gain a stack of Labaredas for {1} seconds (max {2}). For each stack of Labaredas, Split Shot gains {3} Projectile Amount. Split Shot {0} Damage",Split Shot - Labaredas - Ignite Projectile Amount Affix
+242,Tiriri's Law,Rare,TiririsLawUniqueRelicName,"Gain {0} Ignite damage. Killing Ignited enemies will make their loot always attract to you, with no range limitations",All Skills - Tiriris Law - Loot Magnet on Kill Ignited Affix
+243,Split Shot,Unique,SplitShotSkillName,,Skill Level - Implicit - SplitShot  Plus 1 Affix
+244,Double Knives,Unique,DoubleKnivesSkillName,,Skill Level - Implicit - Double Knives Plus 1 Affix
+245,Split Shot,Unique,SplitShotSkillName,,Skill Level - Implicit - ClosedBody  Plus 1 Affix
+246,Split Shot,Unique,SplitShotSkillName,,Skill Level - Implicit - Bombardment  Plus 1 Affix
+247,Split Shot,Unique,SplitShotSkillName,,Skill Level - Implicit - FeitorsLash  Plus 1 Affix
+248,Split Shot,Unique,SplitShotSkillName,,Skill Level - Implicit - HolyRosary Plus 1 Affix
+249,Split Shot,Unique,SplitShotSkillName,,Skill Level - Implicit - Judgment  Plus 1 Affix
+250,Split Shot,Unique,SplitShotSkillName,,Skill Level - Implicit - Lasso Plus 1 Affix
+251,Split Shot,Unique,SplitShotSkillName,,Skill Level - Implicit - Matadeira  Plus 1 Affix
+252,Split Shot,Unique,SplitShotSkillName,,Skill Level - Implicit - Passage  Plus 1 Affix
+253,Split Shot,Unique,SplitShotSkillName,,Skill Level - Implicit - PrayerHealth  Plus 1 Affix
+254,Split Shot,Unique,SplitShotSkillName,,Skill Level - Implicit - PrayerVengeance  Plus 1 Affix
+255,Split Shot,Unique,SplitShotSkillName,,Skill Level - Implicit - Reflexes  Plus 1 Affix
+256,Split Shot,Unique,SplitShotSkillName,,Skill Level - Implicit - Repeater  Plus 1 Affix
+257,Split Shot,Unique,SplitShotSkillName,,Skill Level - Implicit - ShadowDash  Plus 1 Affix
+258,Split Shot,Unique,SplitShotSkillName,,Skill Level - Implicit - SlowTime  Plus 1 Affix
+259,Split Shot,Unique,SplitShotSkillName,,Skill Level - Implicit - SummonBrute  Plus 1 Affix
+260,Split Shot,Unique,SplitShotSkillName,,Skill Level - Implicit - SummonMarksmen  Plus 1 Affix
+261,Split Shot,Unique,SplitShotSkillName,,Skill Level - Implicit - SummonGuard  Plus 1 Affix
+262,Split Shot,Unique,SplitShotSkillName,,Skill Level - Implicit - TheOldBell  Plus 1 Affix
+263,Split Shot,Unique,SplitShotSkillName,,Skill Level - Implicit - VeilofQuills  Plus 1 Affix
+264,Split Shot,Unique,SplitShotSkillName,,Skill Level - Implicit - Bombardment  Plus 2 Affix
+265,Split Shot,Unique,SplitShotSkillName,,Skill Level - Implicit - ClosedBody  Plus 2 Affix
+266,Double Knives,Unique,DoubleKnivesSkillName,,Skill Level - Implicit - Double Knives Plus 2 Affix
+267,Split Shot,Unique,SplitShotSkillName,,Skill Level - Implicit - FeitorsLash  Plus 2 Affix
+268,Split Shot,Unique,SplitShotSkillName,,Skill Level - Implicit - HolyRosary Plus 2 Affix
+269,Split Shot,Unique,SplitShotSkillName,,Skill Level - Implicit - Judgment  Plus 2 Affix
+270,Split Shot,Unique,SplitShotSkillName,,Skill Level - Implicit - Lasso Plus 2 Affix
+271,Split Shot,Unique,SplitShotSkillName,,Skill Level - Implicit - Matadeira  Plus 2 Affix
+272,Split Shot,Unique,SplitShotSkillName,,Skill Level - Implicit - Passage  Plus 2 Affix
+273,Split Shot,Unique,SplitShotSkillName,,Skill Level - Implicit - PrayerHealth  Plus 2 Affix
+274,Split Shot,Unique,SplitShotSkillName,,Skill Level - Implicit - PrayerVengeance  Plus 2 Affix
+275,Split Shot,Unique,SplitShotSkillName,,Skill Level - Implicit - Reflexes  Plus 2 Affix
+276,Split Shot,Unique,SplitShotSkillName,,Skill Level - Implicit - Repeater  Plus 2 Affix
+277,Split Shot,Unique,SplitShotSkillName,,Skill Level - Implicit - ShadowDash  Plus 2 Affix
+278,Split Shot,Unique,SplitShotSkillName,,Skill Level - Implicit - SlowTime  Plus 2 Affix
+279,Split Shot,Unique,SplitShotSkillName,,Skill Level - Implicit - SplitShot  Plus 2 Affix
+280,Split Shot,Unique,SplitShotSkillName,,Skill Level - Implicit - SummonBrute  Plus 2 Affix
+281,Split Shot,Unique,SplitShotSkillName,,Skill Level - Implicit - SummonGuard  Plus 2 Affix
+282,Split Shot,Unique,SplitShotSkillName,,Skill Level - Implicit - SummonMarksmen  Plus 2 Affix
+283,Split Shot,Unique,SplitShotSkillName,,Skill Level - Implicit - TheOldBell  Plus 2 Affix
+285,Split Shot,Unique,SplitShotSkillName,,Skill Level - Implicit - VeilofQuills  Plus 2 Affix
+286,Gold Gain,Unique,GoldGainStat,,Stat - Implicit - Gold Gain
+287,Soul Stone Gain,Unique,SoulStoneGainStat,,Stat - Implicit - Soulstone Gain
+288,All Resistances,Unique,AllResistancesStat,{1} All Resistances,Stat - Implicit - All Resist (Minor)
+289,Life Leech,Unique,DamageLifeRegenStat,,Stat - Implicit - Life Leech
+290,Life,Unique,LifeStat,,Stat - Implicit - Life Mana Hybrid
+291,Attack Speed,Unique,AttackSpeedStat,,Stat - Implicit - Attack Speed
+292,Cooldown Speed,Unique,CooldownStat,,Stat - Implicit - Cooldown Speed
+293,Life Gain,Unique,LifeGainStat,,Stat - Implicit - Healing Received
+294,All Resistances,Unique,AllResistancesStat,{1} All Resistances,Stat - Implicit - All Resist (Major)
+295,Max. Conviction,Unique,MaxBarrierStat,,Stat - Implicit - Max Conviction
+296,Evasion,Unique,EvasionStat,,Stat - Implicit - Evasion Endurance Antimagic
+297,Skill Projectile Amount,Unique,SkillProjectileAmountStat,,Stat - Implicit - Projectile Amount
+298,All Resistances,Unique,AllResistancesStat,{1} All Resistances,Stat - Implicit - All Resist (Greater)
+299,Stat - Implicit - Max Resistances,Unique,ElementalResistanceDesc,{1} All Maximum Resistances,Stat - Implicit - Max Resistances
+300,Conv. Decay Resistance,Unique,BarrierDecayResilienceStat,,Stat - Implicit - Conviction Decay Resistance
+301,Life Leech,Unique,DamageLifeRegenStat,,Stat - Implicit - Life and Life Regen
+302,Life Leech,Unique,DamageLifeRegenStat,,Stat - Implicit - Mana and Mana Regen
+303,Frugal,Magic,SplitShotReduceManaCostAffixName,Split Shot's Mana cost reduced by {0},SplitShot - Rare - Reduced ManaCost Affix
+304,Warding,Magic,AntiMagicAffixName,,Stat - Rare - Anti-Magic and Life Reduction Affix
+305,Headless Doll,Rare,HeadlessDollUniqueRelicName,Gain {0} Summon Damage per active summon.,All Spell Skills - Headless Doll - Additional Summon Damage Per Summon Affix
+306,Dasher's,Rare,ShadowDashGenericMagicAffixName,Gain {0} Endurance and {1} Move Speed for {2} seconds after Shadow Dash,Shadow Dash - Skull of the Forgotten - Endurance Movespeed Affix
+307,Summoning of Death,Rare,SummoningOfDeathUniqueRelicName,{0} chance to reduce the target's Physical Resistance by {1} for 1.5 seconds on dealing damage with Repeater.,Repeater - Summoning of Death - Phys  Res Shred Affix
+308,Bloodied Chains,Rare,BloodiedChainsUniqueRelicName,Feitor's Lash deals {0} damage against Bleeding enemies.,All Skills - Bloodied Chains - Bleeding Enemies Less Damage Affix
+309,Sharpener's,Rare,ReflexesGenericMagicAffixName,"Split Shot, Repeater and Lead Sermon lose the Marksman tag and gain the Spell tag.",All Bullet Skills - Blessed Bullets - Spell Tags Affix
+310,Book of Judgment,Rare,BookOfJudgmentUniqueRelicName,Killing an enemy affected by Judgement gives {0} damage for {1} seconds. Your Critical Hits do not deal extra damage.,Judgement - Book of Judgment - Cast on Kill Debuffed Target Affix
+311,Dry Leaf,Rare,DryLeafUniqueRelicName,Hits that you deal yourself have {0} Lightning damage against Ignited enemies,All Skills - Dry Leaf - Lightning Damage vs Ignited Enemies Affix
+312,Energized Figurine,Rare,EnergizedFigurineUniqueRelicName,"Veil of Quills is converted to a single Lightning projectile that deals {0} of the original damage, multiplied by the total number of projectiles.",Veil of Quills - Energized Figurine - Lightning Projectile Affix
+313,Belt of the Cowboy,Rare,BeltOfTheCowboyUniqueRelicName,"When you take damage, gain a portion of your Max Conviction equal to {0} of your Evasion%. This effect has a 2 seconds cooldown.",All Skills - Belt of the Cowboy - Gain Conviction on Hurt Affix
+314,Courage of Ogum,Rare,CourageOfOgumUniqueRelicName,"While ""Child of Ogum"" is active, increase all Healing effectiveness by {0}. You cannot regenerate Mana.",All Skills - Courage of Ogum - Healing on Ogum Affix
+315,Strength of Ogum,Rare,StrengthOfOgumUniqueRelicName,{0} Max Vigor Stacks,All Skills - Strength of Ogum - Max Vigor Stacks Affix
+316,Primal Dagger,Rare,PrimalDaggerUniqueRelicName,"Gain up to {0} Physical damage, proportional to your missing Mana percentage",All Skills - Primal Dagger - Gain Phys Dmg on Missing Mana Affix
+317,Son of the Draught,Rare,SonOfTheDraughtUniqueRelicName,"Closed Body stops granting Conviction, but Retaliation Aura Damage is increased by {0} and radius by {1}. Closed Body gains the ""Melee"" tag.",Closed Body - Son of the Draught  - Retaliation Affix
+318,Light of Tupã,Rare,LightOfTupaUniqueRelicName,"{0} Power Orb damage, {1} Power Orb size and orbiting radius",All Skills - Light of Tupa - Power Orb Damage Size Radius Affix
+320,Sound of Tupã,Rare,SoundOfTupaUniqueRelicName,{0} Max Power Orbs,All Skills - Sound of Tupa - Max Power Orb Affix
+321,Bloodied Tools,Rare,BloodiedToolsUniqueRelicName,Casting Passage creates one Holy Rosary for each Power Orb you have active,Passage - Bloodied Tools - Holy Rosary per Power Orb Affix
+323,Mother's Blessing,Rare,MothersBlessingUniqueRelicName,"If your current Mana is above {0}, gain {1} Spell Damage ",All Spell Skills - Mothers Blessing - Spell Damage on High Mana Affix
+324,Urgency of Expedito,Rare,UrgencyOfExpeditoUniqueRelicName,Gain {0} Damage if there are no enemies Near you,All Skills - Urgency of Expedito - Damage if no Enemies near Affix
+325,Justice of Expedito,Rare,JusticeOfExpeditoUniqueRelicName,{0} Max Agility Orbs,All Skills - Justice of Expedito - Max Agi Orbs Affix
+326,Careful Hunter,Rare,CarefulHunterUniqueRelicName,Gain {0} Evasion for each Agility Orb. ,All Skills - Careful Hunter - Evasion for Agi Orb Affix
+327,Blood Stone,Rare,BloodStoneUniqueRelicName,"Every {0} seconds, throw a Spectral Knives projectile for each Agility Orb active ",Reflexes - Blood Stone - Throw Knife with Agi Orb Affix
+328,Tenkiei's Skyhammer,Rare,TenkieisSkyHammerUniqueRelicName,"Automatically cast Matadeira on Melee Critical hits, once every {0} seconds. Matadeira no longer has the Marksman Tag and gains the Melee Tag.",Matadeira - Tenkieis Skyhammer - Melee Tag and Autocast Affix
+329,Murk's Blood Veil,Rare,MurksBloodVeilUniqueRelicName,Lose {1} of your Max Life and {2} of your current Conviction per second. Deal {0} of the Life and Conviction lost this way as Physical Area-of-Effect Spell damage in an area around you. This effect can kill you.,All Skills - Murks Blood Veil - Degen and Damage Area Affix
+330,Monddoc's Earth Orb,Rare,MonddocsEarthOrbUniqueRelicName,"For each Discipline Devotion point, your non-Critical hits reduce the target's Physical resistance by {0} for 1 second.
+For each Faith Devotion point, lose {1} Critical Damage and gain {2} Physical damage .
+For each Fury Devotion point, lose {3} Critical Chance and gain {4} Attack and Cooldown Speed.",All Skills - Monddocs Earth Orb - Multiple Bonuses PHYS Affix
+331,Green Leaf,Rare,GreenLeafUniqueRelicName,Hitting Withered enemies with Physical damage spawns a Veil of Quills projectile dealing {0} of its original damage,Veil of Quills - Green Leaf - Spawn Quills From Withered Enemies Affix
+332,Blood Boil,Rare,BloodBoilUberUniqueRelicName,Enemies which are both Ignited and Bleeding take an additional {0} Physical damage every second,All Skills - Blood Boil - DoT on Bleed and Ignited Enemies Affix
+333,Wall of Fire,Rare,WallOfFireUberUniqueRelicName,{0} Ignite Damage for each Power Orb. Slowed or Stunned enemies take double damage from Ignite.,All Skills - Wall of Fire - Ignite Damage per Power Orb Affix
+334,Monddoc's Air Orb,Rare,MonddocsAirOrbUniqueRelicName,"For each Faith Devotion point, your non-Critical hits reduce the target's Lightning resistance by {0} for 1 second.
+For each Discipline Devotion point, lose {1} Critical Damage and gain {2} Lightning damage .
+For each Fury Devotion point, lose {3} Critical Chance and gain {4} Attack and Cooldown Speed.",All Skills - Monddocs Air Orb - Multiple Bonuses LIGHTNING Affix
+335,Monddoc's Fire Orb,Rare,MonddocsFireOrbUniqueRelicName,"For each Fury Devotion point, your non-Critical hits reduce the target's Fire resistance by {0} for 1 second.
+For each Faith Devotion point, lose {1} Critical Damage and gain {2} Fire damage .
+For each Discipline Devotion point, lose {3} Critical Chance and gain {4} Attack and Cooldown Speed.",All Skills - Monddocs Fire Orb - Multiple Bonuses FIRE Affix
+336,Monddoc's Water Orb,Rare,MonddocsWaterOrbUniqueRelicName,"For each Faith Devotion point, your non-Critical hits reduce the target's Plague resistance by {0} for 1 second.
+For each Fury Devotion point, lose {1} Critical Damage and gain {2} Plague damage .
+For each Discipline Devotion point, lose {3} Critical Chance and gain {4} Attack and Cooldown Speed.",All Skills - Monddocs Water Orb - Multiple Bonuses PLAGUE Affix
+337,SkillBehavior - Implicit - Max Summons,Common,,{0} max active Summons for all Summon skills,SkillBehavior - Implicit - Max Summons
+340,Hunter's Charm,Rare,HuntersCharmUniqueRelicName,Kills with Jaguar Spear give {0} Move Speed and Attack Speed for {1} seconds.,Jaguar Spear - Hunters Charm - Kills Give Move Speed Affix
+341,Throwing Spear,Rare,ThrowingSpearUniqueRelicName,"Jaguar Spear hurls a projectile forward, dealing {0} of the original damage and gaining the Projectile tag. The projectile damage scales with Projectile Amount.",Jaguar Spear - Throwing Spear - Turns into Projectile Affix
+342,Fresh Bait,Rare,FreshBaitUniqueRelicName,Enemies trapped by Cilada take {0} damage from Marksman skills.,Cilada - Fresh Bait - Additional Marksman Damage Affix
+343,Thorned Net,Rare,ThornedNetUniqueRelicName,Enemies trapped by Cilada gain 1 stack of Bleed every {0}s.,Cilada - Thorned Net - Gain Stack of Bleed Affix
+344,Traveller's Pouch,Rare,TravellersPouchUniqueRelicName,"Cilada throws 3 traps in an arc instead of one, but its Mana cost is increased by {0}.",Cilada - Travellers Pouch - Three Traps Affix
+345,Bird Claw,Rare,BirdClawUniqueRelicName,Melee attacks after Carcará Dive deal {0} Damage for {1} seconds.,Carcara Dive - Bird Claw - Additional Melee Damage Affix
+346,Blood and Fire,Rare,BloodAndFireUniqueRelicName,Converts {1} of Jaguar Spear's damage to Fire. Ailments caused by Jaguar Spear deal {0} additional damage.,Jaguar Spear - Blood and Fire - Converts to Fire Affix
+347,Feathered Bracers,Rare,FeatheredBracersUniqueRelicName,Carcará Dive gains {0} Charge and instantly recovers its Cooldown if it hits an enemy.,Carcara Dive - Feathered Bracers - Reset Cooldown Affix
+348,Feathered Staff,Rare,FeatheredStaffUniqueRelicName,Carcará Dive is converted to Physical and gains {0} base Bleed chance.,Carcara Dive - Feathered Staff - Converts to Physical and Bleed Affix
+349,Blighted Carcass,Rare,BlightedCarcassUniqueRelicName,Converts Holy Fire to Plague. Holy Fire now pierces all enemies and only explodes at maximum range. You gain {0} Wither Build Up Rate.,Holy Fire - Blighted Carcass - Converts to Plague Affix
+350,Crimson Sword,Rare,CrimsonSwordUniqueRelicName,Holy Fire throws 4 additional projectiles in an arc after exploding. Each projectile deals {0} of the original damage. Gain {1} Ignite Damage.,Holy Fire - Crimson Sword - Spawn Projectiles on Finish Affix
+351,Black Cilice,Rare,BlackenedGlovesUniqueRelicName,"Holy Fire drains {1} Life on Cast. Holy Fire deals up to {0} damage, proportional to Missing Life.",Holy Fire - Black Cilice - Drain Life Affix
+353,Icon of the Sun,Rare,IconOfTheSunUniqueRelicName,"Tupã's Wrath gains {0} Projectile Amount, but now casts in all directions.",Tupas Wrath - Icon of the Sun - Double Projectile Amount Affix
+354,Scorched Bones,Rare,ScorchedBonesUniqueRelicName,"Tupã's Wrath can hit your Summons. If it does, it Energizes them, increasing their Damage, Life and Attack Speed by {0} for {1} seconds.",Tupas Wrath - Scorched Bones - Energizes Summons Affix
+355,Scorched Branch,Rare,ScorchedBranchUniqueRelicName,Damage from Tupã's Wrath contributes {0} to Stun Build Up.,Tupas Wrath - Scorched Branch - Builds Up Stun Affix
+356,Explosive Lead,Rare,CowboyHolsterUniqueRelicName,"Enemies hit by Lead Sermon gain a stack of Marked. When you Reload, enemies take {0} of the Skill's damage as Lightning, multiplied by each stack of Marked, then lose all Marked stacks.",Six Shooter - Explosive Lead - Marked Stack Affix
+357,Hunter's Pouch,Rare,HuntersBootsUniqueRelicName,"While Reloading Lead Sermon, gain {1} Move Speed and {0} Evasion.",Six Shooter - Hunters Pouch - Evade for Move Speed and Evasion Affix
+358,Enchanted Loader,Rare,EnchantedLoaderUniqueRelicName,"Lead Sermon regenerates 1 shot for every {1} meters you move, and it does {0} damage for each shot you have left.",Six Shooter - Enchanted Loader - Regenerates Ammo on Move Affix
+362,Breath of Death,Common,BreathOfDeathUniqueRelicName,"Brute Retaliates when it takes damage, dealing {0} of your current Mana as Lightning damage. This effect has a {1}s cooldown.",Summon Brute - Breath of Death - Retaliates Mana Affix
+363,In Flames,Common,InFlamesUniqueRelicName,"When you Ignite an enemy, gain a stack of In Flames (max 5) for {0} seconds. Your max Life is increased by {1} for each stack.",All Skills - In Flames - Ignite Stacks Max Life Affix
+364,Unwieldy Weapon,Common,UnwieldyWeaponUniqueRelicName,Repeater damage {0}. Repeater shots now fire at a random {1} degrees angle from their target. ,Repeater - Unwieldy Weapon - More Damage Random Direction Affix
+365,Grim Rosary,Common,GrimRosaryUniqueRelicName,Spectral Knives throw interval and regen time reduced by {0}.,Reflexes - Grim Rosary - Interval and Regen Speed Affix
+366,Wall of Thorns,Common,WallOfThornsUberUniqueRelicName,"Whenever you take damage, gain a stack of Thorns (max {1}). When activating Spectral Knives, lose all Thorns stacks to deal {0} Physical damage in an area, multiplied by the Thorns stacks, scaling with Melee damage.",Reflexes - Wall of Thorns - Thorns Explosion Affix
+367,Moldy Skull,Common,MoldySkullUniqueRelicName,Converts {1} of Marksman Skills' damage to Plague. Marksman Skills deal {0} damage.,All Bullet Skills - Moldy Skull - Plague Conversion Affix
+368,Broken Mirror,Common,BrokenMirrorUberUniqueRelicName,"Summons a Shadow that fights by your side using the Repeater Skill. The Shadow is not a Summon, and uses all of your Repeater bonuses and attack speed.",Repeater - Broken Mirror - Summons Shadow with Repeater Affix
+369,Death Bell,Common,DeathBellUberUniqueRelicName,"Old Bell stays on the ground after casting and can be targeted. Hitting the Old Bell with Melee Skills creates a shockwave, dealing {0} of the triggering Skill's damage as Area of Effect. Old Bell base cooldown is increased by {1} seconds.",The Old Bell - Death Bell - Collision Bell Shockwave Affix
+370,Calcite Necklace,Common,CalciteNecklaceUniqueRelicName,All of your Physical damage and Physical damage modifiers are converted to Lightning ,All Skills - Calcite Necklace - Physical to Lightning Conversion Affix
+371,Kaleidoscope,Common,KaleidoscopeUberUniqueRelicName,"Bombardment deals {0} damage, and is divided evenly into Fire, Plague and Lightning damage.",Bombardment - Kaleidoscope - Fire Plague Lightning Damage Affix
+372,Red Candle,Common,RedCandleUniqueRelicName,"Double Knives cause a Physical explosion on Bleeding enemies, dealing {0} damage multiplied by the current Bleed stacks on the enemy, and scaling with Bleed damage bonuses. This effect has a 1-second cooldown.",Double Knives - Red Candle - Bleed Explosion Affix
+373,Split Shot,Unique,SplitShotSkillName,,Skill Level EXP - Implicit - JaguarSpear Plus 2 Affix
+374,Split Shot,Unique,SplitShotSkillName,,Skill Level EXP - Implicit - Cilada Plus 2 Affix
+375,Split Shot,Unique,SplitShotSkillName,,Skill Level EXP - Implicit - CarcaraDive Plus 2 Affix
+376,Split Shot,Unique,SplitShotSkillName,,Skill Level EXP - Implicit - HolyFire Plus 2 Affix
+377,Split Shot,Unique,SplitShotSkillName,,Skill Level EXP - Implicit - TupasWrath Plus 2 Affix
+378,Split Shot,Unique,SplitShotSkillName,,Skill Level EXP - Implicit - SixShooter Plus 2 Affix
+379,Split Shot,Unique,SplitShotSkillName,,Skill Level EXP - Implicit - CarcaraDive Plus 1 Affix
+380,Split Shot,Unique,SplitShotSkillName,,Skill Level EXP - Implicit - Cilada Plus 1 Affix
+381,Split Shot,Unique,SplitShotSkillName,,Skill Level EXP - Implicit - HolyFire Plus 1 Affix
+382,Split Shot,Unique,SplitShotSkillName,,Skill Level EXP - Implicit - JaguarSpear Plus 1 Affix
+383,Split Shot,Unique,SplitShotSkillName,,Skill Level EXP - Implicit - SixShooter Plus 1 Affix
+384,Split Shot,Unique,SplitShotSkillName,,Skill Level EXP - Implicit - TupasWrath Plus 1 Affix
+385,Gunsmith Tools,Common,GunsmithToolsUniqueRelicName,"Lead Sermon projectiles can bounce to you if there are no other enemies nearby. Bounced shots deal no damage to you, but can bounce again into enemies. Gain +{0} Bounces",Six Shooter - Gunsmith Tools - Bounce on Player Affix
+386,Infested Chains,Common,InfestedChainsUniqueRelicName,"Cilada is converted to Plague. It no longer has a Cooldown and no longer stays on the ground, dealing {0} of its original damage on direct contact only",Cilada - Infested Chains - Explodes on Contact
+387,Assassin's Dagger,Common,AssassinsDaggerUniqueRelicName,"Deal {0} Melee damage against enemies who are Stunned, Withered, or Taunted",All Melee Skills - Assassins Dagger - More Melee Damage On Stunned Affix
+388,Phantom Spear,Common,PhantomSpearUniqueRelicName,"Hits with Jaguar Spear summon a Phantom that uses Carcará Dive into nearby enemies, dealing {0} of the original damage as Physical Melee Area-of-Effect and scaling with Summon damage (Cooldown: {1}s)",Jaguar Spear - Phantom Spear - Kills Summons Hounds
+389,Infested Weapon,Common,InfestedWeaponUniqueRelicName,"Phantom Marksmen now shoot Repeater instead. Their damage is reduced to {0}, multiplied by Repeater damage. Delay between attacks is doubled.",Summon Marksmen - Infested Weapon - Switch to Repeater
+390,Infection,Common,InfectionUniqueRelicName,Bleed lasts {0} longer if applied on Blighted enemies,All Skills - Infection - Bleed Last Longer on Blighted Affix
+391,The Crossing,Common,TheCrossingUniqueRelicName,Enemies inside Slow Time receive a stack of Bleed every {0} seconds,Slow Time - The Crossing - Slow Time Bleeds
+392,Infested Skull,Common,InfestedSkullUniqueRelicName,"Hits with Shadow Dash on Blighted enemies consume the Blight to explode, dealing {0} of its damage as Plague. Withered enemies cause a much bigger explosion",Shadow Dash - Infested Skull - Consume Blight
+393,Soldier's Holster,Common,SoldiersHolsterUniqueRelicName,Using Marksman skills does not slow you down,All Marksman Skills - Soldiers Holster - No Movement Penalty for Marksman Affix
+394,Plague Bullets,Common,PlagueBulletsUniqueRelicName,"Split Shot is converted to Plague and deals {0} damage. Shots ricochet {1} times, but cannot Pierce",Split Shot - Plague Bullets - Plague Conversion and Ricochet Affix
+396,Lone Quill,Rare,LoneQuillUniqueRelicName,Repeater shots have a {0} chance to also shoot a Veil of Quills projectile,Repeater - Lone Quill - Chance to Shoot Quills Affix
+397,Anhangá's Horn,Rare,AnhangasHornUniqueRelicName,Blighted enemies have {0} chance to Miss with their attacks,All Skills - Anhangas Horns - Blighted Enemies Miss Affix
+398,Blood Dagger,Rare,BloodDaggerUniqueRelicName,Bleed damage {0}. Bleed Duration {1}.,All Skills - Blood Dagger - Double Bleed With No Crit Affix
+399,Brass Knuckles,Common,BrassKnucklesUniqueRelicName,"When your Life is full, gain +1 stack of {0} Melee Damage every {1} seconds (max {2}.) Lose all stacks if your Life is not full",All Skills - Brass Knuckles - Life Full Melee Damage Affix
+400,Crimson Flower,Common,CrimsonFlowerUniqueRelicName,Gain a stack of {0} Fire damage each second (max {1} stacks.) Lose all stacks when you deal Critical damage,All Skills - Crimson Flower - Fire Damage No Crits Affix
+401,Goat's Eye,Rare,OlhoDeCabraUniqueRelicName,Full-Life enemies have {0} chance to be instantly Stunned when taking Physical damage,All Skills - Olho de Cabra - Chance to Instantly Stun Affix
+402,Yaci's Pipe,Rare,YacisPipeUniqueRelicName,All Skill areas are increased by {0},All Skills - Yacis Pipe - All Skill Areas Affix
+403,Artillery Manual,Rare,ArtilleryManualUniqueRelicName,Enemies hit by Bombardment are Exposed (take +30%[x] damage from all sources) for {0} seconds,Bombardment - Artillery Manual - Bombardment Exposed Affix
+404,Spyglass,Common,SpyglassUniqueRelicName,"Bombardment deals {0} damage against Bleeding enemies, {0} damage against Ignited enemies, {0} damage against Shocked enemies and {0} damage against Blighted enemies",Bombardment - Spyglass - Extra Damage vs Ailments Affix
+405,Skull of the Carcará,Rare,SkullOfTheCarcaraUniqueRelicName,Carcará Dive hits on Bleeding enemies deal {0} of all pending Bleed damage as a small Physical explosion. Consumes all Bleed stacks on the enemy.,Carcara Dive - Skull of the Carcara - Explode Bleeding Affix
+406,Wild Dog Fang,Rare,WildDogFangUniqueRelicName,Holy Rosary hits on Full-Life enemies remove {0} of their Life,Holy Rosary - Wild Dog Fangs - Hits Cull Life Affix
+407,Tiriri's Cachaça,Rare,TiririsCachacaUniqueRelicName,Hits with Split Shot give a stack of Cachaça for {0} seconds (max {2}). Each stack of Cachaça increases Ignite damage by {1},Split Shot - Tiriris Cachaca - Stacks of Ignite Damage Affix
+408,Worker's Gloves,Rare,WorkersGlovesUniqueRelicName,Brute gives a stack of {0} Melee Damage to you for {1} seconds when he hits enemies (max {2}),Summon Brute - Workers Gloves - Melee Damage Stacks Affix
+409,Trusty Bible,Rare,TrustyBibleUniqueRelicName,You have a {0} chance to summon a Phantom Marksman on kill,Summon Marksmen - Trusty Bible - Chance to Cast On Kill Affix
+410,Infested Cross,Rare,InfestedCrossUniqueRelicName,Old Bell deals {0} damage for each Bleed stack on the target,The Old Bell - Infested Cross - Damage for Bleed Stacks Affix
+411,Cloak of Storms,Rare,CloakOfStormsUniqueRelicName,"Automatically cast Tupã's Wrath when you lose Life or take damage. Gain up to {0} bonus to Lightning damage, proportional to your missing Life percentage.",Tupas Wrath - Cloak of Storms - Cast on Life Lost Affix
+412,Feathered Bone,Rare,FeatheredBoneUniqueRelicName,Veil of Quills no longer home in on enemies. Gain {0} ailment damage for each enemy hit by Veil of Quills for {1} seconds (max {2} stacks),Veil of Quills - Feathered Bone - No Homing and Ailment Damage Affix
+413,Crimson Necklace,Common,CrimsonNecklaceUniqueRelicName,All of your Physical damage and Physical damage modifiers are converted to Fire ,All Skills - Crimson Necklace - Physical to Fire Conversion Affix
+414,Propaganda,Rare,PropagandaUniqueRelicName,Contains 2 Corrupted Affixes,All Skills - Propaganda - Description Affix
+415,Hunting,Magic,JaguarSpearDamageManaCostAffixName,Jaguar Spear deals {0} damage but costs 50% more Mana,Jaguar Spear - Rare - Increased Damage and ManaCost Affix
+416,Redeemer,Magic,LeadSermonDamageManaCostAffixName,Lead Sermon deals {0} damage but costs 50% more Mana,Lead Sermon - Rare - Increased Damage and ManaCost Affix
+417,Thundering,Magic,TupasWrathDamagePerManaAffixName,Tupã's Wrath damage is increased by {1} of Current Mana (maximum bonus is {0}),Tupas Wrath - Rare - Mana to Damage Affix
+418,Trickster's,Magic,SpellDamageVsStunShockAffixName,"Spells deal {0} damage against Stunned enemies
+Spells deal {0} damage against Shocked enemies",All Skills - Rare - Spell Damage vs Stunned and Shocked Affix
+419,Armory,Magic,LeadSermonMaxAmmoAffixName,Lead Sermon gains {0} maximum ammo,Lead Sermon - Rare - Max Ammo Affix
+420,Flaming,Magic,IgniteExtraDamageAffixName,Enemies take an extra {0} of your base damage as Fire damage when taking Ignite damage,All Skills - Rare - Additional Fire Damage On Ignite Affix
+421,Ashen,Magic,HolyFireDamageCritChanceAffixName,Holy Fire deals {0} damage but has {1} Critical Chance,Holy Fire - Rare - Increased Damage less Crit Affix
+422,Trapper's,Magic,CiladaDamageTakenAffixName,Enemies trapped by Cilada take {0} damage,Cilada - Rare - Additional Damage Affix
+423,Blackened,Magic,HolyFireAilmentVulnerabilityAffixName,Enemies hit by Holy Fire have {0} reduced resistance to Ailments for {1} seconds,Holy Fire - Rare - Hits Give Ailment Vulnerability Affix
+425,Bottle of Oil,Rare,BottleOfOilUniqueRelicName,"Physical damage causes enemies to be Oiled for {0} seconds (Fire damage instantly Ignites Oiled Enemies, dealing Ignite damage 3 times faster).",All Skills - Bottle of Oil - Physical Damage Oiled Affix
+428,Blessed Speartip,Rare,BlessedSpeartipUniqueRelicName,Jaguar Spear deals +{0} damage for each unique Ailment on the target,Jaguar Spear - Blessed Speartip - Deals damage for Each Ailment Affix
+429,Divine Guns,Rare,DivineGunsUniqueRelicName,"Converts Lead Sermon's damage to Fire and applies Divine Retribution on hit. Igniting affected enemies transforms Divine Retribution into Divine Ire, reducing their Lightning Resistance by {0} for {1} seconds.",Six Shooter - Divine Guns - Converts to Fire Affix
+430,Thunderstorm Umbrella,Rare,ThunderstormUmbrellaUniqueRelicName,"Tupa's Wrath Projectiles are shot in a straight line, dealing {0} of the original damage.",Tupas Wrath - Umbrella - Single Line Shot Affix
+431,Resonating Wand,Rare,ResonatingWandUniqueRelicName,"Holy Fire creates a Resonating Area attached to the first enemy hit, dealing {0} of the skill's damage as Lightning Damage over Time for {1} seconds. Only one Resonating Area can be active at a time.",Holy Fire - Resonating Wand - Lightning Damage Area Affix
+432,Divine Coin,Rare,DivineCoinUniqueRelicName,"Using Carcará Dive grants you Speed of Carcará ({0} Movement Speed) or Might of Carcará ({0} Damage) for 4 seconds. The same effect can stack up to 3 times, but only one effect can be active at once.",Carcara Dive - Divine Coin - Speed or Might Affix
+433,Penitence of a Thousand Thorns,Rare,PenitenceThornsUniqueRelicName,Enemies hit by Cilada gain a stack of Penitence (max. 10). Each stack reduces their Bleed and Ignite Resistances by {0} for 5 seconds.,Cilada - Penitence of a Thousand Thorns - Penitence Stack Affix
+434,Manifested Miracle of Fury,Rare,ManifestedMiracleRedDevotionRelicName,,Manifested Miracle - Fury Key Node - Relic Affix Definition
+435,Manifested Miracle of Discipline,Rare,ManifestedMiracleGreenDevotionRelicName,,Manifested Miracle - Discipline Key Node - Relic Affix Definition
+436,Manifested Miracle of Faith,Rare,ManifestedMiracleBlueDevotionRelicName,,Manifested Miracle - Faith Key Node - Relic Affix Definition
+437,Manifested Miracle of Doctrine,Rare,ManifestedMiracleRedBlueDevotionRelicName,,Manifested Miracle - Doctrine Key Node - Relic Affix Definition
+438,Manifested Miracle of Mastery,Rare,ManifestedMiracleGreenRedDevotionRelicName,,Manifested Miracle - Mastery Key Node - Relic Affix Definition
+439,Manifested Miracle of Brilliance,Rare,ManifestedMiracleGreenBlueDevotionRelicName,,Manifested Miracle - Brilliance Node - Relic Affix Definition
+440,Manifested Miracle of Wisdom,Rare,ManifestedMiracleNeutralDevotionRelicName,,Manifested Miracle - Wisdom Node - Relic Affix Definition
+441,Book of Ghost Tales,Rare,BookOfGhostTalesUniqueRelicName,"Lightning hits that you do yourself are no longer capped at 100% Critical Chance. Any critical chance beyond 100% gives you additional chance of applying {0} of your critical damage, with no limit, but with diminishing returns.",All Skills - Ghost Tales - Overcritical Lightning Damage Affix
+442,Captain's Broken Wheel,Rare,CaptainsBrokenWheelUniqueRelicName,"Shadow Dash Damage is converted to Lightning. On use, it consumes an Agility Orb to teleport to the nearest enemy before activating the Dash (maximum range of {0} meters).",Shadow Dash - Captains Broken Wheel - Flicker Strike Affix
+443,The King's Potato,Rare,TheKingsPotatoUniqueRelicName,Gain 1 stack of Potato King's Grace each second Repeater remains unused while equipped on your Skill Bar (max {0} stacks). Each stack grants {1} Movement Speed. Using Repeater removes all stacks.,Repeater - Kings Potato - Speed Buff Affix

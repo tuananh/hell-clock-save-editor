@@ -1,0 +1,6 @@
+.nsh/
+target/
+test-save.json*
+tmp-*
+demo-save.json
+PlayerSave*.json*

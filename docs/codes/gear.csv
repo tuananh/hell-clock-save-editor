@@ -1,0 +1,126 @@
+id,name,tier,slot,power,sell,shop,asset
+0,Trinket of Aptitude I,1,8,0.05000000074505806,10,40,Pants_BasicT1
+1,Trinket of Power I,1,0,0.07999999821186066,10,25,Weapon_BasicT1
+2,Trinket of Precision I,1,1,0.02500000037252903,10,120,RingLeft_BasicT1
+3,Trinket of Swiftness I,1,7,0.029999999329447746,10,80,Bracers_BasicT1
+4,Trinket of Health I,1,3,1.100000023841858,10,25,Armor_BasicT1
+5,Trinket of Mobility I,1,6,0.019999999552965164,10,50,Boots_BasicT1
+6,Trinket of Fury I,1,2,0.05000000074505806,10,120,RingRight_BasicT1
+7,Trinket of Faith I,1,10,1.100000023841858,10,45,Trinket_BasicT1
+9,Worn Jacket,1,3,800.0,10,25,Act1_Armor_BlessedT1
+11,Worn Sandals,1,6,0.029999999329447746,20,50,Act1_Boots_BlessedT1
+13,Worn Belt,1,7,0.04500000178813934,20,50,Act1_Bracers_BlessedT1
+15,Worn Pants,1,8,0.07500000298023224,20,50,Act1_Pants_BlessedT1
+17,Old Ring (Left),1,1,0.014999999664723873,30,75,Act1_RingLeft_BlessedT1
+19,Old Ring (Right),1,2,0.07500000298023224,30,75,Act1_RingRight_BlessedT1
+21,Wooden Rosary,1,10,150.0,15,35,Act1_Trinket_BlessedT1
+23,Rusty Revolver,1,0,320.0,20,50,Act1_Weapon_BlessedT1
+24,Trinket of Health II,2,3,1.100000023841858,35,25,Armor_BasicT2
+25,Trinket of Health III,3,3,1.100000023841858,10,25,Armor_BasicT3
+26,Trinket of Mobility II,2,6,0.019999999552965164,35,50,Boots_BasicT2
+27,Trinket of Mobility III,3,6,0.019999999552965164,10,50,Boots_BasicT3
+28,Trinket of Swiftness II,2,7,0.029999999329447746,35,80,Bracers_BasicT2
+29,Trinket of Swiftness III,3,7,0.029999999329447746,10,80,Bracers_BasicT3
+30,Trinket of Aptitude II,2,8,0.05000000074505806,35,40,Pants_BasicT2
+31,Trinket of Aptitude III,3,8,0.05000000074505806,10,40,Pants_BasicT3
+32,Trinket of Precision II,2,1,0.02500000037252903,35,120,RingLeft_BasicT2
+33,Trinket of Precision III,3,1,0.02500000037252903,10,120,RingLeft_BasicT3
+34,Trinket of Fury II,2,2,0.05000000074505806,35,120,RingRight_BasicT2
+35,Trinket of Fury III,3,2,0.05000000074505806,10,120,RingRight_BasicT3
+36,Trinket of Faith II,2,10,1.100000023841858,35,45,Trinket_BasicT2
+37,Trinket of Faith III,3,10,1.100000023841858,10,45,Trinket_BasicT3
+38,Trinket of Power II,2,0,0.07999999821186066,35,25,Weapon_BasicT2
+39,Trinket of Power III,3,0,0.07999999821186066,10,25,Weapon_BasicT3
+40,Worn Jacket,2,3,1130.0,50,180,Act1_Armor_BlessedT2
+41,Act2_Armor_BlessedT3,3,3,1200.0,80,500,Act2_Armor_BlessedT3
+42,Worn Sandals,2,6,0.04500000178813934,50,250,Act1_Boots_BlessedT2
+43,Act2_Boots_BlessedT3,3,6,0.05999999865889549,80,350,Act2_Boots_BlessedT3
+44,Worn Belt,2,7,0.06750000268220901,50,250,Act1_Bracers_BlessedT2
+45,Act2_Bracers_BlessedT3,3,7,0.09000000357627869,80,350,Act2_Bracers_BlessedT3
+46,Worn Pants,2,8,0.11249999701976776,50,250,Act1_Pants_BlessedT2
+47,Act2_Pants_BlessedT3,3,8,0.15000000596046448,80,350,Act2_Pants_BlessedT3
+48,Old Ring (Left),2,1,0.027499999850988388,75,375,Act1_RingLeft_BlessedT2
+49,Act2_RingLeft_BlessedT3,3,1,0.07500000298023224,100,350,Act2_RingLeft_BlessedT3
+50,Old Ring (Right),2,2,0.11249999701976776,75,375,Act1_RingRight_BlessedT2
+51,Act2_RingRight_BlessedT3,3,2,0.15000000596046448,100,350,Act2_RingRight_BlessedT3
+52,Wooden Amulet,2,10,225.0,35,175,Act1_Trinket_BlessedT2
+53,Act2_Trinket_BlessedT3,3,10,300.0,60,350,Act2_Trinket_BlessedT3
+54,Rusty Revolver,2,0,457.0,50,250,Act1_Weapon_BlessedT2
+55,Act2_Weapon_BlessedT3,3,0,900.0,80,750,Act2_Weapon_BlessedT3
+64,Act2_Armor_BlessedT4,4,3,1600.0,80,1000,Act2_Armor_BlessedT4
+65,Act2_Boots_BlessedT4,4,6,0.07999999821186066,50,700,Act2_Boots_BlessedT4
+66,Act2_Bracers_BlessedT4,4,7,0.11999999731779099,50,700,Act2_Bracers_BlessedT4
+67,Act2_Pants_BlessedT4,4,8,0.18000000715255737,80,700,Act2_Pants_BlessedT4
+68,Act2_RingLeft_BlessedT4,4,1,0.10000000149011612,120,700,Act2_RingLeft_BlessedT4
+69,Act2_RingRight_BlessedT4,4,2,0.20000000298023224,120,700,Act2_RingRight_BlessedT4
+70,Act2_Trinket_BlessedT4,4,10,400.0,80,700,Act2_Trinket_BlessedT4
+71,Act2_Weapon_BlessedT4,4,0,1200.0,100,1500,Act2_Weapon_BlessedT4
+80,Act3_Armor_BlessedT5,5,3,400.0,80,1000,Act3_Armor_BlessedT5
+81,Act3_Boots_BlessedT5,5,6,0.019999999552965164,80,1300,Act3_Boots_BlessedT5
+82,Act3_Bracers_BlessedT5,5,7,0.029999999329447746,80,1000,Act3_Bracers_BlessedT5
+83,Act3_Pants_BlessedT5,5,8,0.10000000149011612,80,1300,Act3_Pants_BlessedT5
+84,Act3_RingLeft_BlessedT5,5,1,0.02500000037252903,100,1400,Act3_RingLeft_BlessedT5
+85,Act3_RingRight_BlessedT5,5,2,0.05000000074505806,100,1400,Act3_RingRight_BlessedT5
+86,Act3_Trinket_BlessedT5,5,10,200.0,60,1000,Act3_Trinket_BlessedT5
+87,Act3_Weapon_BlessedT5,5,0,300.0,100,1840,Act3_Weapon_BlessedT5
+88,Act3_Armor_BlessedT6,6,3,1.100000023841858,80,2000,Act3_Armor_BlessedT6
+89,Act3_Boots_BlessedT6,6,6,0.019999999552965164,50,1500,Act3_Boots_BlessedT6
+90,Act3_Bracers_BlessedT6,6,7,0.029999999329447746,50,1500,Act3_Bracers_BlessedT6
+91,Act3_Pants_BlessedT6,6,8,0.10000000149011612,80,1500,Act3_Pants_BlessedT6
+92,Act3_RingLeft_BlessedT6,6,1,0.02500000037252903,120,1600,Act3_RingLeft_BlessedT6
+93,Act3_RingRight_BlessedT6,6,2,0.05000000074505806,120,1600,Act3_RingRight_BlessedT6
+94,Act3_Trinket_BlessedT6,6,10,200.0,80,1500,Act3_Trinket_BlessedT6
+95,Act3_Weapon_BlessedT6,6,0,1200.0,100,2250,Act3_Weapon_BlessedT6
+96,EndGame_Armor_BlessedT7,7,3,1.100000023841858,100,3000,EndGame_Armor_BlessedT7
+128,Act2_Helmet_BlessedT3,3,5,0.05999999865889549,80,400,Act2_Helmet_BlessedT3
+129,Act2_Helmet_BlessedT4,4,5,0.07999999821186066,80,775,Act2_Helmet_BlessedT4
+130,Old Cap,1,5,0.029999999329447746,80,50,Act1_Cap_BlessedT1
+131,Old Cap,2,5,0.04500000178813934,80,150,Act1_Cap_BlessedT2
+132,Act3_Helmet_BlessedT5,5,5,0.029999999329447746,80,1000,Act3_Helmet_BlessedT5
+133,Act3_Helmet_BlessedT6,6,5,0.029999999329447746,80,1000,Act3_Helmet_BlessedT6
+135,Act2_Shoulder_BlessedT3,3,4,0.05999999865889549,80,400,Act2_Shoulder_BlessedT3
+137,Act2_Shoulder_BlessedT4,4,4,0.05999999865889549,80,800,Act2_Shoulder_BlessedT4
+138,Act3_Shoulder_BlessedT5,5,4,0.05999999865889549,80,1000,Act3_Shoulder_BlessedT5
+139,Act3_Shoulder_BlessedT6,6,4,0.05999999865889549,80,600,Act3_Shoulder_BlessedT6
+142,Act3_Accessory_BlessedT6,6,11,0.05999999865889549,80,1200,Act3_Accessory_BlessedT6
+143,Worn Jacket,1,3,600.0,10,25,EndgameAct1_Armor_BlessedT1
+144,Worn Sandals,1,6,0.029999999329447746,20,25,EndgameAct1_Boots_BlessedT1
+145,Worn Belt,1,7,0.04500000178813934,20,25,EndgameAct1_Bracers_BlessedT1
+146,Old Cap,1,5,0.029999999329447746,80,25,EndgameAct1_Cap_BlessedT1
+147,Worn Pants,1,8,0.07500000298023224,20,25,EndgameAct1_Pants_BlessedT1
+148,Old Ring (Left),1,1,0.03750000149011612,30,25,EndgameAct1_RingLeft_BlessedT1
+149,Old Ring (Right),1,2,0.07500000298023224,30,25,EndgameAct1_RingRight_BlessedT1
+150,Wooden Rosary,1,10,150.0,15,25,EndgameAct1_Trinket_BlessedT1
+151,Rusty Revolver,1,0,300.0,20,25,EndgameAct1_Weapon_BlessedT1
+161,Worn Jacket,2,3,600.0,10,25,EndgameAct1_Armor_BlessedT2
+162,Worn Sandals,2,6,0.029999999329447746,20,50,EndgameAct1_Boots_BlessedT2
+163,Worn Belt,2,7,0.04500000178813934,20,50,EndgameAct1_Bracers_BlessedT2
+164,Old Cap,2,5,0.029999999329447746,80,50,EndgameAct1_Cap_BlessedT2
+165,Worn Pants,2,8,0.07500000298023224,20,50,EndgameAct1_Pants_BlessedT2
+166,Old Ring (Left),2,1,0.03750000149011612,30,75,EndgameAct1_RingLeft_BlessedT2
+167,Old Ring (Right),2,2,0.07500000298023224,30,75,EndgameAct1_RingRight_BlessedT2
+168,Wooden Rosary,2,10,150.0,15,35,EndgameAct1_Trinket_BlessedT2
+169,Rusty Revolver,2,0,300.0,20,50,EndgameAct1_Weapon_BlessedT2
+170,EndgameAct1_Shoulder_BlessedT1,1,4,0.05999999865889549,80,25,EndgameAct1_Shoulder_BlessedT1
+171,EndgameAct1_Shoulder_BlessedT2,2,4,0.05999999865889549,80,35,EndgameAct1_Shoulder_BlessedT2
+172,EndGame_Accessory_BlessedT7,7,11,0.05999999865889549,100,1900,EndGame_Accessory_BlessedT7
+173,EndGame_Shoulder_BlessedT7,7,4,0.05999999865889549,120,3400,EndGame_Shoulder_BlessedT7
+174,Endgame_Weapon_BlessedT7,7,0,1200.0,125,3500,Endgame_Weapon_BlessedT7
+175,EndGame_Boots_BlessedT7,7,6,0.019999999552965164,100,3000,EndGame_Boots_BlessedT7
+176,EndGame_Bracers_BlessedT7,7,7,0.029999999329447746,100,2800,EndGame_Bracers_BlessedT7
+177,EndGame_Helmet_BlessedT7,7,5,0.029999999329447746,100,2250,EndGame_Helmet_BlessedT7
+178,EndGame_RingRight_BlessedT7,7,2,0.05000000074505806,150,4000,EndGame_RingRight_BlessedT7
+179,EndGame_RingLeft_BlessedT7,7,1,0.02500000037252903,150,4000,EndGame_RingLeft_BlessedT7
+180,EndGame_Trinket_BlessedT7,7,10,200.0,100,2800,EndGame_Trinket_BlessedT7
+181,EndGame_Pants_BlessedT7,7,8,0.10000000149011612,100,2900,EndGame_Pants_BlessedT7
+182,EndGame_Accessory_BlessedT8,8,11,0.05999999865889549,100,1900,EndGame_Accessory_BlessedT8
+183,EndGame_Armor_BlessedT8,8,3,1.100000023841858,100,3000,EndGame_Armor_BlessedT8
+184,EndGame_Boots_BlessedT8,8,6,0.019999999552965164,100,3000,EndGame_Boots_BlessedT8
+185,EndGame_Bracers_BlessedT8,8,7,0.029999999329447746,100,2800,EndGame_Bracers_BlessedT8
+186,EndGame_Helmet_BlessedT8,8,5,0.029999999329447746,100,2250,EndGame_Helmet_BlessedT8
+187,EndGame_Pants_BlessedT8,8,8,0.10000000149011612,100,2900,EndGame_Pants_BlessedT8
+188,EndGame_RingLeft_BlessedT8,8,1,0.02500000037252903,150,4000,EndGame_RingLeft_BlessedT8
+189,EndGame_RingRight_BlessedT8,8,2,0.05000000074505806,150,4000,EndGame_RingRight_BlessedT8
+190,EndGame_Shoulder_BlessedT8,8,4,0.05999999865889549,120,3400,EndGame_Shoulder_BlessedT8
+191,EndGame_Trinket_BlessedT8,8,10,200.0,100,2800,EndGame_Trinket_BlessedT8
+192,Endgame_Weapon_BlessedT8,8,0,1200.0,125,3500,Endgame_Weapon_BlessedT8

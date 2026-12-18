@@ -1,0 +1,688 @@
+id,name,cooldown,mana,price_to_unlock,asset
+0,Attack,0.0,0.0,100,BasicAttackDefinition
+1,Split Shot,0.0,120.0,100,SplitshotDefinition
+2,Shadow Dash,3.0,100.0,100,ShadowDashDefinition
+3,Repeater,0.0,42.0,0,RepeaterDefinition
+4,Spectral Knives,11.0,0.0,100,ReflexesDefinition
+5,BasicZombieMeleeAttackSkillDefinition,2.0,0.0,100,BasicZombieMeleeAttackSkillDefinition
+7,ForwardProjectileAttackSkillDefinition,0.75,0.0,100,ForwardProjectileAttackSkillDefinition
+9,Second Wind,120.0,,100,SecondWindDefinition
+10,CortaCabecas - Sword Attack - Skill Definition,0.25,0.0,100,CortaCabecas - Sword Attack - Skill Definition
+14,Spawner T1 Summon Enemy Skill Definition,5.0,0.0,100,Spawner T1 Summon Enemy Skill Definition
+15,Scavenger Loot Goblin Drop Passive,0.0,,100,Scavenger Loot Goblin Drop Passive
+17,CortaCabecasActiveProjectileRainSkillDefinition,15.0,0.0,100,CortaCabecasActiveProjectileRainSkillDefinition
+18,Corta Cabecas - Shockwave - Skill Definition,5.0,0.0,100,Corta Cabecas - Shockwave - Skill Definition
+19,Corta Cabecas - Passive Projectile Rain - Skill Definition,45.0,,100,Corta Cabecas - Passive Projectile Rain - Skill Definition
+20,Corta Cabecas - Slow Sword Attack - Skill Definition,0.25,0.0,100,Corta Cabecas - Slow Sword Attack - Skill Definition
+22,DeserterChargedAttackSkillDefinition,10.0,0.0,100,DeserterChargedAttackSkillDefinition
+25,HalfZombieMeleeAttackSkillDefinition,1.0,0.0,100,HalfZombieMeleeAttackSkillDefinition
+26,ComercianteSlamAttackSkillDefinition,30.0,0.0,100,ComercianteSlamAttackSkillDefinition
+28,LeaperLongChargedAttackSkillDefinition,3.0,0.0,100,LeaperLongChargedAttackSkillDefinition
+29,LeaperShortChargedAttackSkillDefinition,4.0,0.0,100,LeaperShortChargedAttackSkillDefinition
+30,LeaperMeleeAttackSkillDefinition,0.0,0.0,100,LeaperMeleeAttackSkillDefinition
+31,BurrowerProjectileAttackSkillDefinition,2.0,0.0,100,BurrowerProjectileAttackSkillDefinition
+32,NinasMonsterPustuleAttackPlaceholderSkillDefinition,8.0,0.0,100,NinasMonsterPustuleAttackPlaceholderSkillDefinition
+33,Ninas Monster - Swipe Attack Left Skill Definition,7.0,0.0,100,Ninas Monster - Swipe Attack Left Skill Definition
+34,Ninas Monster - Pinch Attack Skill Definition,5.0,0.0,100,Ninas Monster - Pinch Attack Skill Definition
+35,Vulture Melee Attack Skill Definition,0.0,0.0,100,Vulture Melee Attack Skill Definition
+36,Cannon Triple Shot Skill Definition,1.0,0.0,100,Cannon Triple Shot Skill Definition
+37,GhostProjectileAttackSkilDefinition,1.5,0.0,100,GhostProjectileAttackSkilDefinition
+38,GhostDebuffOnDamageSkillDefinition,0.0,,100,GhostDebuffOnDamageSkillDefinition
+40,MinistroChargedAttackSkillDefinition,8.0,0.0,100,MinistroChargedAttackSkillDefinition
+41,MinistroWhirlwindAttackSkillDefinition,5.0,0.0,100,MinistroWhirlwindAttackSkillDefinition
+42,MinistroMatadeiraPassiveSkillDefinition,10.0,,100,MinistroMatadeiraPassiveSkillDefinition
+43,Electrified,0.0,,100,Ministro EnragedDoTOnDamageSkillDefinition
+44,Slowed,0.0,,100,Ministro EnragedSlowOnDamageSkillDefinition
+45,MinistroSpawnMeleeWavesSkillDefinition,10.0,0.0,100,MinistroSpawnMeleeWavesSkillDefinition
+46,Prayer of Health,14.5,0.0,100,PrayerOfHealthSkillDefinition
+47,ApprenticeAcidAttackSkillDefinition,1.0,0.0,100,ApprenticeAcidAttackSkillDefinition
+49,Prayer of Vengeance,20.0,300.0,100,PrayerOfVengeanceSkillDefinition
+50,Old Bell,1.2999999523162842,400.0,100,TheOldBellSkillDefinition
+53,GhostInstantSlowPlaceholderSkillDefinition,4.0,0.0,100,GhostInstantSlowPlaceholderSkillDefinition
+54,Ministro EnragedMatadeiraPassiveSkillDefinition,5.0,,100,Ministro EnragedMatadeiraPassiveSkillDefinition
+55,Ministro Enraged Charged Attack Skill Definition,4.0,0.0,100,Ministro Enraged Charged Attack Skill Definition
+57,Teleporter,5.0,,100,TeleportSkillDefinition
+60,Defensive Aura,0.0,,100,DefensiveShieldAuraSkillDefinition
+61,Electrified,0.3499999940395355,,100,ElectrifiedSkillDefinition
+62,Plagued Attacks,0.0,,100,PoisonousSkillDefinition
+63,Lightning Aura,0.0,,100,ElectricAuraSkillDefinition
+64,Regen Aura,0.0,,100,EG - Ally Heal Over Time - Passive Skill Definition
+66,Explosive,0.0,,100,ExplosionPassiveSkillDefinition
+67,Judgement,9.0,210.0,100,JudgementDefinition
+69,Double Knives,0.0,55.0,100,DoubleKnivesSkillDefinition
+70,Passage,4.800000190734863,100.0,100,PassageSkillDefinition
+71,Lasso,11.5,0.0,100,LassoSkillDefinition
+72,Feitor’s Lash,0.0,90.0,100,FeitorsLashSkillDefinition
+74,Slow Time,11.0,0.0,100,SlowTimeSkillDefinition
+78,ComercianteSpawnRangedWavesSkillDefinition,90.0,0.0,100,ComercianteSpawnRangedWavesSkillDefinition
+79,ComercianteSpawnMeleeWavesSkillDefinition,45.0,0.0,100,ComercianteSpawnMeleeWavesSkillDefinition
+80,Burrower Miniboss Projectile Attack Skill Definition,2.0,0.0,100,Burrower Miniboss Projectile Attack Skill Definition
+82,ComercianteChargedAttackSkillDefinition,1.0,0.0,100,ComercianteChargedAttackSkillDefinition
+83,Burrower Miniboss Arch Projectile Attack Skill Definition,6.0,0.0,100,Burrower Miniboss Arch Projectile Attack Skill Definition
+84,Burrower Miniboss Unburrow Explosion Projectile Attack Skill Definition,30.0,0.0,100,Burrower Miniboss Unburrow Explosion Projectile Attack Skill Definition
+85,Burrower Miniboss Summon Enemies Skill Definition,35.0,0.0,100,Burrower Miniboss Summon Enemies Skill Definition
+86,Corta Cabecas - Summon Half Zombie - Skill Definition,45.0,0.0,100,Corta Cabecas - Summon Half Zombie - Skill Definition
+87,Tamarindo Clone Teleport Skill Definition,5.0,0.0,100,Tamarindo Clone Teleport Skill Definition
+88,Tamarindo Shot Skill Definition,0.5,0.0,100,Tamarindo Shot Skill Definition
+89,Tamarindo Backstab Skill Definition,7.0,0.0,100,Tamarindo Backstab Skill Definition
+90,Tamarindo Summon Ranged Clones Skill Definition,10.0,0.0,100,Tamarindo Summon Ranged Clones Skill Definition
+93,Tamarindo Melee Skill Definition,0.75,0.0,100,Tamarindo Melee Skill Definition
+94,Tamarindo Summon Clones Skill Definition,12.0,0.0,100,Tamarindo Summon Clones Skill Definition
+95,Vulture Minion Dive Attack Skill Definition,15.0,0.0,100,Vulture Minion Dive Attack Skill Definition
+96,Comerciante Melee Attack Skill Definition,0.0,0.0,100,Comerciante Melee Attack Skill Definition
+97,Comerciante Taunt Skill Definition,10.0,0.0,100,Comerciante Taunt Skill Definition
+99,Tamarindo Clone Shot Skill Definition,2.0,0.0,100,Tamarindo Clone Shot Skill Definition
+101,Vulture Miniboss Taunt Skill Definition,10.0,0.0,100,Vulture Miniboss Taunt Skill Definition
+102,Vulture Miniboss Ranged Attack Skill Definition,3.0,0.0,100,Vulture Miniboss Ranged Attack Skill Definition
+103,Vulture Miniboss Dive Attack Skill Definition,5.0,0.0,100,Vulture Miniboss Dive Attack Skill Definition
+104,Vulture Ranged Attack Skill Definition,6.0,0.0,100,Vulture Ranged Attack Skill Definition
+105,Vulture Miniboss Summon Skill Definition,15.0,0.0,100,Vulture Miniboss Summon Skill Definition
+106,MinistroChargedAttack2SkillDefinition,8.0,0.0,100,MinistroChargedAttack2SkillDefinition
+107,Unstoppable,0.0,,100,UnstoppablePassiveSkillDefinition
+109,Mortar,5.0,,100,MortarSkillDefinition
+110,Teleporter,8.0,,100,JailerTeleportSkillDefinition
+111,JailerMultipleRangedAttackSkillDefinition,6.0,0.0,100,JailerMultipleRangedAttackSkillDefinition
+113,JailerSpawnRangedWavesSkillDefinition,10.0,0.0,100,JailerSpawnRangedWavesSkillDefinition
+114,BurrowerUniqueMultipleRangedAttackSkillDefinition,5.0,0.0,100,BurrowerUniqueMultipleRangedAttackSkillDefinition
+115,BurrowerUniqueArchProjectileAttackSkillDefinition,6.0,0.0,100,BurrowerUniqueArchProjectileAttackSkillDefinition
+117,ImuneToStunSkillName,0.0,,100,ImuneToStunPassiveSkillDefinition
+118,JailerProjectileAttackSkillDefinition,0.0,0.0,100,JailerProjectileAttackSkillDefinition
+121,Immune to Fire,0.0,,100,ImuneToFirePassiveSkillDefinition
+122,Immune to Lightning,0.0,,100,ImuneToLightningPassiveSkillDefinition
+123,Immune to Plague,0.0,,100,ImuneToPlaguePassiveSkillDefinition
+125,Fire Resistant,0.0,,100,ResistantToFirePassiveSkillDefinition
+126,Lightning Resistant,0.0,,100,ResistantToLightningPassiveSkillDefinition
+127,Plague Resistant,0.0,,100,ResistantToPlaguePassiveSkillDefinition
+133,Plague Explosion,0.0,,100,PlagueExplosionPassiveSkillDefinition
+134,RangedZombieProjectileAttackSkillDefinition,0.10000000149011612,0.0,100,RangedZombieProjectileAttackSkillDefinition
+135,Plague Pools,5.0,,100,PlaguePoolsAreaSpawnSkillDefinition
+136,Wraith Homing Projectiles Skill Definition,8.0,0.0,100,Wraith Homing Projectiles Skill Definition
+137,Wraith Soul Strike Skill Definition,1.0,0.0,100,Wraith Soul Strike Skill Definition
+139,Wraith Active Target Teleport Skill Definition,4.0,0.0,100,Wraith Active Target Teleport Skill Definition
+140,HalfZombieExplodeAndDieSkillDefinition,100.0,0.0,100,HalfZombieExplodeAndDieSkillDefinition
+141,Ghost Flameshot Skill Definition,0.4000000059604645,0.0,100,Ghost Flameshot Skill Definition
+142,HorseHeadMeleeAttackSkillDefinition,0.0,0.0,100,HorseHeadMeleeAttackSkillDefinition
+143,DeserterSlamAttackSkillDefinition,4.0,0.0,100,DeserterSlamAttackSkillDefinition
+144,BurrowerUniqueProjectileAttackSkillDefinition,2.0,0.0,100,BurrowerUniqueProjectileAttackSkillDefinition
+145,Corta Cabecas - Enraged - Shockwave  - Skill Definition,10.0,0.0,100,Corta Cabecas - Enraged - Shockwave  - Skill Definition
+146,Corta Cabecas - Enraged - Slow Sword Attack - Skill Definition,0.25,0.0,100,Corta Cabecas - Enraged - Slow Sword Attack - Skill Definition
+147,Corta Cabecas - Enraged - Sword Attack - SkillDefinition,0.25,0.0,100,Corta Cabecas - Enraged - Sword Attack - SkillDefinition
+150,Use Potion Skill Definition,0.15000000596046448,0.0,0,Use Potion Skill Definition
+151,WraithSummonEnemiesSkillDefinition,15.0,0.0,100,WraithSummonEnemiesSkillDefinition
+152,Teleporter,4.0,,100,Wraith Passive Teleport Skill Definition
+153,Loot Goblin Escape Skill Definition,6.0,0.0,100,Loot Goblin Escape Skill Definition
+156,Teleporter,5.0,,100,LootGoblinTeleportSkillDefinition
+157,Closed Body,30.0,0.0,100,ClosedBodySkillDefinition
+158,Spawner T2 Summon Enemy Skill Definition,8.0,0.0,100,Spawner T2 Summon Enemy Skill Definition
+159,Corta Cabecas - Summon Spawners - Skill Definition,45.0,0.0,100,Corta Cabecas - Summon Spawners - Skill Definition
+160,Wraith Homing Soul Strikes Skill Definition,1.0,0.0,100,Wraith Homing Soul Strikes Skill Definition
+161,PoisonousSkillName,0.0,,100,IgnitedTestSkillDefinition
+162,PoisonousSkillName,0.0,,100,ShockedTestSkillDefinition
+163,PoisonousSkillName,0.0,,100,PlaguedTestSkillDefinition
+164,PoisonousSkillName,0.0,,100,ExposedTestSkillDefinition
+165,PoisonousSkillName,0.0,,100,BleedingTestSkillDefinition
+166,PoisonousSkillName,0.0,,100,OiledTestSkillDefinition
+168,StatusTest_MeleeAttackSkillDefinition,1.0,0.0,100,StatusTest_MeleeAttackSkillDefinition
+169,Attack,0.4000000059604645,0.0,100,JAbadeBasicAttackDefinition
+170,MinibossVultureChargedAttackSkillDefinition,5.0,0.0,100,MinibossVultureChargedAttackSkillDefinition
+172,MinistroActiveProjectileRainSkillDefinition,15.0,0.0,100,MinistroActiveProjectileRainSkillDefinition
+173,MinistroPassiveProjectileRainSkillDefinition,9.0,,100,MinistroPassiveProjectileRainSkillDefinition
+174,MiniLeaperMeleeAttackSkillDefinition,0.10000000149011612,0.0,100,MiniLeaperMeleeAttackSkillDefinition
+175,CabronSlamAttackSkillDefinition,4.0,0.0,100,CabronSlamAttackSkillDefinition
+176,HorseheadChargedAttackSkillDefinition,5.0,0.0,100,HorseheadChargedAttackSkillDefinition
+177,HorseheadSlamAttackSkillDefinition,30.0,0.0,100,HorseheadSlamAttackSkillDefinition
+184,HorseheadUniqueSpawnRangedWavesSkillDefinition,20.0,0.0,100,HorseheadUniqueSpawnRangedWavesSkillDefinition
+185,HorseheadUniqueDashAttackSkillDefinition,10.0,0.0,100,HorseheadUniqueDashAttackSkillDefinition
+186,HorseheadUniqueMeleeAttackSkillDefinition,1.0,0.0,100,HorseheadUniqueMeleeAttackSkillDefinition
+187,BigLeaperUniqueRangedAttackSkillDefinition,1.0,0.0,100,BigLeaperUniqueRangedAttackSkillDefinition
+188,BigLeaperUniqueSpawnMinionsWavesSkillDefinition,15.0,0.0,100,BigLeaperUniqueSpawnMinionsWavesSkillDefinition
+189,Teleporter,4.0,,100,BigLeaperUniqueTeleportSkillDefinition
+190,BigLeaperUniqueLongChargedAttackSkillDefinition,10.0,0.0,100,BigLeaperUniqueLongChargedAttackSkillDefinition
+191,BigLeaperLongChargedAttackSkillDefinition,2.0,0.0,100,BigLeaperLongChargedAttackSkillDefinition
+192,BigLeaperMeleeAttackSkillDefinition,0.0,0.0,100,BigLeaperMeleeAttackSkillDefinition
+193,BigLeaperShortChargedAttackSkillDefinition,4.0,0.0,100,BigLeaperShortChargedAttackSkillDefinition
+195,CannonUniqueTripleAreaCancellingShotSkillDefinition,5.0,0.0,100,CannonUniqueTripleAreaCancellingShotSkillDefinition
+196,CannonUniqueMultipleCloseShotSkillDefinition,3.0,0.0,100,CannonUniqueMultipleCloseShotSkillDefinition
+197,BigLeaperUniqueMeleeAttackSkillDefinition,1.0,0.0,100,BigLeaperUniqueMeleeAttackSkillDefinition
+198,BigLeaperUniqueActiveTeleportSkillDefinition,4.0,0.0,100,BigLeaperUniqueActiveTeleportSkillDefinition
+199,HorseHeadUniqueMultipleRangedAttackSkillDefinition,3.0,0.0,100,HorseHeadUniqueMultipleRangedAttackSkillDefinition
+200,BayonetZombie_MultipleRangedAttackSkillDefinition,3.0,0.0,100,BayonetZombie_MultipleRangedAttackSkillDefinition
+201,Bombardment,10.0,0.0,100,BombardmentSkillDefinition
+202,Attack,0.4000000059604645,0.0,100,Summon The Guard Basic Attack Skill Definition
+203,Summon the Guard,15.0,100.0,100,Summon The Guard Skill Definition
+204,Physical Resistant,0.0,,100,ResistantToPhysicalPassiveSkillDefinition
+205,CabronMeleeAttackSkillDefinition,0.0,0.0,100,CabronMeleeAttackSkillDefinition
+207,DeserterMeleeAttackSkillDefinition,0.0,0.0,100,DeserterMeleeAttackSkillDefinition
+208,DeserterMeleeT2AttackSkillDefinition,1.0,0.0,100,DeserterMeleeT2AttackSkillDefinition
+209,Matadeira,6.0,0.0,100,Matadeira Skill Definition
+210,Holy Rosary,0.0,170.0,100,Holy Rosary Skill Definition
+211,Veil of Quills,0.0,175.0,100,Veil of Quils Skill Definition
+212,Burrower Chain Projectile Skill Definition,2.0,0.0,100,Burrower Chain Projectile Skill Definition
+213,Canudos Deserter Explode And Die SkillDefinition,1.0,0.0,100,Canudos Deserter Explode And Die SkillDefinition
+214,Ministro Chain Charged Skill Definition,14.0,0.0,100,Ministro Chain Charged Skill Definition
+216,Ministro Charge Taunt Skill Definition,0.0,0.0,100,Ministro Charge Taunt Skill Definition
+218,Comerciante Chain Slam Skill Definition,25.0,0.0,100,Comerciante Chain Slam Skill Definition
+219,EG - Enraged - Ministro - Chain Charged Skill Definition,14.0,0.0,100,EG - Enraged - Ministro - Chain Charged Skill Definition
+220,Ministro Enraged Charged Attack 2 Skill Definition,8.0,0.0,100,Ministro Enraged Charged Attack 2 Skill Definition
+221,DesertBurrowerProjectileAttackSkillDefinition,2.0,0.0,100,DesertBurrowerProjectileAttackSkillDefinition
+222,Desert Burrower Chain Projectile Skill Definition,2.0,0.0,100,Desert Burrower Chain Projectile Skill Definition
+223,Canudos Deserter Taunt Skill Definition,0.0,0.0,100,Canudos Deserter Taunt Skill Definition
+224,Canudos Deserter Explosion Skill Chain Skill Definition,100.0,0.0,100,Canudos Deserter Explosion Skill Chain Skill Definition
+226,BayonetSummonerSummonEnemiesSkill Definition,1000.0,0.0,100,BayonetSummonerSummonEnemiesSkill Definition
+227,BayonetSummonerChainSkillDefinition,999.0,0.0,100,BayonetSummonerChainSkillDefinition
+228,BayonetSummoner_MultipleRangedAttackSkillDefinition,3.0,0.0,100,BayonetSummoner_MultipleRangedAttackSkillDefinition
+229,CannonUniqueSingleAreaCancellingShotSkillDefinition,5.0,0.0,100,CannonUniqueSingleAreaCancellingShotSkillDefinition
+230,CannonUniqueSummonEnemiesSkill Definition,15.0,0.0,100,CannonUniqueSummonEnemiesSkill Definition
+231,Ministro Chain Spawn Enemy Waves Chain Charged Skill Definition,10.0,0.0,100,Ministro Chain Spawn Enemy Waves Chain Charged Skill Definition
+232,MinistroSpawnTankWavesSkillDefinition,10.0,0.0,100,MinistroSpawnTankWavesSkillDefinition
+233,EG - Enraged - Ministro Spawn Elite Waves Skill Definition,10.0,0.0,100,EG - Enraged - Ministro Spawn Elite Waves Skill Definition
+234,Ministro Chain Whirlwind Skill Definition,5.0,0.0,100,Ministro Chain Whirlwind Skill Definition
+235,Ministro ActiveTeleportSkillDefinition,4.0,0.0,100,Ministro ActiveTeleportSkillDefinition
+236,Miniboss Vulture Chain Charged Skill Definition,8.0,0.0,100,Miniboss Vulture Chain Charged Skill Definition
+237,Big Leaper Unique Chain Long Charged Skill Definition,10.0,0.0,100,Big Leaper Unique Chain Long Charged Skill Definition
+238,Big Leaper Unique Chain Ranged Attack Skill Definition,10.0,0.0,100,Big Leaper Unique Chain Ranged Attack Skill Definition
+239,Burrower Miniboss Chain Arch Projectile Attack Skill Definition,10.0,0.0,100,Burrower Miniboss Chain Arch Projectile Attack Skill Definition
+240,Burrower Miniboss Chain Projectile Attack Skill Definition,4.0,0.0,100,Burrower Miniboss Chain Projectile Attack Skill Definition
+241,Burrower Unique Chain Projectile Attack Skill Definition,8.0,0.0,100,Burrower Unique Chain Projectile Attack Skill Definition
+242,Burrower Unique Chain Arch Projectile Attack Skill Definition,14.0,0.0,100,Burrower Unique Chain Arch Projectile Attack Skill Definition
+243,Corta Cabecas -Taunt Enrage - Chain Shockwave - Skill Definition,1.0,0.0,100,Corta Cabecas -Taunt Enrage - Chain Shockwave - Skill Definition
+244,Corta Cabecas - Active Projectile Circle - Skill Definition,30.0,0.0,100,Corta Cabecas - Active Projectile Circle - Skill Definition
+245,Deprecated_CortaCabecas Active Projectile Circle Skill Definition 2,5.0,0.0,100,Deprecated_CortaCabecas Active Projectile Circle Skill Definition 2
+246,Deprecated_CortaCabecas Active Projectile Circle Skill Definition 3,15.0,0.0,100,Deprecated_CortaCabecas Active Projectile Circle Skill Definition 3
+247,SpiritRangedProjectileAttackSkillDefinition,0.75,0.0,100,SpiritRangedProjectileAttackSkillDefinition
+250,Ninas Monster - Spit Attack Large Skill Definition,10.0,0.0,100,Ninas Monster - Spit Attack Large Skill Definition
+251,Ninas Monster - Pustule Attack Skill Definition,10.0,0.0,100,Ninas Monster - Pustule Attack Skill Definition
+252,Spirit Bullet Shot Skill Definition,2.0,0.0,100,Spirit Bullet Shot Skill Definition
+253,Ninas Monster - Spit Attack Small Skill Definition,10.0,0.0,100,Ninas Monster - Spit Attack Small Skill Definition
+254,Ninas Monster - Falling Projectiles Skill Definition,15.0,0.0,100,Ninas Monster - Falling Projectiles Skill Definition
+255,Ninas Monster - Chain Split Attack Skill Definition,20.0,0.0,100,Ninas Monster - Chain Split Attack Skill Definition
+256,Ninas Monster - Pustule Attack Close Skill Definition,10.0,0.0,100,Ninas Monster - Pustule Attack Close Skill Definition
+257,Ninas Monster - Chain Pustule Attack Skill Definition,10.0,0.0,100,Ninas Monster - Chain Pustule Attack Skill Definition
+258,MaquinistaDefenseSkillDefinition,6.0,0.0,100,MaquinistaDefenseSkillDefinition
+260,MaquinistaOverloadSkillDefinition,30.0,0.0,100,MaquinistaOverloadSkillDefinition
+261,MaquinistaSpawnTurretsSkillDefinition,20.0,0.0,100,MaquinistaSpawnTurretsSkillDefinition
+263,Maquinista Turret Shot Skill Definition,0.0,0.0,100,Maquinista Turret Shot Skill Definition
+265,MaquinistaFurnaceSkillDefinition,7.0,0.0,100,MaquinistaFurnaceSkillDefinition
+266,Maquinista Spawn Turret Chain Skill Definition,4.0,0.0,100,Maquinista Spawn Turret Chain Skill Definition
+267,Maquinista Furnace Blast Chain Skill Definition,12.0,0.0,100,Maquinista Furnace Blast Chain Skill Definition
+268,Maquinista Tendril Small Side A Skill Definition,0.0,0.0,100,Maquinista Tendril Small Side A Skill Definition
+269,Maquinista Tendril Attack Chain Skill Definition,8.0,0.0,100,Maquinista Tendril Attack Chain Skill Definition
+270,Maquinista Tendril Big Forward Skill Definition,0.0,0.0,100,Maquinista Tendril Big Forward Skill Definition
+271,Maquinista Tendril Random Small Skill Definition,0.0,0.0,100,Maquinista Tendril Random Small Skill Definition
+272,Maquinista Tendril Medium Side A Skill Definition,0.0,0.0,100,Maquinista Tendril Medium Side A Skill Definition
+273,Maquinista Tendril Small Reverse Skill Definition,0.0,0.0,100,Maquinista Tendril Small Reverse Skill Definition
+274,Maquinista Tendril Medium Side B Skill Definition,0.0,0.0,100,Maquinista Tendril Medium Side B Skill Definition
+275,Ministro ActiveTeleport Skill Definition,4.0,0.0,100,Ministro ActiveTeleport Skill Definition
+277,Maquinista Tendril Reverse Instant Linear Small Skill Definition,0.0,0.0,100,Maquinista Tendril Reverse Instant Linear Small Skill Definition
+278,Maquinista Tendril Big Reverse Skill Definition,0.0,0.0,100,Maquinista Tendril Big Reverse Skill Definition
+279,Maquinista Tendril Small Side B Skill Definition,0.0,0.0,100,Maquinista Tendril Small Side B Skill Definition
+280,Maquinista Enraged Tendril Attack Chain Skill Definition,5.0,0.0,100,Maquinista Enraged Tendril Attack Chain Skill Definition
+281,Foundation Alacrity - Move Speed on No Damage - Skill Definition,4.0,,100,Foundation Alacrity - Move Speed on No Damage - Skill Definition
+282,Maquinista Tendril Big Close Skill Definition,3.0,0.0,100,Maquinista Tendril Big Close Skill Definition
+283,SpiritHorseHeadMultipleRangedAttackSkillDefinition,5.0,0.0,100,SpiritHorseHeadMultipleRangedAttackSkillDefinition
+286,Spawner Unique Summon Half Zombie Skill Definition,5.0,0.0,100,Spawner Unique Summon Half Zombie Skill Definition
+287,Spawner Lab T3 Summon Enemy Skill Definition,6.0,0.0,100,Spawner Lab T3 Summon Enemy Skill Definition
+288,Cannon Toxic Multi Shot SkillDefinition,1.0,0.0,100,Cannon Toxic Multi Shot SkillDefinition
+289,Lab Vulture Charged Attack Skill Definition,7.0,0.0,100,Lab Vulture Charged Attack Skill Definition
+290,Lab Vulture Melee Attack Skill Definition,0.0,0.0,100,Lab Vulture Melee Attack Skill Definition
+291,Miniboss PM AimedShotSkillDefinition,10.0,0.0,100,Miniboss PM AimedShotSkillDefinition
+292,Miniboss PM GrenadeBurstSkillDefinition,8.0,0.0,100,Miniboss PM GrenadeBurstSkillDefinition
+293,Miniboss PM GroundStompAndShootSkillDefinition,4.0,0.0,100,Miniboss PM GroundStompAndShootSkillDefinition
+294,Apprentice UniqueAcidAttackSkillDefinition,3.0,0.0,100,Apprentice UniqueAcidAttackSkillDefinition
+295,Teleporter,8.0,,100,Apprentice UniqueTeleportSkillDefinition
+296,RangedZombie_Chain_ProjectileAttackSkillDefinition,1.5,0.0,100,RangedZombie_Chain_ProjectileAttackSkillDefinition
+297,Apprentice UniqueSpawnRangedWavesSkillDefinition,0.0,0.0,100,Apprentice UniqueSpawnRangedWavesSkillDefinition
+298,BasicZombie_Chain_MeleeAttackSkillDefinition,2.0,0.0,100,BasicZombie_Chain_MeleeAttackSkillDefinition
+299,Miniboss PM Grenade Instant Skill Definition,5.0,0.0,100,Miniboss PM Grenade Instant Skill Definition
+301,Miniboss PM Chain Teleport Ground Stomp Skill Definition,7.5,0.0,100,Miniboss PM Chain Teleport Ground Stomp Skill Definition
+302,Miniboss PM ActiveTeleport Skill Definition,4.0,0.0,100,Miniboss PM ActiveTeleport Skill Definition
+305,Miracles - Cursed Shadow - CHAIN - Melee combo Skill Definition,2.0,0.0,100,Miracles - Cursed Shadow - CHAIN - Melee combo Skill Definition
+307,Apprentice Unique Enraged Chain Bottle Throw and Teleport Skill Definition,10.0,0.0,100,Apprentice Unique Enraged Chain Bottle Throw and Teleport Skill Definition
+308,Apprentice Unique ActiveTeleport Skill Definition,1.0,0.0,100,Apprentice Unique ActiveTeleport Skill Definition
+309,Apprentice Unique Chain Bottle Throw and Teleport Skill Definition,15.0,0.0,100,Apprentice Unique Chain Bottle Throw and Teleport Skill Definition
+310,Apprentice Unique Soul Strike Skill Definition,4.0,0.0,100,Apprentice Unique Soul Strike Skill Definition
+312,Big Leaper Unique Taunt Skill Definition,10.0,0.0,100,Big Leaper Unique Taunt Skill Definition
+313,Apprentice Unique Taunt Skill Definition,10.0,0.0,100,Apprentice Unique Taunt Skill Definition
+314,Ghost Coldshot Skill Definition,0.4000000059604645,0.0,100,Ghost Coldshot Skill Definition
+315,HalfZombieLightningExplodeAndDieSkillDefinition,100.0,0.0,100,HalfZombieLightningExplodeAndDieSkillDefinition
+316,HalfZombieLabMeleeAttackSkillDefinition,1.0,0.0,100,HalfZombieLabMeleeAttackSkillDefinition
+318,Burrower Lab Chain Projectile Skill Definition,2.0,0.0,100,Burrower Lab Chain Projectile Skill Definition
+319,BurrowerLabProjectileAttackSkillDefinition,2.0,0.0,100,BurrowerLabProjectileAttackSkillDefinition
+320,ApprenticeZombieMelee_Chain_MeleeAttackSkillDefinition,2.0,0.0,100,ApprenticeZombieMelee_Chain_MeleeAttackSkillDefinition
+321,ApprenticeZombieMeleeAttackSkillDefinition,2.0,0.0,100,ApprenticeZombieMeleeAttackSkillDefinition
+322,Brute Melee Attack Skill Definition,0.0,0.0,100,Brute Melee Attack Skill Definition
+323,Summon Brute,12.0,100.0,100,Summon Brute Skill Definition
+324,Tupa Orbiting Projectiles Skill Definition,0.0,,0,Tupa Orbiting Projectiles Skill Definition
+325,Attack,0.4000000059604645,0.0,100,Summon Marksmen Basic Attack Skill Definition
+326,Phantom Marksmen,1.5,145.0,100,Summon Marksmen Skill Definition
+327,Spirit Left Melee Attack Skill Definition,0.10000000149011612,0.0,100,Spirit Left Melee Attack Skill Definition
+328,SpiritHorseHeadMeleeAttackSkillDefinition,0.0,0.0,100,SpiritHorseHeadMeleeAttackSkillDefinition
+329,PolicemanBasicZombieMeleeAttackSkillDefinition,2.0,0.0,100,PolicemanBasicZombieMeleeAttackSkillDefinition
+330,PolicemanRangedZombieProjectileAttackSkillDefinition,1.5,0.0,100,PolicemanRangedZombieProjectileAttackSkillDefinition
+331,CannonUniqueTripleShotSkillDefinition,1.0,0.0,100,CannonUniqueTripleShotSkillDefinition
+332,CannonSingleAreaCancellingShotSkillDefinition,5.0,0.0,100,CannonSingleAreaCancellingShotSkillDefinition
+333,Jurupari - Son of the Sun - Passive Skill Definition,0.0,,100,Jurupari - Son of the Sun - Passive Skill Definition
+334,Ninas Monster - Swipe Attack Right Skill Definition,7.0,0.0,100,Ninas Monster - Swipe Attack Right Skill Definition
+335,Empalado Homing Projectiles Skill Definition,1.0,0.0,100,Empalado Homing Projectiles Skill Definition
+336,Empalado Soul Strike Skill Definition,3.0,0.0,100,Empalado Soul Strike Skill Definition
+339,Tamarindo Teleport and Shot Chain Charged Skill Definition,10.0,0.0,100,Tamarindo Teleport and Shot Chain Charged Skill Definition
+340,Spawner Unique Active Projectile Circle Skill Definition,6.0,0.0,100,Spawner Unique Active Projectile Circle Skill Definition
+341,Spawner Unique Summon Cursed Spirits Skill Definition,10.0,0.0,100,Spawner Unique Summon Cursed Spirits Skill Definition
+342,Spawner Unique ActiveTeleportSkillDefinition,8.0,0.0,100,Spawner Unique ActiveTeleportSkillDefinition
+343,Trashmob_Grenade Instant Skill Definition,5.0,0.0,100,Trashmob_Grenade Instant Skill Definition
+344,Trashmob_AimedShotSkillDefinition,0.0,0.0,100,Trashmob_AimedShotSkillDefinition
+345,TrashMob_GrenadeBurstSkillDefinition,5.0,0.0,100,TrashMob_GrenadeBurstSkillDefinition
+348,Cursed,0.0,,100,Ninas Monster - Curse On Damage Skill Definition
+349,Plagued Attacks,0.0,,100,Short Hopeless On hit SkillDefinition
+350,Corta Cabecas - Taunt Enrage - Skill Definition,45.0,0.0,100,Corta Cabecas - Taunt Enrage - Skill Definition
+351,Corta Cabecas - Chain - Taunt Enrage - Skill Definition,35.0,0.0,100,Corta Cabecas - Chain - Taunt Enrage - Skill Definition
+353,Corta Cabecas - Taunt Enrage - Add Passive Status - Skill Definition,0.0,0.0,100,Corta Cabecas - Taunt Enrage - Add Passive Status - Skill Definition
+354,Corta Cabecas - Chain - Shockwave - Skill Definition,8.0,0.0,100,Corta Cabecas - Chain - Shockwave - Skill Definition
+355,Corta Cabecas - Taunt Enrage - Active Projectile Circle - Skill Definition,15.0,0.0,100,Corta Cabecas - Taunt Enrage - Active Projectile Circle - Skill Definition
+356,Wraith ActiveTeleport Skill Definition,1.0,0.0,100,Wraith ActiveTeleport Skill Definition
+357,Wraith Chain Teleport Soul Strike Skill Definition,8.0,0.0,100,Wraith Chain Teleport Soul Strike Skill Definition
+358,Big Leaper Unique - Reposition Retreat Skill Definition,5.0,0.0,100,Big Leaper Unique - Reposition Retreat Skill Definition
+359,Big Leaper Unique - Reposition Sideways Skill Definition,5.0,0.0,100,Big Leaper Unique - Reposition Sideways Skill Definition
+360,Cursed Spirit Homing Projectiles Skill Definition,5.0,0.0,100,Cursed Spirit Homing Projectiles Skill Definition
+361,Tamarindo  Reposition Sideways Skill Definition,0.0,0.0,100,Tamarindo  Reposition Sideways Skill Definition
+362,Tamarindo Teleport Instant Skill Definition,0.0,0.0,100,Tamarindo Teleport Instant Skill Definition
+363,Maquinista Chain Turret Shot Skill Definition,3.0,0.0,100,Maquinista Chain Turret Shot Skill Definition
+364,Maquinista Turret Shot maintain pos Skill Definition,0.0,0.0,100,Maquinista Turret Shot maintain pos Skill Definition
+367,CursedSpiritMeleeAttackSkillDefinition,2.0,0.0,100,CursedSpiritMeleeAttackSkillDefinition
+368,Spirit Right Melee Attack Skill Definition,0.10000000149011612,0.0,100,Spirit Right Melee Attack Skill Definition
+369,Cursed Spirit Homing Explosion Projectiles Skill Definition,2.0,0.0,100,Cursed Spirit Homing Explosion Projectiles Skill Definition
+370,Cursed Spirit Homing Projectiles Skill Definition right,0.0,0.0,100,Cursed Spirit Homing Projectiles Skill Definition right
+371,Cursed Spirit Homing Projectiles Skill Definition left,0.0,0.0,100,Cursed Spirit Homing Projectiles Skill Definition left
+372,Cursed Spirit Chain Dodge and Shot Skill Definition,3.0,0.0,100,Cursed Spirit Chain Dodge and Shot Skill Definition
+373,Cursed Spirit - Reposition Sideways Skill Definition,5.0,0.0,100,Cursed Spirit - Reposition Sideways Skill Definition
+374,Electric Beetle Right Attack Skill Definition,0.5,0.0,100,Electric Beetle Right Attack Skill Definition
+375,Electric Beetle Left Attack Skill Definition,0.5,0.0,100,Electric Beetle Left Attack Skill Definition
+378,Electric Beetle Right Long Attack Skill Definition,3.0,0.0,100,Electric Beetle Right Long Attack Skill Definition
+379,Cursed Spirit Teleport Instant Skill Definition,3.0,0.0,100,Cursed Spirit Teleport Instant Skill Definition
+380,Cursed SpiritTeleport Chain Charged Skill Definition,3.0,0.0,100,Cursed SpiritTeleport Chain Charged Skill Definition
+381,Cursed Spirit - Reposition Sideways after teleport Skill Definition,0.0,0.0,100,Cursed Spirit - Reposition Sideways after teleport Skill Definition
+382,Mortar,8.0,,100,MortarJailer_SkillDefinition
+383,Electric Beetle Mini Right Attack Skill Definition,0.5,0.0,100,Electric Beetle Mini Right Attack Skill Definition
+384,Electric Beetle Mini Left Attack Skill Definition,0.5,0.0,100,Electric Beetle Mini Left Attack Skill Definition
+385,EG_Comerciante Chain Slam Skill Definition,15.0,0.0,100,EG_Comerciante Chain Slam Skill Definition
+386,EG_ComercianteSlamAttackSkillDefinition,0.0,0.0,100,EG_ComercianteSlamAttackSkillDefinition
+387,EG_ComercianteSpawnMeleeWavesSkillDefinition,30.0,0.0,100,EG_ComercianteSpawnMeleeWavesSkillDefinition
+388,EG_ComercianteSpawnRangedWavesSkillDefinition,35.0,0.0,100,EG_ComercianteSpawnRangedWavesSkillDefinition
+389,EG_ComercianteChargedAttackSkillDefinition,0.0,0.0,100,EG_ComercianteChargedAttackSkillDefinition
+390,EG_Burrower Miniboss Spinning Projectile AttackSkillDefinition,2.0,0.0,100,EG_Burrower Miniboss Spinning Projectile AttackSkillDefinition
+391,EG_Burrower Miniboss Unburrow Explosion Projectile Attack Skill Definition,30.0,0.0,100,EG_Burrower Miniboss Unburrow Explosion Projectile Attack Skill Definition
+392,EG_Burrower Miniboss Chain Unborrow Explosion Skill Definition,20.0,0.0,100,EG_Burrower Miniboss Chain Unborrow Explosion Skill Definition
+393,EG_Burrower Miniboss Chain Spinning Projectile Attack Skill Definition,12.0,0.0,100,EG_Burrower Miniboss Chain Spinning Projectile Attack Skill Definition
+394,EG_Burrower Miniboss Chain Projectile Attack Skill Definition,4.0,0.0,100,EG_Burrower Miniboss Chain Projectile Attack Skill Definition
+395,EG_Burrower Miniboss Chain Arch Projectile Attack Skill Definition,10.0,0.0,100,EG_Burrower Miniboss Chain Arch Projectile Attack Skill Definition
+396,EG_Burrower Miniboss Summon Enemies Skill Definition,20.0,0.0,100,EG_Burrower Miniboss Summon Enemies Skill Definition
+397,EG_Enraged Burrower Miniboss Chain Spinning Projectile Attack Skill Definition,15.0,0.0,100,EG_Enraged Burrower Miniboss Chain Spinning Projectile Attack Skill Definition
+398,EG_Enraged Burrower Miniboss Spinning Projectile AttackSkillDefinition,10.0,0.0,100,EG_Enraged Burrower Miniboss Spinning Projectile AttackSkillDefinition
+399,Tamarindo Clone Melee Skill Definition,0.75,0.0,100,Tamarindo Clone Melee Skill Definition
+400,EG_Corta Cabecas - Summon Orbiting Projectile - Passive Definition,0.0,,0,EG_Corta Cabecas - Summon Orbiting Projectile - Passive Definition
+401,EG_Comerciante Projectile Attack,0.0,0.0,100,EG_Comerciante Projectile Attack
+402,EG_Enraged_Comerciante Chain Slam Skill Definition,15.0,0.0,100,EG_Enraged_Comerciante Chain Slam Skill Definition
+403,EG_Enraged_ComercianteSlamAttackSkillDefinition,0.0,0.0,100,EG_Enraged_ComercianteSlamAttackSkillDefinition
+404,EG_Comerciante Projectiles On Jump,0.0,,100,EG_Comerciante Projectiles On Jump
+405,EG_Corta Cabecas -Taunt Enrage - Chain Shockwave - Skill Definition,15.0,0.0,100,EG_Corta Cabecas -Taunt Enrage - Chain Shockwave - Skill Definition
+406,EG_Corta Cabecas - Summon Orbiting Projectile - Add Status - Skill Definition,10.0,0.0,100,EG_Corta Cabecas - Summon Orbiting Projectile - Add Status - Skill Definition
+407,Corta Cabecas - Enraged -  Chain - Taunt Enrage - Skill Definition,35.0,0.0,100,Corta Cabecas - Enraged -  Chain - Taunt Enrage - Skill Definition
+408,EG - Vulture Miniboss - Explosions On Dash,0.0,,100,EG - Vulture Miniboss - Explosions On Dash
+409,EG_Enraged_Comerciante Chain Charge Attack Skill Definition,10.0,0.0,100,EG_Enraged_Comerciante Chain Charge Attack Skill Definition
+410,EG_Enraged_Comerciante Melee Attack Skill Definition,0.0,0.0,100,EG_Enraged_Comerciante Melee Attack Skill Definition
+411,Enraged_Burrower Miniboss Summon Enemies Skill Definition,12.0,0.0,100,Enraged_Burrower Miniboss Summon Enemies Skill Definition
+412,EG - MINION - Burrower Chain Projectile Skill Definition,2.0,0.0,100,EG - MINION - Burrower Chain Projectile Skill Definition
+413,EG - MINION - BurrowerProjectileAttackSkillDefinition,2.0,0.0,100,EG - MINION - BurrowerProjectileAttackSkillDefinition
+414,EG_RAW_Corta Cacecas - Passive Homing Projectile,0.0,,100,EG_RAW_Corta Cacecas - Passive Homing Projectile
+415,EG_ENRAGE_Corta Cabeca Homing Projectile Skill Definition,0.0,0.0,100,EG_ENRAGE_Corta Cabeca Homing Projectile Skill Definition
+416,EG_Tamarindo Summon Clones Skill Definition,12.0,0.0,100,EG_Tamarindo Summon Clones Skill Definition
+417,Defensive Aura,0.0,,100,EG_ENRAGE_Tamarindo - Aura - Imortal Minions - Passive Status Definition
+419,Electrified,0.3499999940395355,,100,EG_Tamarindo - Passive - Electrified - Trigger On Hurt Skill Definition
+421,EG_RAW - Tamarindo Trap - Passive Skill Definition,0.0,,100,EG_RAW - Tamarindo Trap - Passive Skill Definition
+422,Defensive Aura,0.0,,100,EG_Tamarindo - Aura - Trap - Passive Status Definition
+423,EG_Tamarindo Clone - CHAIN - Teleport Debuff - Skill Definition,1.0,0.0,100,EG_Tamarindo Clone - CHAIN - Teleport Debuff - Skill Definition
+424,EG_Tamarindo Clone - Debuff Area - Place Damage Area Skill Definition,0.0,0.0,100,EG_Tamarindo Clone - Debuff Area - Place Damage Area Skill Definition
+425,EG_Enrage_Corta Cabecas - Passive Projectile Rain - Skill Definition,35.0,,100,EG_Enrage_Corta Cabecas - Passive Projectile Rain - Skill Definition
+426,Evasive,0.0,,100,EG - Elite Affix - Evasive - Passive Skill Definition
+427,Immortal Minions,0.0,,100,EG - Elite Affix - Immortal Minions - Passive Skill Definition
+428,Evoker,5.0,,100,EG - Elite Affix - Evoker -  Passive Projectile Rain - Skill Definition
+430,Self-Healing ,0.0,,100,EG - Elite Affix - Self-Healing  -  Passive Skill Definition
+431,EG - Vulture Miniboss - Homing Projectiles on Attack,0.0,,100,EG - Vulture Miniboss - Homing Projectiles on Attack
+432,EG - RAW - Vulture Miniboss - Charge  Attack Homing Projectiles,0.0,0.0,100,EG - RAW - Vulture Miniboss - Charge  Attack Homing Projectiles
+433,EG - RAW - Vulture Miniboss - Dive Attack Homing Projectiles,0.0,0.0,100,EG - RAW - Vulture Miniboss - Dive Attack Homing Projectiles
+434,EG - Vulture Miniboss Minion - Timed Explosions,1.0,,100,EG - Vulture Miniboss Minion - Timed Explosions
+435,EG - Vulture Miniboss Summon Skill Definition,15.0,0.0,100,EG - Vulture Miniboss Summon Skill Definition
+436,EG -Vulture Miniboss Ranged Attack Skill Definition,3.0,0.0,100,EG -Vulture Miniboss Ranged Attack Skill Definition
+437,EG - Ministro Projectiles On Whirlwind,0.0,,100,EG - Ministro Projectiles On Whirlwind
+438,EG - Ministro Projectile Attack,0.0,0.0,100,EG - Ministro Projectile Attack
+440,EG - Enraged - MinistroPassiveProjectileRainSkillDefinition,6.0,,100,EG - Enraged - MinistroPassiveProjectileRainSkillDefinition
+441,Regen Aura,0.0,,100,EG - Elite Affix - Regen Aura - Minion Heal - Passive Skill Definition
+443,Orbiting,0.0,,100,EG - Elite Affix - Orbiting - Passive Skill Behavior
+444,EG - Orbiting - Spinning Projectile - Skil lDefinition,0.0,0.0,100,EG - Orbiting - Spinning Projectile - Skil lDefinition
+445,Haster,0.0,,100,EG - Elite Affix - Haste Aura -Passive Skill Definition
+446,EG - Spiral Orb - Spinning Projectile - Skil lDefinition,0.0,0.0,100,EG - Spiral Orb - Spinning Projectile - Skil lDefinition
+447,Orbiting,0.0,,100,EG - Elite Affix - Spiral Orb - Passive Skill Behavior
+448,Protected,0.0,,100,EG - Elite Affix - Protected - Passive Skill Definition
+449,EG_Corta Cabecas - Summon Spawners - Skill Definition,40.0,0.0,100,EG_Corta Cabecas - Summon Spawners - Skill Definition
+451,EG - MINION - Burrower - Spinning Projectile AttackSkillDefinition,6.0,0.0,100,EG - MINION - Burrower - Spinning Projectile AttackSkillDefinition
+452,EG - Miniboss PM - AimedShotSkillDefinition,10.0,0.0,100,EG - Miniboss PM - AimedShotSkillDefinition
+453,EG - Miniboss PM - GrenadeBurstSkillDefinition,10.0,0.0,100,EG - Miniboss PM - GrenadeBurstSkillDefinition
+454,Cursed,0.0,,100,EG - Miniboss PM - Root On Damage Skill Definition
+455,EG - Miniboss PM - Root Grenade Instant Skill Definition,8.0,0.0,100,EG - Miniboss PM - Root Grenade Instant Skill Definition
+456,EG - Miniboss PM Chain Instant Grenades - Skill Definition,7.5,0.0,100,EG - Miniboss PM Chain Instant Grenades - Skill Definition
+457,EG - Miniboss PM Chain Teleport Ground Stomp Skill Definition,7.5,0.0,100,EG - Miniboss PM Chain Teleport Ground Stomp Skill Definition
+458,EG - Miniboss PM GroundStompAndShootSkillDefinition,4.0,0.0,100,EG - Miniboss PM GroundStompAndShootSkillDefinition
+460,EG - MaquinistaOverloadSkillDefinition,20.0,0.0,100,EG - MaquinistaOverloadSkillDefinition
+461,EG - Maquinista CHAIN Spawn Turret  Skill Definition,15.0,0.0,100,EG - Maquinista CHAIN Spawn Turret  Skill Definition
+462,Explosive,0.0,,100,EG - Turret ExplosionPassiveSkillDefinition
+463,EG - MaquinistaSpawnTurretsSkillDefinition,20.0,0.0,100,EG - MaquinistaSpawnTurretsSkillDefinition
+464,EG - Maquinista CHAIN Overload Skill Definition,20.0,0.0,100,EG - Maquinista CHAIN Overload Skill Definition
+465,EG - MaquinistaOverload - long - SkillDefinition,20.0,0.0,100,EG - MaquinistaOverload - long - SkillDefinition
+466,Cursed,0.0,,100,Comerciante - Curse On Damage Skill Definition
+467,Cursed,0.0,,100,Burrower Miniboss - Curse On Damage Skill Definition
+468,Cursed,0.0,,100,Corta Cabece - Curse On Damage Skill Definition
+469,Cursed,0.0,,100,Tamarindo - Curse On Damage Skill Definition
+470,Cursed,0.0,,100,Miniboss Vulture - Curse On Damage Skill Definition
+471,Cursed,0.0,,100,Ministro - Curse On Damage Skill Definition
+475,Cursed,0.0,,100,PM Miniboss - Curse On Damage Skill Definition
+476,Cursed,0.0,,100,Maquinista - Curse On Damage Skill Definition
+477,Cursed,0.0,,100,Unique - Jailer - Curse On Damage Skill Definition
+478,Cursed,0.0,,100,Unique - Big Leaper - Curse On Damage Skill Definition
+479,Cursed,0.0,,100,Unique - Burrower - Curse On Damage Skill Definition
+480,Cursed,0.0,,100,Unique - Horsehead - Curse On Damage Skill Definition
+481,Cursed,0.0,,100,Unique - Cannon Monster - Curse On Damage Skill Definition
+482,Cursed,0.0,,100,Unique - Spawner - Curse On Damage Skill Definition
+483,Cursed,0.0,,100,Unique - Apprentice - Curse On Damage Skill Definition
+484,Cursed,0.0,,100,Unique - Wraith - Curse On Damage Skill Definition
+485,Deadman Homing Projectiles Right Skill Definition,3.0,0.0,100,Deadman Homing Projectiles Right Skill Definition
+486,Madman Arch Projectile Ground Explosion Attack Skill Definition,0.75,0.0,100,Madman Arch Projectile Ground Explosion Attack Skill Definition
+487,Deadman Homing Projectiles Skill Definition left,0.0,0.0,100,Deadman Homing Projectiles Skill Definition left
+488,Deadman Homing Projectiles Skill Definition right,0.0,0.0,100,Deadman Homing Projectiles Skill Definition right
+489,Deadman CHAIN Homing Projectile Skill Definition,3.0,0.0,100,Deadman CHAIN Homing Projectile Skill Definition
+490,Deadman Teleport Instant Skill Definition,3.0,0.0,100,Deadman Teleport Instant Skill Definition
+491,Deadman Sideways Homing Projectiles Skill Definition A,6.0,0.0,100,Deadman Sideways Homing Projectiles Skill Definition A
+492,Deadman CHAIN  Sideways Homing Projectiles Skill Definition,22.0,0.0,100,Deadman CHAIN  Sideways Homing Projectiles Skill Definition
+493,Deadman Sideways Homing Projectiles Skill Definition B,6.0,0.0,100,Deadman Sideways Homing Projectiles Skill Definition B
+494,Deadman Swarm Vomit Homing Projectiles Skill Definition,6.0,0.0,100,Deadman Swarm Vomit Homing Projectiles Skill Definition
+495,Deadman Sideways Homing Projectiles Skill Definition D,3.0,0.0,100,Deadman Sideways Homing Projectiles Skill Definition D
+496,Deadman Spawn Rats Left Skill Definition,2.0,0.0,100,Deadman Spawn Rats Left Skill Definition
+497,Deadman CHAIN Summon Rats Skill Definition,30.0,0.0,100,Deadman CHAIN Summon Rats Skill Definition
+498,DeadMan Cholera Vomit Arch Projectile Attack Skill Definition,3.0,0.0,100,DeadMan Cholera Vomit Arch Projectile Attack Skill Definition
+499,Deadman Active Target Teleport Skill Definition,4.0,0.0,100,Deadman Active Target Teleport Skill Definition
+500,EG - burrower - Melee AoE on Ranged attacks,0.0,,100,EG - burrower - Melee AoE on Ranged attacks
+502,Maquinista Tendril Close Chain Skill Definition,5.0,0.0,100,Maquinista Tendril Close Chain Skill Definition
+503,Burrower MIniboss Taunt before explosion Skill Definition,10.0,0.0,100,Burrower MIniboss Taunt before explosion Skill Definition
+504,Deadman CHAIN Summon and Explode Skill Definition,25.0,0.0,100,Deadman CHAIN Summon and Explode Skill Definition
+505,RatMeleeLeftAttackSkillDefinition,0.10000000149011612,0.0,100,RatMeleeLeftAttackSkillDefinition
+506,RatMeleeRightAttackSkillDefinition,0.10000000149011612,0.0,100,RatMeleeRightAttackSkillDefinition
+507,MiniRatMeleeLeftAttackSkillDefinition,0.10000000149011612,0.0,100,MiniRatMeleeLeftAttackSkillDefinition
+508,MiniRatMeleeRightAttackSkillDefinition,0.10000000149011612,0.0,100,MiniRatMeleeRightAttackSkillDefinition
+509,MiniRat - Reposition Retreat Skill Definition,9.0,0.0,100,MiniRat - Reposition Retreat Skill Definition
+510,MiniRat - Reposition Sideways Skill Definition,9.0,0.0,100,MiniRat - Reposition Sideways Skill Definition
+511,MiniRat - Chain Attacks Skill Definition,0.5,0.0,100,MiniRat - Chain Attacks Skill Definition
+512,MiniRat - Arch Projectile Attack Skill Definition,6.0,0.0,100,MiniRat - Arch Projectile Attack Skill Definition
+513,Pelotao Unique Ranged Open Shot Skill Definition,5.0,0.0,100,Pelotao Unique Ranged Open Shot Skill Definition
+514,Pelotao Homing Projectiles Skill Definition,2.0,0.0,100,Pelotao Homing Projectiles Skill Definition
+515,Worm Melee Attack Skill Definition,1.0,0.0,100,Worm Melee Attack Skill Definition
+516,Worm Fast Melee Attack Skill Definition,1.0,0.0,100,Worm Fast Melee Attack Skill Definition
+517,Pelotao Unique - SlamAttackSkillDefinition,20.0,0.0,100,Pelotao Unique - SlamAttackSkillDefinition
+518,Duque - 1 Cannon Salvo - Spit Attack Small Skill Definition,3.0,0.0,100,Duque - 1 Cannon Salvo - Spit Attack Small Skill Definition
+519,Duque - 3 CHAIN - Summon MeatShieldsSkill Definition,25.0,0.0,100,Duque - 3 CHAIN - Summon MeatShieldsSkill Definition
+520,Duque - 2 - CHAIN - Beam - Skill Definition,15.0,0.0,100,Duque - 2 - CHAIN - Beam - Skill Definition
+521,Duque - 5 Heavy Melee Attack Skil lDefinition,2.0,0.0,100,Duque - 5 Heavy Melee Attack Skil lDefinition
+522,Duque - 3 - CHAIN - Melee,2.0,0.0,100,Duque - 3 - CHAIN - Melee
+523,Duque - Turn to target - Taunt Skill Definition,4.0,0.0,100,Duque - Turn to target - Taunt Skill Definition
+524,Duque - Teleport Far - Instant -  Skill Definition,3.0,0.0,100,Duque - Teleport Far - Instant -  Skill Definition
+525,Duque - Teleport to Center - Instant - Skill Definition,3.0,0.0,100,Duque - Teleport to Center - Instant - Skill Definition
+526,Duque - 3 - Melee - Right,2.0,0.0,100,Duque - 3 - Melee - Right
+527,Duque - 3 - Melee - Left,2.0,0.0,100,Duque - 3 - Melee - Left
+528,MeatShield - Summon Enemy Skill Definition,5.0,0.0,100,MeatShield - Summon Enemy Skill Definition
+529,Duque - 3 Summon Meat Shields Skill Definition,2.0,0.0,100,Duque - 3 Summon Meat Shields Skill Definition
+530,Pelotao Ranged Straight Attack Skill Definition,3.0,0.0,100,Pelotao Ranged Straight Attack Skill Definition
+531,Pelotao Melee Attack Skill Definition,2.5,0.0,100,Pelotao Melee Attack Skill Definition
+532,Pelotao Unique - Arch Projectile Attack Skill Definition,5.0,0.0,100,Pelotao Unique - Arch Projectile Attack Skill Definition
+533,Duque Cannon Salvo Soul Strike Skill Definition,3.0,0.0,100,Duque Cannon Salvo Soul Strike Skill Definition
+534,Duque - 1 Cannon Salvo - FROM BOSS - UNUSED Homing Projectiles Skill Definition,6.0,0.0,100,Duque - 1 Cannon Salvo - FROM BOSS - UNUSED Homing Projectiles Skill Definition
+536,Duque - 1 Cannon Salvo - SCENE - 1x - Homing Projectiles Skill Definition,6.0,0.0,100,Duque - 1 Cannon Salvo - SCENE - 1x - Homing Projectiles Skill Definition
+537,Duque - 1 - CHAIN - Spirits - Skill Definition,15.0,0.0,100,Duque - 1 - CHAIN - Spirits - Skill Definition
+538,Duque - 1 - Spirits - SCENE - Linear Arrow A - Skill Definition,6.0,0.0,100,Duque - 1 - Spirits - SCENE - Linear Arrow A - Skill Definition
+539,Duque - 1 Cannon Salvo - FROM BOSS - Multiple 2x - Homing Projectiles Skill Definition,6.0,0.0,100,Duque - 1 Cannon Salvo - FROM BOSS - Multiple 2x - Homing Projectiles Skill Definition
+540,Duque - 1 - Spirits - BOSS - Spirit Spiral - Skill Definition,6.0,0.0,100,Duque - 1 - Spirits - BOSS - Spirit Spiral - Skill Definition
+541,Duque - 1 Cannon Salvo - Spit Attack Large Skill Definition,3.0,0.0,100,Duque - 1 Cannon Salvo - Spit Attack Large Skill Definition
+542,Duque - 1 Cannon Salvo - Spit Attack Short Small Skill Definition,3.0,0.0,100,Duque - 1 Cannon Salvo - Spit Attack Short Small Skill Definition
+543,Duque - 2 - CHAIN - Charged  Attack Skill Definition,14.0,0.0,100,Duque - 2 - CHAIN - Charged  Attack Skill Definition
+544,Duque - 2 Fast Charged Attack Skil lDefinition,1.0,0.0,100,Duque - 2 Fast Charged Attack Skil lDefinition
+545,Duque - 2 Slow Charged Attack Skil lDefinition,1.0,0.0,100,Duque - 2 Slow Charged Attack Skil lDefinition
+546,Burrower Miniboss Chain Unborrow Explosion Skill Definition,30.0,0.0,100,Burrower Miniboss Chain Unborrow Explosion Skill Definition
+547,Deadman Corpse Explosion Skill Definition,18.0,0.0,100,Deadman Corpse Explosion Skill Definition
+548,Plague Carrier Unique Arch Projectile Attack Skill Definition,8.0,0.0,100,Plague Carrier Unique Arch Projectile Attack Skill Definition
+549,Plague Carrier Arch Projectile Attack Skill Definition,8.0,0.0,100,Plague Carrier Arch Projectile Attack Skill Definition
+550,Plague Carrier Summon on Death Skill Definition,5.0,0.0,100,Plague Carrier Summon on Death Skill Definition
+551,Plague Explosion,0.0,,100,Plague Carrier Explosion Passive Skill Definition
+552,Duque - 1 - Spirits - BOSS - Spirit Wave -  Skill Definition,6.0,0.0,100,Duque - 1 - Spirits - BOSS - Spirit Wave -  Skill Definition
+553,Duque - 1 Cannon Salvo - Spit Attack Large Fast Skill Definition,3.0,0.0,100,Duque - 1 Cannon Salvo - Spit Attack Large Fast Skill Definition
+554,Carcará Dive,3.200000047683716,0.0,100,Carcara Dive Skill Definition
+555,Holy Fire,0.0,170.0,100,Holy Fire Skill Definition
+556,Jaguar Spear,0.0,60.0,100,Jaguar Spear Skill Definition
+557,Cilada,2.0,50.0,100,Cilada Skill Definition
+558,Lead Sermon,2.0,124.0,100,Six Shooter Skill Definition
+559,Madman Slam Attack Skill Definition,16.0,0.0,100,Madman Slam Attack Skill Definition
+560,Madman Charged Attack Linear Projectile Attack Skill Definition,0.10000000149011612,0.0,100,Madman Charged Attack Linear Projectile Attack Skill Definition
+561,Madman  Projectiles On Jump,0.0,,100,Madman  Projectiles On Jump
+562,Madman ArchProjectileAttackSkillDefinition,0.10000000149011612,0.0,100,Madman ArchProjectileAttackSkillDefinition
+563,Madman Linear Projectile Attack Skill Definition,0.10000000149011612,0.0,100,Madman Linear Projectile Attack Skill Definition
+564,Madman - Projectiles on Dash,0.0,,100,Madman - Projectiles on Dash
+565,Madman ChargedAttackSkillDefinition,6.0,0.0,100,Madman ChargedAttackSkillDefinition
+566,Madman - Reposition Sideways Skill Definition,1.0,0.0,100,Madman - Reposition Sideways Skill Definition
+567,Madman Melee Right Attack Skill Definition,0.0,0.0,100,Madman Melee Right Attack Skill Definition
+568,Madman Chain Melee Skill Definition,6.0,0.0,100,Madman Chain Melee Skill Definition
+569,Madman Melee Heavy Attack Skill Definition,0.0,0.0,100,Madman Melee Heavy Attack Skill Definition
+570,Madman Chain Ranged Skill Definition,6.0,0.0,100,Madman Chain Ranged Skill Definition
+571,Madman Linear Heavy Projectile Attack Skill Definition,0.10000000149011612,0.0,100,Madman Linear Heavy Projectile Attack Skill Definition
+572,Madman Linear Open 1 Projectile Attack Skill Definition,0.10000000149011612,0.0,100,Madman Linear Open 1 Projectile Attack Skill Definition
+573,Madman Melee Left Attack Skill Definition,1.0,0.0,100,Madman Melee Left Attack Skill Definition
+574,Madman Charged Slash Left AttackSkillDefinition,6.0,0.0,100,Madman Charged Slash Left AttackSkillDefinition
+575,Madman Charged Slash Right AttackSkillDefinition,6.0,0.0,100,Madman Charged Slash Right AttackSkillDefinition
+576,Madman Charged Slash Finisher AttackSkillDefinition,6.0,0.0,100,Madman Charged Slash Finisher AttackSkillDefinition
+577,Tupã's Wrath,0.0,170.0,100,Tupas Wrath Skill Definition
+578,Crianca Ranged Explosive Linear ProjectileAttackSkillDefinition,1.0,0.0,100,Crianca Ranged Explosive Linear ProjectileAttackSkillDefinition
+579,CriancaEmpilhada Multiple Arch Projectile Attack Skill Definition,0.0,0.0,100,CriancaEmpilhada Multiple Arch Projectile Attack Skill Definition
+580,Crianca Zombie Melee Left Melee Attack Skill Definition,0.10000000149011612,0.0,100,Crianca Zombie Melee Left Melee Attack Skill Definition
+581,Crianca Zombie Melee Right Melee Attack Skill Definition,0.10000000149011612,0.0,100,Crianca Zombie Melee Right Melee Attack Skill Definition
+582,CriancaEmpilhada Single Arch Projectile Attack Skill Definition,1.0,0.0,100,CriancaEmpilhada Single Arch Projectile Attack Skill Definition
+583,Gatling Linear Projectile Attack Skill Definition,3.0,0.0,100,Gatling Linear Projectile Attack Skill Definition
+584,Crianca Zombie Melee Chain_MeleeAttackSkillDefinition,1.0,0.0,100,Crianca Zombie Melee Chain_MeleeAttackSkillDefinition
+585,Mini Worm Melee Attack Skill Definition,1.0,0.0,100,Mini Worm Melee Attack Skill Definition
+586,RAW_Army Officer Zombie Passive Homing Projectile,6.0,,100,RAW_Army Officer Zombie Passive Homing Projectile
+587,Army Officer Zombie Homing Projectile Skill Definition,0.0,0.0,100,Army Officer Zombie Homing Projectile Skill Definition
+588,ArmyOfficer - Reposition Skill Definition,3.0,0.0,100,ArmyOfficer - Reposition Skill Definition
+589,Army Officer Zombie Melee Attack Skill Definition,0.5,0.0,100,Army Officer Zombie Melee Attack Skill Definition
+590,Candiru Fast Melee Attack Skill Definition,1.0,0.0,100,Candiru Fast Melee Attack Skill Definition
+591,Candiru ProjectileAttackSkillDefinition,0.10000000149011612,0.0,100,Candiru ProjectileAttackSkillDefinition
+592,Madman Linear Open 2 Projectile Attack Skill Definition,0.10000000149011612,0.0,100,Madman Linear Open 2 Projectile Attack Skill Definition
+593,Madman Linear Open 3 Projectile Attack Skill Definition,0.10000000149011612,0.0,100,Madman Linear Open 3 Projectile Attack Skill Definition
+594,Madman - Reposition Retreat Skill Definition,1.0,0.0,100,Madman - Reposition Retreat Skill Definition
+595,Plague Carrier Homing Projectiles Skill Definition,8.0,0.0,100,Plague Carrier Homing Projectiles Skill Definition
+596,Plague Carrier Unique Spawn Minions Waves Skill Definition,18.0,0.0,100,Plague Carrier Unique Spawn Minions Waves Skill Definition
+597,Plague Carrier Homing Front Projectiles Skill Definition,6.0,0.0,100,Plague Carrier Homing Front Projectiles Skill Definition
+598,Plague Carrier Unique Summon on Death Skill Definition,5.0,0.0,100,Plague Carrier Unique Summon on Death Skill Definition
+599,Pelotao Unique CHAIN SlamAttackSkillDefinition,10.0,0.0,100,Pelotao Unique CHAIN SlamAttackSkillDefinition
+600,Plague Pools,5.0,,100,Plague Carrier Unique - PlaguePoolsAreaSpawnSkillDefinition
+601,Pelotao Unique Projectiles on Jump Slam- Skill Behavior,0.0,,100,Pelotao Unique Projectiles on Jump Slam- Skill Behavior
+602,Pelotao Unique Grenades While Midair - Skill Behavior,0.0,,100,Pelotao Unique Grenades While Midair - Skill Behavior
+603,Pelotao Unique RAW Projectile Midair Projectile,0.0,0.0,100,Pelotao Unique RAW Projectile Midair Projectile
+604,Pelotao Unique RAW Projectiles After Jump,0.0,0.0,100,Pelotao Unique RAW Projectiles After Jump
+605,Plague Carrier Unique CHAIN Homing Backwards Projectiles Skill Definition,6.0,0.0,100,Plague Carrier Unique CHAIN Homing Backwards Projectiles Skill Definition
+606,Plague Carrier Homing Backwards Projectiles Skill Definition,3.0,0.0,100,Plague Carrier Homing Backwards Projectiles Skill Definition
+607,Plague Carrier Unique Reposition Retreat Skill Definition,1.0,0.0,100,Plague Carrier Unique Reposition Retreat Skill Definition
+608,The Carpenter Homing Projectile Skill Definition,0.0,175.0,100,The Carpenter Homing Projectile Skill Definition
+609,Duque - 4 - Watersprout - Skill Definition,15.0,0.0,100,Duque - 4 - Watersprout - Skill Definition
+611,Horse Zombie - Charged Attack Skill Definition,1.0,0.0,100,Horse Zombie - Charged Attack Skill Definition
+612,Horse Zombie - Melee Attack Skill Definition,1.0,0.0,100,Horse Zombie - Melee Attack Skill Definition
+613,Pelotao Unique CHAIN Ranged Shot SkillDefinition,8.0,0.0,100,Pelotao Unique CHAIN Ranged Shot SkillDefinition
+614,Pelotao Unique - Slam Attack Arch Projectile Attack Skill Definition,4.0,0.0,100,Pelotao Unique - Slam Attack Arch Projectile Attack Skill Definition
+615,Pelotao Unique Melee Attack Skill Definition,6.0,0.0,100,Pelotao Unique Melee Attack Skill Definition
+616,Pelotao Unique RAW Midair Grenade DoT Skill Definition,5.0,0.0,100,Pelotao Unique RAW Midair Grenade DoT Skill Definition
+617,Horse Zombie - Reposition and charge 2 Skill Definition,1.0,0.0,100,Horse Zombie - Reposition and charge 2 Skill Definition
+618,Horse Zombie - CHAIN Taunt Charge - Skill Definition,8.0,0.0,100,Horse Zombie - CHAIN Taunt Charge - Skill Definition
+619,Horse Zombie - Reposition and charge 1 Skill Definition,1.0,0.0,100,Horse Zombie - Reposition and charge 1 Skill Definition
+620,Horse Zombie Unique - Taunt Charge - Add Passive Status - Skill Definition,0.0,0.0,100,Horse Zombie Unique - Taunt Charge - Add Passive Status - Skill Definition
+621,Horse Zombie Unique - CHAIN Taunt Charge - Skill Definition,6.0,0.0,100,Horse Zombie Unique - CHAIN Taunt Charge - Skill Definition
+622,Horse Zombie - Charged Attack Fast Skill Definition,7.0,0.0,100,Horse Zombie - Charged Attack Fast Skill Definition
+623,Horse Zombie - Reposition Front  Skill Definition,1.0,0.0,100,Horse Zombie - Reposition Front  Skill Definition
+624,Horse Zombie - Taunt Charge - Add Passive Status - Skill Definition,0.0,0.0,100,Horse Zombie - Taunt Charge - Add Passive Status - Skill Definition
+625,Horse Zombie Unique - Projectiles on Reposition,0.0,,100,Horse Zombie Unique - Projectiles on Reposition
+626,RAW - Horse Zombie Unique - Homing Projectiles,0.0,0.0,100,RAW - Horse Zombie Unique - Homing Projectiles
+627,Horse Zombie Unique - CHAIN Reposition Shoot and charge - Skill Definition,15.0,0.0,100,Horse Zombie Unique - CHAIN Reposition Shoot and charge - Skill Definition
+628,Horse Zombie Unique - Reposition and Shoot 2 Skill Definition,1.0,0.0,100,Horse Zombie Unique - Reposition and Shoot 2 Skill Definition
+629,Horse Zombie Unique - Reposition and Shoot 1 Skill Definition,1.0,0.0,100,Horse Zombie Unique - Reposition and Shoot 1 Skill Definition
+630,Horse Zombie Unique - CHAIN Stomp Projectiles - Skill Definition,10.0,0.0,100,Horse Zombie Unique - CHAIN Stomp Projectiles - Skill Definition
+631,Horse Zombie Unique - Stomp Projectiles Skill Definition,1.0,0.0,100,Horse Zombie Unique - Stomp Projectiles Skill Definition
+632,Blood Deserter Homing Explosion Projectiles Skill Definition,7.0,0.0,100,Blood Deserter Homing Explosion Projectiles Skill Definition
+633,Duque - DirectionalBeamSkillDefinition,0.0,0.0,100,Duque - DirectionalBeamSkillDefinition
+634,Blood Deserter SlamAttackSkillDefinition,6.0,0.0,100,Blood Deserter SlamAttackSkillDefinition
+636,Duque - 2- Beam - Small - 5x Spinning - SkillDefinition,0.0,0.0,100,Duque - 2- Beam - Small - 5x Spinning - SkillDefinition
+637,Duque - 4- DirectionalBeam - Small Left Long SkillDefinition,0.0,0.0,100,Duque - 4- DirectionalBeam - Small Left Long SkillDefinition
+638,Duque - 2- Beam - Large - 1x Aimed - SkillDefinition,0.0,0.0,100,Duque - 2- Beam - Large - 1x Aimed - SkillDefinition
+639,Duque - 2- Beam - Small - 3x Aimed - SkillDefinition,0.0,0.0,100,Duque - 2- Beam - Small - 3x Aimed - SkillDefinition
+640,Duque - 4- DirectionalBeam - Small Right Fast SkillDefinition,0.0,0.0,100,Duque - 4- DirectionalBeam - Small Right Fast SkillDefinition
+641,Duque - 2- Beam - Small - 8x Spinning - SkillDefinition,0.0,0.0,100,Duque - 2- Beam - Small - 8x Spinning - SkillDefinition
+642,Madman Spawn Damage Areas in Radius Skill Definition,0.0,0.0,100,Madman Spawn Damage Areas in Radius Skill Definition
+643,Deadman Homing Projectiles Left Skill Definition,3.0,0.0,100,Deadman Homing Projectiles Left Skill Definition
+644,Duque - Single Waterprout - Place Damage Area Skill Definition,3.0,0.0,100,Duque - Single Waterprout - Place Damage Area Skill Definition
+645,Gatling Fixed Rotation Projectile Attack Skill Definition,3.0,0.0,100,Gatling Fixed Rotation Projectile Attack Skill Definition
+646,Murk's Blood Veil,0.0,,100,Murks Blood Veil - Unique - Passive Effect Area Skill Definition
+647,CriancaEmpilhada Multiple Close Arch Projectile Attack Skill Definition,0.0,0.0,100,CriancaEmpilhada Multiple Close Arch Projectile Attack Skill Definition
+648,Duque - 3 - Melee - Left Fast,2.0,0.0,100,Duque - 3 - Melee - Left Fast
+649,Duque - 3 - Melee - Right Fast,2.0,0.0,100,Duque - 3 - Melee - Right Fast
+651,Duque - 3 - Melee - 3X Small Beam Aimed,0.0,0.0,100,Duque - 3 - Melee - 3X Small Beam Aimed
+652,Duque - 4- DirectionalBeam - Punch Right SkillDefinition,0.0,0.0,100,Duque - 4- DirectionalBeam - Punch Right SkillDefinition
+653,Swamp Beetle Left Attack Skill Definition,0.5,0.0,100,Swamp Beetle Left Attack Skill Definition
+654,Swamp Beetle Mini Left Attack Skill Definition,0.5,0.0,100,Swamp Beetle Mini Left Attack Skill Definition
+655,Swamp Beetle Mini Right Attack Skill Definition,0.5,0.0,100,Swamp Beetle Mini Right Attack Skill Definition
+656,Swamp Beetle Right Attack Skill Definition,0.5,0.0,100,Swamp Beetle Right Attack Skill Definition
+657,Swamp Beetle Right Long Attack Skill Definition,3.0,0.0,100,Swamp Beetle Right Long Attack Skill Definition
+658,Plague Carrier Unique Homing Projectiles Skill Definition,8.0,0.0,100,Plague Carrier Unique Homing Projectiles Skill Definition
+659,Plague Carrier Unique Homing Backwards Projectiles Skill Definition,3.0,0.0,100,Plague Carrier Unique Homing Backwards Projectiles Skill Definition
+660,Horse Zombie Unique - Charged Attack Fast Skill Definition,10.0,0.0,100,Horse Zombie Unique - Charged Attack Fast Skill Definition
+661,Horse Zombie Unique - Melee Attack Skill Definition,1.0,0.0,100,Horse Zombie Unique - Melee Attack Skill Definition
+663,Deadman Spawn Rats Right Skill Definition,2.0,0.0,100,Deadman Spawn Rats Right Skill Definition
+664,Madman - Ground Shot - Explode Close -  Skill Definition,15.0,0.0,100,Madman - Ground Shot - Explode Close -  Skill Definition
+665,Madman - Ground Shot - Explode Around - Skill Definition,25.0,0.0,100,Madman - Ground Shot - Explode Around - Skill Definition
+666,Duque - 1 - Spirits - SCENE - Spirits Homing Skill Definition,6.0,0.0,100,Duque - 1 - Spirits - SCENE - Spirits Homing Skill Definition
+667,Duque - 1 - Spirits - SCENE - Linear Arrow B - Skill Definition,6.0,0.0,100,Duque - 1 - Spirits - SCENE - Linear Arrow B - Skill Definition
+668,Horse Zombie Unique - Run Projectiles Skill Definition,1.0,0.0,100,Horse Zombie Unique - Run Projectiles Skill Definition
+669,Horse Zombie Unique - Projectiles on Charge,0.0,,100,Horse Zombie Unique - Projectiles on Charge
+670,Horse Zombie - Projectiles on Reposition,0.0,,100,Horse Zombie - Projectiles on Reposition
+671,Horse Zombie - Run Projectiles Skill Definition,1.0,0.0,100,Horse Zombie - Run Projectiles Skill Definition
+672,BlankSkillDefinition,0.0,,100,BlankSkillDefinition
+673,Swarm ProjectileAttackSkillDefinition,0.10000000149011612,0.0,100,Swarm ProjectileAttackSkillDefinition
+674,Swarm Homing Projectiles Skill Definition,2.0,0.0,100,Swarm Homing Projectiles Skill Definition
+675,Swarm Homing Projectiles Skill Definition close range,3.0,0.0,100,Swarm Homing Projectiles Skill Definition close range
+676,Swarm Alternate Ranged Homing Projectiles Skill Definition,3.0,0.0,100,Swarm Alternate Ranged Homing Projectiles Skill Definition
+677,Swarm - Reposition Sideways Skill Definition,2.0,0.0,100,Swarm - Reposition Sideways Skill Definition
+678,Summon the Guard,15.0,100.0,100,Broken Mirror - Unique - Passive Summon Skill Definition
+679,Cursed,0.0,,100,Duque de Caxias - Curse On Damage Skill Definition
+680,Cursed,0.0,,100,Deadman - Curse On Damage Skill Definition
+681,Cursed,0.0,,100,Madman - Curse On Damage Skill Definition
+683,Cursed,0.0,,100,Unique - Horse Zombie- Curse On Damage Skill Definition
+684,Cursed,0.0,,100,Unique - Pelotao - Curse On Damage Skill Definition
+685,Cursed,0.0,,100,Unique - Plague Carrier - Curse On Damage Skill Definition
+686,Duque - 4 - Watersprout - Spawn Dmg Areas Skill Definition,15.0,0.0,100,Duque - 4 - Watersprout - Spawn Dmg Areas Skill Definition
+687,Duque ALT - 1 - CHAIN - Spirits - Skill Definition,10.0,0.0,100,Duque ALT - 1 - CHAIN - Spirits - Skill Definition
+688,Duque ALT - 1 - Spirits - SCENE - Linear Arrow A - Skill Definition,6.0,0.0,100,Duque ALT - 1 - Spirits - SCENE - Linear Arrow A - Skill Definition
+689,Duque ALT - 1 - Spirits - SCENE - Spirits Homing Skill Definition,6.0,0.0,100,Duque ALT - 1 - Spirits - SCENE - Spirits Homing Skill Definition
+690,Duque ALT - 1 - Spirits - SCENE - Linear Arrow B - Skill Definition,6.0,0.0,100,Duque ALT - 1 - Spirits - SCENE - Linear Arrow B - Skill Definition
+691,Duque ALT - 1 - Spirits - BOSS - Spirit Spiral - Skill Definition,6.0,0.0,100,Duque ALT - 1 - Spirits - BOSS - Spirit Spiral - Skill Definition
+692,Duque ALT - 1 - Spirits - BOSS - Spirit Wave -  Skill Definition,6.0,0.0,100,Duque ALT - 1 - Spirits - BOSS - Spirit Wave -  Skill Definition
+693,Duque ALT - 2- Beam - Small - 5x Spinning - SkillDefinition,0.0,0.0,100,Duque ALT - 2- Beam - Small - 5x Spinning - SkillDefinition
+694,Duque ALT - 3 - Melee R - 3X Small Beam Aimed,0.0,0.0,100,Duque ALT - 3 - Melee R - 3X Small Beam Aimed
+695,Duque ALT - 3 - Melee L - 5X Small Beam Aimed,0.0,0.0,100,Duque ALT - 3 - Melee L - 5X Small Beam Aimed
+696,Duque ALT - 3 - CHAIN - Melee,6.0,0.0,100,Duque ALT - 3 - CHAIN - Melee
+697,Madman - CHAIN Reposition Skill Definition,8.0,0.0,100,Madman - CHAIN Reposition Skill Definition
+698,Madman - Reposition Side A Skill Definition,1.0,0.0,100,Madman - Reposition Side A Skill Definition
+699,Madman - Reposition Side B Skill Definition,1.0,0.0,100,Madman - Reposition Side B Skill Definition
+700,Madman - Reposition Side A Close  Skill Definition,1.0,0.0,100,Madman - Reposition Side A Close  Skill Definition
+701,Madman - Reposition Side B Close Skill Definition,1.0,0.0,100,Madman - Reposition Side B Close Skill Definition
+702,Madman - Reposition Gain Movement Speed - Skill Definition,0.0,0.0,100,Madman - Reposition Gain Movement Speed - Skill Definition
+703,Pelotao Unique RAW Direct Shots After Jump,0.0,0.0,100,Pelotao Unique RAW Direct Shots After Jump
+705,Deadman CHAIN DeadMan Cholera Vomit Skill Definition,3.0,0.0,100,Deadman CHAIN DeadMan Cholera Vomit Skill Definition
+706,_Generic - Turn to target - Taunt Skill Definition,4.0,0.0,100,_Generic - Turn to target - Taunt Skill Definition
+708,Swarm Melee Attack - Spawn Damage Areas in Radius Skill Definition,0.0,0.0,100,Swarm Melee Attack - Spawn Damage Areas in Radius Skill Definition
+709,Pelotao Ranged Open Attack Skill Definition,3.0,0.0,100,Pelotao Ranged Open Attack Skill Definition
+710,Pelotao Unique Ranged Straight Shot Skill Definition,5.0,0.0,100,Pelotao Unique Ranged Straight Shot Skill Definition
+711,Gatling Left Projectile Attack Skill Definition,3.0,0.0,100,Gatling Left Projectile Attack Skill Definition
+712,Gatling Right Projectile Attack Skill Definition,3.0,0.0,100,Gatling Right Projectile Attack Skill Definition
+713,Gatling CHAIN Ranged Attack Skill Definition,3.0,0.0,100,Gatling CHAIN Ranged Attack Skill Definition
+714,Gatling - Reposition Sideways Skill Definition,5.0,0.0,100,Gatling - Reposition Sideways Skill Definition
+715,EG - Deadman CHAIN  Sideways Homing Projectiles Skill Definition,15.0,0.0,100,EG - Deadman CHAIN  Sideways Homing Projectiles Skill Definition
+717,Deadman ENRAGED Sideways Homing Projectiles Skill Definition B,6.0,0.0,100,Deadman ENRAGED Sideways Homing Projectiles Skill Definition B
+718,Deadman ENRAGED Sideways Homing Projectiles Skill Definition A,6.0,0.0,100,Deadman ENRAGED Sideways Homing Projectiles Skill Definition A
+720,EG - Deadman Homing Projectiles Left Skill Definition,3.0,0.0,100,EG - Deadman Homing Projectiles Left Skill Definition
+721,EG - Deadman Homing Projectiles Right Skill Definition,3.0,0.0,100,EG - Deadman Homing Projectiles Right Skill Definition
+722,Cursed Shadow - FIRE - Spawn Burning Areas - Skill Definition,8.0,0.0,100,Cursed Shadow - FIRE - Spawn Burning Areas - Skill Definition
+723,Cursed Shadow - FIRE - Homing AoE - Skill Definition,15.0,0.0,100,Cursed Shadow - FIRE - Homing AoE - Skill Definition
+724,Summon Hound Skill Definition,0.0,0.0,100,Summon Hound Skill Definition
+725,Swarm CHAIN Melee Attack  - Skill Definition,3.0,0.0,100,Swarm CHAIN Melee Attack  - Skill Definition
+728,Swarm Melee Attack A Skill Definition,2.0,0.0,100,Swarm Melee Attack A Skill Definition
+729,Swarm Melee Attack B Skill Definition,2.0,0.0,100,Swarm Melee Attack B Skill Definition
+730,Swarm Melee Attack C Skill Definition,2.0,0.0,100,Swarm Melee Attack C Skill Definition
+731,Cursed Shadow - CHAIN Fire Skills,1.0,0.0,100,Cursed Shadow - CHAIN Fire Skills
+732,Cursed Shadow Teleport Away 12s Skill Definition,3.0,0.0,100,Cursed Shadow Teleport Away 12s Skill Definition
+733,Cursed Shadow - LIGHTNING - Homing AoE - Skill Definition,15.0,0.0,100,Cursed Shadow - LIGHTNING - Homing AoE - Skill Definition
+734,Cursed Shadow - LIGHTNING - Instant Explosions - Skill Definition,8.0,0.0,100,Cursed Shadow - LIGHTNING - Instant Explosions - Skill Definition
+735,Cursed Shadow Teleport Close 2s Skill Definition,3.0,0.0,100,Cursed Shadow Teleport Close 2s Skill Definition
+736,Cursed Shadow Teleport Away 17s Skill Definition,3.0,0.0,100,Cursed Shadow Teleport Away 17s Skill Definition
+737,Cursed Shadow - CHAIN Lightning Skills,1.0,0.0,100,Cursed Shadow - CHAIN Lightning Skills
+738,Cursed Shadow - LIGHTNING - Spinning Projectile - Skil lDefinition,0.0,0.0,100,Cursed Shadow - LIGHTNING - Spinning Projectile - Skil lDefinition
+739,Cursed Shadow Teleport Close Instant Skill Definition,3.0,0.0,100,Cursed Shadow Teleport Close Instant Skill Definition
+740,Cursed Shadow - CHAIN Plague Skills,1.0,0.0,100,Cursed Shadow - CHAIN Plague Skills
+741,Cursed Shadow - PLAGUE - Plague debuff Areas - Skill Definition,8.0,0.0,100,Cursed Shadow - PLAGUE - Plague debuff Areas - Skill Definition
+742,Cursed Shadow PLAGUE - Debuff On Damage - Skill Definition,0.0,,100,Cursed Shadow PLAGUE - Debuff On Damage - Skill Definition
+743,Duque - Reposition Advance Skill Definition,5.0,0.0,100,Duque - Reposition Advance Skill Definition
+744,Duque - Reposition Retreat Skill Definition,5.0,0.0,100,Duque - Reposition Retreat Skill Definition
+745,Duque ALT - 2 CHAIN - Beam - Skill Definition,15.0,0.0,100,Duque ALT - 2 CHAIN - Beam - Skill Definition
+746,Duque - 4 - ENRAGED Watersprout - Spawn Dmg Areas Skill Definition,15.0,0.0,100,Duque - 4 - ENRAGED Watersprout - Spawn Dmg Areas Skill Definition
+747,Cursed,0.0,,100,Madman ALT - Curse On Damage Skill Definition 1
+748,Madman ALT - PASSIVE - Projectile on Slam - Skill Behavior,0.0,,100,Madman ALT - PASSIVE - Projectile on Slam - Skill Behavior
+749,Madman ALT - Slam and Shot 1 - Skill Defnition,0.0,0.0,100,Madman ALT - Slam and Shot 1 - Skill Defnition
+750,Madman ALT - Slam and Shot 2- Skill Defnition,0.0,0.0,100,Madman ALT - Slam and Shot 2- Skill Defnition
+751,Madman - Reposition Perpendicular- Skill Definition,1.0,0.0,100,Madman - Reposition Perpendicular- Skill Definition
+752,Madman ALT - RAW - Projectile on Slam 1 - Skill Behavior,0.0,0.0,100,Madman ALT - RAW - Projectile on Slam 1 - Skill Behavior
+753,Madman ALT - CHAIN - Slam and Shot - Skill Definition,6.0,0.0,100,Madman ALT - CHAIN - Slam and Shot - Skill Definition
+754,Madman ALT - RAW - Projectile on Slam 2 - Skill Behavior,0.0,0.0,100,Madman ALT - RAW - Projectile on Slam 2 - Skill Behavior
+755,Madman - ALT Spinning Projectile 1 - Skill Definition,2.0,0.0,100,Madman - ALT Spinning Projectile 1 - Skill Definition
+756,Madman - ALT Spinning Projectile 2 - Skill Definition,2.0,0.0,100,Madman - ALT Spinning Projectile 2 - Skill Definition
+757,Madman - ALT Spinning Projectile 3 - Skill Definition,2.0,0.0,100,Madman - ALT Spinning Projectile 3 - Skill Definition
+758,Madman - ALT - CHAIN Ranged - Skill Definition,6.0,0.0,100,Madman - ALT - CHAIN Ranged - Skill Definition
+759,Madman - ENRANGED - Ground Shot - Explode Close -  Skill Definition,15.0,0.0,100,Madman - ENRANGED - Ground Shot - Explode Close -  Skill Definition
+760,Madman ALT - Linear Open 1 Projectile Attack Skill Definition,0.10000000149011612,0.0,100,Madman ALT - Linear Open 1 Projectile Attack Skill Definition
+761,Madman ALT - Linear Open 2 Projectile Attack Skill Definition,0.10000000149011612,0.0,100,Madman ALT - Linear Open 2 Projectile Attack Skill Definition
+762,Madman ALT - Linear Open 3 Projectile Attack Skill Definition,0.10000000149011612,0.0,100,Madman ALT - Linear Open 3 Projectile Attack Skill Definition
+763,Deadman  ALT - CHAIN Summon Rats Skill Definition,23.0,0.0,100,Deadman  ALT - CHAIN Summon Rats Skill Definition
+764,Deadman ALT - Spawn Swarm Right Skill Definition,2.0,0.0,100,Deadman ALT - Spawn Swarm Right Skill Definition
+765,Deadman ALT - CHAIN DeadMan Cholera Vomit Skill Definition,3.0,0.0,100,Deadman ALT - CHAIN DeadMan Cholera Vomit Skill Definition
+766,Deadman ENRAGED - CHAIN  Sideways Homing Projectiles Skill Definition,18.0,0.0,100,Deadman ENRAGED - CHAIN  Sideways Homing Projectiles Skill Definition
+767,Deadman CHAIN  Direct Homing Projectiles Skill Definition,12.0,0.0,100,Deadman CHAIN  Direct Homing Projectiles Skill Definition
+768,Deadman ENRAGED - CHAIN  Direct Homing Projectiles Skill Definition,15.0,0.0,100,Deadman ENRAGED - CHAIN  Direct Homing Projectiles Skill Definition
+769,MaquinistaFurnace - Double - SkillDefinition,7.0,0.0,100,MaquinistaFurnace - Double - SkillDefinition
+770,MaquinistaFurnace - Overload - SkillDefinition,30.0,0.0,100,MaquinistaFurnace - Overload - SkillDefinition
+771,Maquinista Spawn Fixed Turrets Enemy Skill Definition,20.0,0.0,100,Maquinista Spawn Fixed Turrets Enemy Skill Definition
+772,Turret - Teleport to Side B - Instant - Skill Definition,9999.0,0.0,100,Turret - Teleport to Side B - Instant - Skill Definition
+773,Turret - Teleport to Side C - Instant - Skill Definition,9999.0,0.0,100,Turret - Teleport to Side C - Instant - Skill Definition
+774,Maquinista Turret Shot B Pos Skill Definition,0.0,0.0,100,Maquinista Turret Shot B Pos Skill Definition
+775,Maquinista Turret Shot A Pos Skill Definition,0.0,0.0,100,Maquinista Turret Shot A Pos Skill Definition
+776,Turret - Teleport to Side A- Instant - Skill Definition,9999.0,0.0,100,Turret - Teleport to Side A- Instant - Skill Definition
+777,EG - Maquinista Furnace - Overload - SkillDefinition,30.0,0.0,100,EG - Maquinista Furnace - Overload - SkillDefinition
+778,Plague Pools,8.0,,100,Big Leaper Unique - PlaguePoolsAreaSpawnSkillDefinition
+779,Horse Zombie - Reposition recovery 1 Skill Definition,1.0,0.0,100,Horse Zombie - Reposition recovery 1 Skill Definition
+780,Horse Zombie - Reposition recovery 2 Skill Definition,1.0,0.0,100,Horse Zombie - Reposition recovery 2 Skill Definition
+782,Summon Hound Melee Attack Skill Definition,1.0,0.0,100,Summon Hound Melee Attack Skill Definition
+784,Deadman ALT Sideways Homing Projectiles Skill Definition A,6.0,0.0,100,Deadman ALT Sideways Homing Projectiles Skill Definition A
+785,Deadman ALT Sideways Homing Projectiles Skill Definition B,6.0,0.0,100,Deadman ALT Sideways Homing Projectiles Skill Definition B
+786,Deadman CHAIN  ALT Sideways Homing Projectiles Skill Definition,22.0,0.0,100,Deadman CHAIN  ALT Sideways Homing Projectiles Skill Definition
+838,Miracles - Spirit Right Melee Attack Skill Definition,0.10000000149011612,0.0,100,Miracles - Spirit Right Melee Attack Skill Definition
+839,Miracles - Spirit Left Melee Attack Skill Definition,0.10000000149011612,0.0,100,Miracles - Spirit Left Melee Attack Skill Definition
+879,Horse Zombie Unique - Charged Attack Slow Skill Definition,10.0,0.0,100,Horse Zombie Unique - Charged Attack Slow Skill Definition
+880,Horse Zombie - Charged Attack Slow Skill Definition,4.0,0.0,100,Horse Zombie - Charged Attack Slow Skill Definition
+881,Summon Hound ShortChargedAttackSkillDefinition,4.0,0.0,100,Summon Hound ShortChargedAttackSkillDefinition

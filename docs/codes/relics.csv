@@ -1,0 +1,199 @@
+id,name,size,category,asset,shop_cost,disassemble
+0,SmallRelic_Tier1_Skull,Small (1x1),0,SmallRelic_Tier1_Skull,,
+3,LargeRelic_Tier1_Feather,Large (1x2),0,LargeRelic_Tier1_Feather,,
+5,GrandRelic_Tier1_Necklace,Grand (1x4),0,GrandRelic_Tier1_Necklace,,
+7,ExaltedRelic_Tier1_Book,Exalted (2x2),0,ExaltedRelic_Tier1_Book,,
+11,Tempest,Grand (1x4),0,Double Knives - Tempest - Unique Grand Relic,250,120
+12,Wheel of Death,Exalted (2x2),0,Shadow Dash - Wheel of Death - Unique Exalted Relic,250,120
+13,ExaltedRelic_Tier2,Exalted (2x2),0,ExaltedRelic_Tier2,,
+14,GrandRelic_Tier2,Grand (1x4),0,GrandRelic_Tier2,,
+15,LargeRelic_Tier2,Large (1x2),0,LargeRelic_Tier2,,
+16,SmallRelic_Tier2,Small (1x1),0,SmallRelic_Tier2,,
+19,ExaltedRelic_Tier3,Exalted (2x2),0,ExaltedRelic_Tier3,,
+20,GrandRelic_Tier3,Grand (1x4),0,GrandRelic_Tier3,,
+21,LargeRelic_Tier3,Large (1x2),0,LargeRelic_Tier3,,
+22,SmallRelic_Tier3,Small (1x1),0,SmallRelic_Tier3,,
+23,Blunderbuss,Grand (1x4),0,Split Shot - Blunderbuss - Unique Grand Relic,250,120
+24,Molten Relic,Grand (1x4),0,Repeater - Molten Relic - Unique Grand Relic,250,120
+25,Battered Sheath,Large (1x2),0,Reflexes - Battered Sheath - Unique Large Relic,250,120
+31,Skull of the Beast,Exalted (2x2),0,Shadow Dash - Skull of the Beast - Unique Exalted Relic,250,120
+34,Last Prayer,Grand (1x4),0,Repeater - Last Prayer - Unique Grand Relic,250,120
+35,Spearhead,Exalted (2x2),0,Split Shot - Spearhead - Unique Exalted Relic,250,120
+39,Delicate Rosary,Large (1x2),0,Reflexes - Delicate Rosary - Unique Large Relic,250,120
+40,Bloody Thorn,Small (1x1),0,Double Knives - Bloody Thorn - Unique Small Relic,250,120
+42,The Sacrificed,Grand (1x4),0,The Old Bell - The Sacrificed - Unique Grand Relic,250,120
+43,Banner of Faith,Grand (1x4),0,Double Knives - Banner of Faith - Unique Grand Relic,250,120
+46,Powder Bag,Small (1x1),0,All Bullet Skills - Powder Bag - Unique Small Relic,250,120
+47,Arapuca,Small (1x1),0,Repeater - Arapuca - Unique Small Relic,250,120
+48,Unshakable Faith,Exalted (2x2),0,The Old Bell - Unshakable Faith - Unique Exalted Relic,250,120
+49,Poem Never Recited,Exalted (2x2),0,Slow Time - Poem Never Recited - Unique Exalted Relic,250,120
+50,Death Notary,Exalted (2x2),0,Slow Time - Death Notary - Unique Exalted Relic,250,120
+51,Skull of the Vulture,Small (1x1),0,Shadow Dash - OG_Skull of the Vulture - Unique Small Relic_OG,250,120
+52,Blue Calcite,Grand (1x4),0,Reflexes - Blue Calcite - Unique Grand Relic,250,120
+53,Caatinga Hunter,Large (1x2),0,Reflexes - Caatinga Hunter - Unique Large Relic,250,120
+54,Skull of Wisdom,Exalted (2x2),0,Shadow Dash - Skull of Wisdom - Unique Exalted Relic,250,120
+55,Martyr,Exalted (2x2),0,Closed Body - Martyr - Unique Exalted Relic,250,120
+56,Silver Bullets,Exalted (2x2),0,All Projectile Skills - Silver Bullets - Unique Exalted Relic,250,120
+57,Holy Water,Large (1x2),0,Potion - Holy Water - Unique Large Relic,250,120
+58,Mother of Perpetual Help,Grand (1x4),0,Slow Time - Mother of Perpetual Help - Unique Grand Relic,250,120
+60,SmallRelic_Tier1_Cross,Small (1x1),0,SmallRelic_Tier1_Cross,,
+61,LargeRelic_Tier1_Bull,Large (1x2),0,LargeRelic_Tier1_Bull,,
+62,GrandRelic_Tier1_WoodenImage,Grand (1x4),0,GrandRelic_Tier1_WoodenImage,,
+63,ExaltedRelic_Tier1_Poster,Exalted (2x2),0,ExaltedRelic_Tier1_Poster,,
+64,Scout's Medal,Small (1x1),0,Double Knives - Scouts Medal - Unique Small Relic,250,120
+65,Crown of Thorns,Exalted (2x2),0,Holy Rosary - Crown of Thorns - Unique Exalted Relic,250,120
+66,Mandacaru,Exalted (2x2),0,Reflexes - Mandacaru - Unique Exalted Relic,250,120
+67,Memorial Candle,Large (1x2),0,Judgement - Memorial Candle - Unique Large Relic,250,120
+68,Colonel's Insignia,Small (1x1),0,Bombardment - Colonels Insignia - Unique Small Relic,250,120
+69,Toll of the Dead,Grand (1x4),0,The Old Bell - Toll of the Dead - Unique Grand Relic,250,120
+70,Call of the Guard,Grand (1x4),0,Summon The Guard - Call of the Guard - Unique Large Relic,250,120
+71,Northerner Belt,Exalted (2x2),0,Lasso - Northerner Belt - Unique Exalted Relic,250,120
+72,Mark of the Vulture,Exalted (2x2),0,Veil of Quills - Mark of the Vulture - Unique Exalted Relic,250,120
+73,Bloodied Doll,Large (1x2),0,All Spell Skills - Bloodied Doll - Unique Large Relic,250,120
+74,Book of Sin,Exalted (2x2),0,Judgement - Book of Sin - Unique Exalted Relic,250,120
+75,Written Promise,Exalted (2x2),0,All Spell Skills - Written Promise - Unique Exalted Relic,250,120
+76,Bead Necklace,Large (1x2),0,Holy Rosary - Bead Necklace - Unique Large Relic,250,120
+77,Golden Chaplet,Exalted (2x2),0,Holy Rosary - Golden Chaplet - Unique Exalted Relic,250,120
+78,Worker's Tools,Grand (1x4),0,Holy Rosary - Workers Tools - Unique Grand Relic,250,120
+79,Feathered Dagger,Grand (1x4),0,Veil of Quills - Feathered Dagger - Unique Grand Relic,250,120
+80,Barbed Wire,Grand (1x4),0,Lasso - Barbed Wire - Unique Grand Relic,250,120
+81,Looking Glass,Exalted (2x2),0,All Spells - Looking Glass - Unique Exalted Relic,250,120
+82,Stolen Weapons,Grand (1x4),0,Summon the Guard - Stolen Weapons - Unique Grand Relic,250,120
+83,Bundle of Rope,Large (1x2),0,Lasso - Bundle of Rope - Unique Large Relic,250,120
+84,Ashes of Mourning,Exalted (2x2),0,Bombardment - Ashes of Mourning - Unique Exalted Relic,250,120
+85,Spiked Chains,Large (1x2),0,All Skills - Spiked Chains - Unique Large Relic,250,120
+86,Death Worship,Grand (1x4),0,Shadow Dash - Death Worship - Unique Grand Relic,250,120
+87,Small Coffee,Large (1x2),0,Matadeira - Cafezinho - Unique Large Relic,250,120
+88,Round Shot,Exalted (2x2),0,Matadeira - Cannonball - Unique Exalted Relic,250,120
+89,Ancestral Memory,Grand (1x4),0,Feitors Lash - Ancestral Memory - Unique Grand Relic,250,120
+90,Settle the Score,Grand (1x4),0,Feitors Lash - Settle the Score - Unique Grand Relic,250,120
+91,Burning Shackles,Large (1x2),0,Feitors Lash - Burning Shackles - Unique Large Relic,250,120
+92,Righteous Blade,Grand (1x4),0,Prayer of Health - Righteous Blade - Unique Grand Relic,250,120
+93,Savior's Shield,Small (1x1),0,Prayer of Health - Saviours Shield - Unique Small Relic,250,120
+94,Heads or Tails,Small (1x1),0,Prayer of Health - Heads or Tails - Unique Small Relic,250,120
+95,Energy Box,Large (1x2),0,Passage - Energy Box - Unique Large Relic,250,120
+96,Ticket,Small (1x1),0,Passage - Ticket - Unique Small Relic,250,120
+97,Peace and Quiet,Exalted (2x2),0,Passage - Peace and Quiet - Unique Exalted Relic,250,120
+98,Future Weapon,Grand (1x4),0,Summon Marksmen - Future Weapon - Unique Grand Relic,250,120
+99,Garrison Supplies,Exalted (2x2),0,Prayer of Vengeance - Garrison Supplies - Unique Exalted Relic,250,120
+100,Summoning of Earth,Grand (1x4),0,Summon Marksmen - Summoning of Earth - Unique Grand Relic,250,120
+101,Summoning of Air,Grand (1x4),0,Summon Marksmen - Summoning of Air - Unique Grand Relic,250,120
+102,Final Reckoning,Small (1x1),0,Prayer of Vengeance - Final Reckoning - Unique Small Relic,250,120
+103,Blood Money,Large (1x2),0,Summon Brute - Blood Money - Unique Large Relic,250,120
+104,Breath Mask,Large (1x2),0,Summon Brute - Breath Mask - Unique Large Relic,250,120
+105,Disorientation,Exalted (2x2),0,Summon Brute - Disorientation - Unique Exalted Relic,250,120
+106,Bundle of Syringes,Large (1x2),0,All Skills - Bundle of Syringes - Unique Large Relic,250,120
+107,Voice of War,Exalted (2x2),0,Summon Brute - Voice of War - Unique Exalted Relic,250,120
+108,ExaltedRelic_Tier4,Exalted (2x2),0,ExaltedRelic_Tier4,,
+109,GrandRelic_Tier4,Grand (1x4),0,GrandRelic_Tier4,,
+110,LargeRelic_Tier4,Large (1x2),0,LargeRelic_Tier4,,
+111,SmallRelic_Tier4,Small (1x1),0,SmallRelic_Tier4,,
+112,Labaredas,Grand (1x4),0,Split Shot - Labaredas - Unique Grand Relic,250,120
+113,Tiriri's Law,Exalted (2x2),0,All Skills - Tiriris Law - Unique Exalted  Relic,250,120
+114,Skull of the Vulture,Large (1x2),0,Shadow Dash - Skull of the Vulture - Unique Large Relic_NEW,250,120
+115,Headless Doll,Large (1x2),0,All Spell Skills - Headless Doll - Unique Large Relic,250,120
+116,Skull Of The Forgotten,Large (1x2),0,Shadow Dash - Skull of the Forgotten - Unique Large Relic,250,120
+117,Summoning of Death,Grand (1x4),0,Summon Marksmen - Summoning of Death - Unique Grand Relic,250,120
+118,Bloodied Chains,Large (1x2),0,All Skills - Bloodied Chains - Unique Large Relic,250,120
+119,Blessed Bullets,Exalted (2x2),0,All Projectile Skills - Blessed  Bullets - Unique Exalted Relic,250,120
+120,Book of Judgment,Exalted (2x2),0,Judgement - Book of Judgment - Unique Exalted Relic,250,120
+121,Dry Leaf,Large (1x2),0,All Skills - Dry Leaf - Unique Large Relic,250,120
+122,Energized Figurine,Grand (1x4),0,Veil of Quills - Energized Figurine - Unique Grand Relic,250,120
+123,Belt of the Cowboy,Exalted (2x2),0,All Skills - Belt of the Cowboy - Unique Exalted Relic,250,120
+124,Courage of Ogum,Grand (1x4),0,All Skills - Courage of Ogum - Unique Grand Relic,250,120
+125,Strength of Ogum,Grand (1x4),0,All Skills - Strength of Ogum - Unique Grand Relic,250,120
+126,Primal Dagger,Grand (1x4),0,All Skills - Primal Dagger - Unique Grand Relic,250,120
+127,Son of the Draught,Exalted (2x2),0,Closed Body - Son of the Draught - Unique Exalted Relic,250,120
+128,Light of Tupã,Grand (1x4),0,All Skills - Light of Tupa - Unique Grand Relic,250,120
+129,Sound of Tupã,Grand (1x4),0,All Skills - Sound of Tupa - Unique Grand Relic,250,120
+130,Bloodied Tools,Grand (1x4),0,Passage - Bloodied Tools - Unique Grand Relic,250,120
+131,Mother's Blessing,Grand (1x4),0,All Skills - Mother's Blessing - Unique Grand Relic,250,120
+132,Justice of Expedito,Grand (1x4),0,All Skills - Justice of Expedito - Unique Grand Relic,250,120
+133,Urgency of Expedito,Grand (1x4),0,All Skills - Urgency of Expedito - Unique Grand Relic,250,120
+134,Careful Hunter,Small (1x1),0,All Skills - Careful Hunter - Unique Small Relic,250,120
+136,Blood Stone,Large (1x2),0,Reflexes - Blood Stone - Unique Large Relic,250,120
+137,Tenkiei's Skyhammer,Grand (1x4),0,Matadeira - Tenkieis Skyhammer - Unique Grand Relic,250,120
+138,Murk's Blood Veil,Exalted (2x2),0,All Skills - Murks Blood Veil - Unique Exalted Relic,250,120
+139,Monddoc's Earth Orb,Exalted (2x2),0,All Skills - Monddocs Earth Orb - Unique Exalted Relic,250,120
+140,Breath of Death,Large (1x2),0,Summon Brute - Breath of Death - Unique Large Relic,250,120
+141,Red Candle,Large (1x2),0,Double Knives - Red Candle - Unique Large Relic,250,120
+142,In Flames,Grand (1x4),0,All Skills - In Flames - Unique Grand Relic,250,120
+143,Green Leaf,Large (1x2),0,Veil of Quills - Green Leaf - Unique Large Relic,250,120
+144,Unwieldy Weapon,Grand (1x4),0,Repeater - Unwieldy Weapon - Unique Grand Relic,250,120
+145,Grim Rosary,Large (1x2),0,Reflexes - Grim Rosary - Unique Large Relic,250,120
+146,Crimson Necklace,Large (1x2),0,All Skills - Crimson Necklace - Unique Large Relic,250,120
+147,Wall of Thorns,Exalted (2x2),0,[UBER] Reflexes - Wall of Thorns - Unique Exalted Relic,250,120
+148,Blood Boil,Exalted (2x2),0,[UBER] Reflexes - Blood Boil - Unique Exalted Relic,250,120
+149,Moldy Skull,Exalted (2x2),0,All Skills - Moldy Skull - Unique Exalted Relic,250,120
+150,Broken Mirror,Exalted (2x2),0,[UBER] Repeater - Broken Mirror - Unique Exalted Relic,250,120
+151,Death Bell,Exalted (2x2),0,[UBER] Old Bell - Death Bell - Unique Exalted Relic,250,120
+152,Calcite Necklace,Large (1x2),0,All Skills - Calcite Necklace - Unique Large Relic,250,120
+153,Wall of Fire,Exalted (2x2),0,[UBER] All Skills - Wall of Fire - Unique Exalted Relic,250,120
+154,Kaleidoscope,Exalted (2x2),0,[UBER] Bombardment - Kaleidoscope - Unique Exalted Relic,250,120
+155,Monddoc's Air Orb,Exalted (2x2),0,All Skills - Monddocs Air Orb - Unique Exalted Relic,250,120
+156,Monddoc's Fire Orb,Exalted (2x2),0,All Skills - Monddocs Fire Orb - Unique Exalted Relic,250,120
+157,Monddoc's Water Orb,Exalted (2x2),0,All Skills - Monddocs Water Orb - Unique Exalted Relic,250,120
+158,Blood and Fire,Exalted (2x2),0,Jaguar Spear - Blood And Fire - Unique Exalted Relic,250,120
+159,Hunter's Charm,Large (1x2),0,Jaguar Spear - Hunters Charm - Unique Large Relic,250,120
+160,Throwing Spear,Grand (1x4),0,Jaguar Spear - Throwing Spear - Unique Grand Relic,250,120
+161,Fresh Bait,Large (1x2),0,Cilada - Fresh Bait - Unique Large Relic,250,120
+162,Traveller's Pouch,Large (1x2),0,Cilada - Travellers Pouch - Unique Large Relic,250,120
+163,Thorned Net,Exalted (2x2),0,Cilada - Thorned Net - Unique Exalted Relic,250,120
+164,Bird Claw,Large (1x2),0,Carcara Dive - Bird Claw - Unique Large Relic,250,120
+165,Feathered Bracers,Exalted (2x2),0,Carcara Dive - Feathered Bracers - Unique Exalted Relic,250,120
+166,Feathered Staff,Grand (1x4),0,Carcara Dive - Feathered Staff - Unique Grand Relic,250,120
+167,Blighted Carcass,Large (1x2),0,Holy Fire - Blighted Carcass - Unique Large Relic,250,120
+168,Crimson Sword,Grand (1x4),0,Holy Fire - Crimson Sword - Unique Grand Relic,250,120
+169,Black Cilice,Exalted (2x2),0,Holy Fire - Black Cilice - Unique Exalted Relic,250,120
+170,Icon of the Sun,Exalted (2x2),0,Tupas Wrath - Icon of the Sun - Unique Exalted Relic,250,120
+171,Scorched Bones,Grand (1x4),0,Tupas Wrath - Scorched Bones - Unique Grand Relic,250,120
+172,Scorched Branch,Large (1x2),0,Tupas Wrath - Scorched Branch - Unique Large Relic,250,120
+173,Explosive Lead,Exalted (2x2),0,Six Shooter - Explosive Lead - Unique Exalted Relic,250,120
+174,Hunter's Pouch,Large (1x2),0,Six Shooter - Hunters Pouich - Unique Large Relic,250,120
+175,Enchanted Loader,Small (1x1),0,Six Shooter - Enchanted Loader - Unique Small Relic,250,120
+176,Plague Bullets,Large (1x2),0,Split Shot - Plague Bullets - Unique Large Relic,250,120
+177,Infested Cross,Grand (1x4),0,Great Bell - Infested Cross - Unique Grand Relic,250,120
+178,Wild Dog Fang,Small (1x1),0,Holy Rosary - Wild Dog Fang - Unique Small Relic,250,120
+179,Anhangá's Horn,Large (1x2),0,All Skills - AnhangasHorn - Unique Large Relic,250,120
+180,Infection,Small (1x1),0,All Skills - Infection - Unique Small Relic,250,120
+181,Artillery Manual,Exalted (2x2),0,Bombardment - Artillery Manual - Unique Exalted Relic,250,120
+182,Yaci's Pipe,Large (1x2),0,All Skills - Yacis Pipe - Unique Large Relic,250,120
+183,Feathered Bone,Large (1x2),0,Veil of Quills - Feathered Bone - Unique Large Relic,250,120
+184,Tiriri's Cachaça,Large (1x2),0,Split Shot - Tiriris Cachaca - Unique Large Relic,250,120
+185,Soldier's Holster,Large (1x2),0,All Skills - Soldiers Holster - Unique Large Relic,250,120
+186,Infested Skull,Exalted (2x2),0,Shadow Dash - Infested Skull - Unique Exalted Relic,250,120
+187,Lone Quill,Large (1x2),0,Repeater - Lone Quill - Unique Large Relic,250,120
+188,Goat's Eye,Small (1x1),0,All Skills - Olho de Cabra - Unique Small Relic,250,120
+189,Blood Dagger,Large (1x2),0,All Skills - Blood Dagger - Unique Large Relic,250,120
+190,The Crossing,Large (1x2),0,Slow Time - The Crossing - Unique Large Relic,250,120
+191,Worker's Gloves,Exalted (2x2),0,Summon Brute - Workers Gloves - Unique Exalted Relic,250,120
+192,Infested Weapon,Grand (1x4),0,Summon Marksmen - Infested Weapon - Unique Grand Relic,250,120
+193,Trusty Bible,Exalted (2x2),0,Summon Marksmen - Trusty Bible - Unique Exalted Relic,250,120
+194,Spyglass,Grand (1x4),0,Bombardment - Spyglass - Unique Grand Relic,250,120
+195,Brass Knuckles,Exalted (2x2),0,All Skills - Brass Knuckles - Unique Exalted Relic,250,120
+196,Crimson Flower,Large (1x2),0,All Skills - Crimson Flower - Unique Large Relic,250,120
+198,Phantom Spear,Grand (1x4),0,Jaguar Spear - Phantom Spear - Unique Grand Relic,250,120
+199,Assassin's Dagger,Large (1x2),0,All Skills - Assassins Dagger - Unique Large Relic,250,120
+200,Infested Chains,Exalted (2x2),0,Cilada - Infested Chains - Unique Exalted Relic,250,120
+201,Skull of the Carcará,Large (1x2),0,Carcara Dive - Skull of the Carcara - Unique Large Relic,250,120
+202,Cloak of Storms,Grand (1x4),0,Tupas Wrath - Cloak of Storms - Unique Grand Relic,250,120
+203,Gunsmith Tools,Large (1x2),0,Six Shooter - Gunsmith Tools - Unique Large Relic,250,120
+204,Propaganda,Large (1x2),0,All Skills - Propaganda - Unique Large Relic,250,120
+206,Bottle of Oil,Large (1x2),0,All Skills - Bottle of Oil - Unique Large Relic,250,120
+207,Blessed Speartip,Large (1x2),0,Jaguar Spear - Blessed Speartip - Miracles Unique Large Relic,250,120
+208,Divine Guns,Grand (1x4),0,Six Shooter - Divine Guns - Miracles Unique Grand Relic,250,120
+209,Thunderstorm Umbrella,Exalted (2x2),0,Tupas Wrath - Umbrella - Miracles Unique Exalted Relic,250,120
+210,Resonating Wand,Large (1x2),0,Holy Fire - Resonating Wand - Miracles Unique Large Relic,250,120
+211,Divine Coin,Small (1x1),0,Carcara Dive - Divine Coin - Miracles Unique Small Relic,250,120
+212,Penitence of a Thousand Thorns,Grand (1x4),0,Cilada - Penitence of a Thousand Thorns - Miracles Unique Grand Relic,250,120
+213,Manifested Miracle of Fury,Exalted (2x2),0,Miracles - Manifested Miracle of Fury - Unique Relic,250,120
+214,Manifested Miracle of Discipline,Exalted (2x2),0,Miracles - Manifested Miracle of Discipline - Unique Relic,250,120
+215,Manifested Miracle of Faith,Exalted (2x2),0,Miracles - Manifested Miracle of Faith - Unique Relic,250,120
+216,Manifested Miracle of Brilliance,Exalted (2x2),0,Miracles - Manifested Miracle of Brilliance - Unique Relic,250,120
+217,Manifested Miracle of Doctrine,Exalted (2x2),0,Miracles - Manifested Miracle of Doctrine - Unique Relic,250,120
+218,Manifested Miracle of Mastery,Exalted (2x2),0,Miracles - Manifested Miracle of Mastery - Unique Relic,250,120
+219,Manifested Miracle of Wisdom,Large (1x2),0,Miracles - Manifested Miracle of Wisdom - Unique Relic,250,120
+220,Book of Ghost Tales,Exalted (2x2),0,All Skills - Ghost Tales - Unique Exalted Relic,250,120
+221,Captain's Broken Wheel,Large (1x2),0,Shadow Dash - Captains Broken Wheel - Unique Exalted Relic,250,120
+222,The King's Potato,Exalted (2x2),0,Repeater - The Kings Potato - Unique Exalted Relic,250,120
+223,Miracle Droplet,Small (1x1),0,Replica Relic - Miracle Droplet - Miracles Unique Small Relic,250,120
