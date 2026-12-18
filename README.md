@@ -77,9 +77,8 @@ CLOSE button.
   type, intrinsic affix names and descriptions, and all affix-pool names and descriptions (plus exact base
   id); multiple words must all match. Matching affix descriptions appear in full under each search result.
   In the preview, each intrinsic affix is shown in its own detail box with its affix id, name and full
-  description. A compact creation summary at the bottom spells out tier, rank, rarity, rolls and how the
-  affixes are filled: intrinsic affixes are kept, then picks come from the base's primary/secondary pools,
-  plus the rarity's extra affix by size.
+  description. Affixes are filled the way the game does it: intrinsic affix, then picks from the base's
+  primary/secondary pools, plus the rarity's extra affix by size.
 - **Moving** — select a relic, press **MOVE** in the editor popup, then press an empty grid cell to move it
   there (the target area must fit).
 - **Grid orientation** — the save stores `_position.y` from the bottom; the editor converts it for display

@@ -267,23 +267,6 @@ function preview() {
       {relic.lore ? (
         <Text style={{ fontSize: 12, color: C.faint }}>{relic.lore}</Text>
       ) : null}
-      <View
-        style={{
-          gap: 4,
-          padding: 10,
-          borderRadius: 4,
-          borderWidth: 1,
-          borderColor: "#2e2218",
-          backgroundColor: "#15100d",
-        }}
-      >
-        <Text style={{ fontSize: 10, letterSpacing: 1.4, color: C.goldDim }}>
-          CREATION SUMMARY
-        </Text>
-        <Text style={{ fontSize: 12, lineHeight: 17, color: C.dim }}>
-          {`Will be created at tier ${catalogTier()}, rank ${catalogUpgrade()}, as a ${rarityName.toLowerCase()} ${SIZE_NAMES[relic.size].toLowerCase()} relic with ${catalogGod() ? "god rolls (1.20)" : "random rolls"}. Its intrinsic affixes are kept, the remaining explicit affixes are auto-filled from the base's primary and secondary pools, and everything can be edited afterwards in the Relic Editor.`}
-        </Text>
-      </View>
       <View style={{ marginTop: 4 }}>
         {button("ADD TO INVENTORY", confirmCatalogAdd, { tone: "green", testID: "catalog-add" })}
       </View>
