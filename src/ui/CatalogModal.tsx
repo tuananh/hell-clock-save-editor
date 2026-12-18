@@ -23,7 +23,7 @@ import {
   closeCatalog,
   confirmCatalogAdd,
 } from "../state";
-import { C, button, pill } from "./atoms";
+import { C, button, cleanAffixDesc, pill } from "./atoms";
 
 function searchText(relic: RelicDef): string {
   const affixIds = new Set([
@@ -81,8 +81,30 @@ function catalogIcon(relic: RelicDef) {
   return relic.isGeneric ? GENERIC_RELIC_ICONS[relic.size]?.[tier - 1] : RELIC_ICONS[relic.id];
 }
 
-function catalogRow(relic: RelicDef) {
+function matchingAffixes(relic: RelicDef, query: string) {
+  if (!query) return [];
+  const tokens = query.toLowerCase().split(/\s+/).filter(Boolean);
+  if (tokens.length === 0) return [];
+  const ids = new Set([
+    ...relic.intrinsic,
+    ...relic.primaryPool,
+    ...relic.secondaryPool,
+  ]);
+  const matches: { name: string; description: string }[] = [];
+  for (const id of ids) {
+    const affix = AFFIXES[id];
+    if (!affix) continue;
+    const haystack = `${affix.name} ${affix.desc ?? ""} ${affix.asset}`.toLowerCase();
+    if (!tokens.some((token) => haystack.includes(token))) continue;
+    const description = cleanAffixDesc(affix.desc);
+    if (description) matches.push({ name: affix.name, description });
+  }
+  return matches;
+}
+
+function catalogRow(relic: RelicDef, query: string) {
   const active = catalogSelected() === relic.id;
+  const matches = matchingAffixes(relic, query).slice(0, 2);
   const icon = catalogIcon(relic);
   const bg = RELIC_BG[relic.size]?.[rarityFor(relic)] ?? RELIC_BG[relic.size]?.[0];
   const rarityColor = RARITY_COLORS[rarityFor(relic)] ?? C.gold;
@@ -133,6 +155,12 @@ function catalogRow(relic: RelicDef) {
         <Text style={{ fontSize: 11, color: C.faint }}>
           {`base ${relic.id}  ·  ${SIZE_NAMES[relic.size]}  ·  ${relic.isGeneric ? "generic" : "unique"}`}
         </Text>
+        {matches.map((match) => (
+          <Text style={{ fontSize: 11, lineHeight: 15, color: C.dim, numberOfLines: 2 }}>
+            <Text style={{ color: C.goldDim }}>{match.name}</Text>
+            <Text>{` — ${match.description}`}</Text>
+          </Text>
+        ))}
       </View>
       {!relic.isGeneric ? (
         <Text style={{ fontSize: 9, letterSpacing: 0.8, color: rarityColor }}>UNIQUE</Text>
@@ -208,11 +236,20 @@ function preview() {
           <Text style={{ fontSize: 10, letterSpacing: 1.4, color: C.gold }}>
             INTRINSIC AFFIXES
           </Text>
-          {relic.intrinsic.map((affixId, index) => (
-            <Text style={{ fontSize: 13, color: C.text }}>
-              {`• ${AFFIXES[affixId]?.name ?? `Affix ${affixId}`}`}
-            </Text>
-          ))}
+          {relic.intrinsic.map((affixId) => {
+            const affix = AFFIXES[affixId];
+            const desc = cleanAffixDesc(affix?.desc);
+            return (
+              <View style={{ gap: 2 }}>
+                <Text style={{ fontSize: 13, color: C.text }}>
+                  {`• ${affix?.name ?? `Affix ${affixId}`}`}
+                </Text>
+                {desc ? (
+                  <Text style={{ fontSize: 11, lineHeight: 15, color: C.dim }}>{desc}</Text>
+                ) : null}
+              </View>
+            );
+          })}
         </View>
       ) : null}
       <Text style={{ fontSize: 13, color: C.dim }}>
@@ -339,7 +376,9 @@ export function CatalogModal() {
         <View class="flex-row" style={{ flex: 1, gap: 14, borderTopWidth: 1, borderColor: "#2a2017", paddingTop: 8 }}>
           <View style={{ flex: 1, gap: 6 }}>
             <Scroll style={{ flex: 1 }} contentStyle={{ gap: 2, paddingRight: 6 }}>
-              {results().map((relic) => catalogRow(relic))}
+              {results().map((relic) =>
+                catalogRow(relic, catalogQuery().trim().toLowerCase()),
+              )}
             </Scroll>
           </View>
           <View
