@@ -156,7 +156,7 @@ function catalogRow(relic: RelicDef, query: string) {
           {`base ${relic.id}  ·  ${SIZE_NAMES[relic.size]}  ·  ${relic.isGeneric ? "generic" : "unique"}`}
         </Text>
         {matches.map((match) => (
-          <Text style={{ fontSize: 11, lineHeight: 15, color: C.dim, numberOfLines: 2 }}>
+          <Text style={{ fontSize: 11, lineHeight: 15, color: C.dim }}>
             <Text style={{ color: C.goldDim }}>{match.name}</Text>
             <Text>{` — ${match.description}`}</Text>
           </Text>
@@ -252,12 +252,26 @@ function preview() {
           })}
         </View>
       ) : null}
-      <Text style={{ fontSize: 13, color: C.dim }}>
-        {`Will be created at tier ${catalogTier()}, rank ${catalogUpgrade()}, ${rarityName.toLowerCase()} rarity, ${catalogGod() ? "god rolls (1.20)" : "random rolls"}. Affixes are auto-filled from the base pools.`}
-      </Text>
       {relic.lore ? (
         <Text style={{ fontSize: 12, color: C.faint }}>{relic.lore}</Text>
       ) : null}
+      <View
+        style={{
+          gap: 4,
+          padding: 10,
+          borderRadius: 4,
+          borderWidth: 1,
+          borderColor: "#3a2a1b",
+          backgroundColor: "#1a130e",
+        }}
+      >
+        <Text style={{ fontSize: 10, letterSpacing: 1.4, color: C.gold }}>
+          CREATION SUMMARY
+        </Text>
+        <Text style={{ fontSize: 14, lineHeight: 20, color: C.text }}>
+          {`Will be created at tier ${catalogTier()}, rank ${catalogUpgrade()}, as a ${rarityName.toLowerCase()} ${SIZE_NAMES[relic.size].toLowerCase()} relic with ${catalogGod() ? "god rolls (1.20)" : "random rolls"}. Its intrinsic affixes are kept, the remaining explicit affixes are auto-filled from the base's primary and secondary pools, and everything can be edited afterwards in the Relic Editor.`}
+        </Text>
+      </View>
       <View style={{ marginTop: 4 }}>
         {button("ADD TO INVENTORY", confirmCatalogAdd, { tone: "green", testID: "catalog-add" })}
       </View>
@@ -391,7 +405,7 @@ export function CatalogModal() {
               padding: 12,
             }}
           >
-            <Scroll style={{ flex: 1 }} contentStyle={{ gap: 8 }}>
+            <Scroll testID="catalog-preview-scroll" style={{ flex: 1 }} contentStyle={{ gap: 8 }}>
               {preview()}
             </Scroll>
           </View>

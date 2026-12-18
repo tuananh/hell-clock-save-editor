@@ -338,6 +338,10 @@ test("catalog search covers affix descriptions and lore", async () => {
   );
   await app.press("id:catalog-relic-86");
   await app.waitFor("text:Shadow Dash gains the Melee Skill Tag and deals ? Damage.");
+  await app.waitFor("text:CREATION SUMMARY");
+  await app.waitUntil(() =>
+    app.texts().some((text: string) => text.includes("intrinsic affixes are kept")),
+  );
   await app.clear("id:catalog-search");
   await app.type("id:catalog-search", "barricaded");
   await app.waitFor("id:catalog-relic-11");
