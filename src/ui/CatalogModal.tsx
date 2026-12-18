@@ -240,12 +240,24 @@ function preview() {
             const affix = AFFIXES[affixId];
             const desc = cleanAffixDesc(affix?.desc);
             return (
-              <View style={{ gap: 2 }}>
-                <Text style={{ fontSize: 13, color: C.text }}>
-                  {`• ${affix?.name ?? `Affix ${affixId}`}`}
+              <View
+                style={{
+                  gap: 4,
+                  padding: 10,
+                  borderRadius: 4,
+                  borderWidth: 1,
+                  borderColor: "#4a3420",
+                  backgroundColor: "#1a130e",
+                }}
+              >
+                <Text style={{ fontSize: 10, letterSpacing: 1.2, color: C.goldDim }}>
+                  {`AFFIX #${affixId}`}
+                </Text>
+                <Text style={{ fontSize: 16, lineHeight: 20, color: C.goldHi }}>
+                  {affix?.name ?? `Affix ${affixId}`}
                 </Text>
                 {desc ? (
-                  <Text style={{ fontSize: 11, lineHeight: 15, color: C.dim }}>{desc}</Text>
+                  <Text style={{ fontSize: 13, lineHeight: 19, color: C.text }}>{desc}</Text>
                 ) : null}
               </View>
             );
@@ -261,14 +273,14 @@ function preview() {
           padding: 10,
           borderRadius: 4,
           borderWidth: 1,
-          borderColor: "#3a2a1b",
-          backgroundColor: "#1a130e",
+          borderColor: "#2e2218",
+          backgroundColor: "#15100d",
         }}
       >
-        <Text style={{ fontSize: 10, letterSpacing: 1.4, color: C.gold }}>
+        <Text style={{ fontSize: 10, letterSpacing: 1.4, color: C.goldDim }}>
           CREATION SUMMARY
         </Text>
-        <Text style={{ fontSize: 14, lineHeight: 20, color: C.text }}>
+        <Text style={{ fontSize: 12, lineHeight: 17, color: C.dim }}>
           {`Will be created at tier ${catalogTier()}, rank ${catalogUpgrade()}, as a ${rarityName.toLowerCase()} ${SIZE_NAMES[relic.size].toLowerCase()} relic with ${catalogGod() ? "god rolls (1.20)" : "random rolls"}. Its intrinsic affixes are kept, the remaining explicit affixes are auto-filled from the base's primary and secondary pools, and everything can be edited afterwards in the Relic Editor.`}
         </Text>
       </View>

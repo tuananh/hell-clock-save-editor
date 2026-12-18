@@ -337,6 +337,7 @@ test("catalog search covers affix descriptions and lore", async () => {
     app.texts().some((text: string) => text.includes("Shadow Dash gains the Melee Skill Tag")),
   );
   await app.press("id:catalog-relic-86");
+  await app.waitFor("text:AFFIX #154");
   await app.waitFor("text:Shadow Dash gains the Melee Skill Tag and deals ? Damage.");
   await app.waitFor("text:CREATION SUMMARY");
   await app.waitUntil(() =>
