@@ -1,6 +1,6 @@
 {
   "name": "Hell Clock Save Editor",
-  "id": "com.example.hellclockeditor",
+  "id": "org.tuananh.hellclockeditor",
   "version": "1.0.0",
   "build": 1,
   "appearance": "dark",
